@@ -261,3 +261,69 @@
   url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/47795c4ae2f7d07ea2fb0d11fa2c3c90-Abstract-Conference.html"
   source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/47795c4ae2f7d07ea2fb0d11fa2c3c90-Abstract-Conference.html"
   verified_at: "2026-11-18"
+
+"2601.03542":
+  title: "Layer-Order Inversion: Rethinking Latent Multi-Hop Reasoning in Large Language Models"
+  author_names: ["Xukai Liu", "Ye Liu", "Jipeng Zhang", "Yanghai Zhang", "Kai Zhang", "Qi Liu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "41041-41058"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.emnlp-main.1802/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.1802/"
+  verified_at: "2026-11-30"
+
+"2602.22766":
+  title: "Imagination Helps Visual Reasoning, But Not Yet in Latent Space"
+  author_names: ["You Li", "Chi Chen", "Yanghao Li", "Fanhu Zeng", "Kaiyu Huang", "Jinan Xu", "Maosong Sun"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  pages: "66255-66269"
+  publisher: "PMLR"
+  url: "https://proceedings.mlr.press/v306/li26r.html"
+  source_url: "https://proceedings.mlr.press/v306/li26r.html"
+  verified_at: "2026-11-30"
+  volume: "306"
+
+"2412.21006":
+  title: "Verbosity-Aware Rationale Reduction: Sentence-Level Rationale Reduction for Efficient and Effective Reasoning"
+  author_names: ["Joonwon Jang", "Jaehee Kim", "Wonbin Kweon", "Seonghyeon Lee", "Hwanjo Yu"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2025"
+  pages: "20769-20784"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2025.findings-acl.1068"
+  url: "https://aclanthology.org/2025.findings-acl.1068/"
+  source_url: "https://aclanthology.org/2025.findings-acl.1068/"
+  verified_at: "2026-11-30"
+
+"hou2025hallucinated":
+  title: "When Hallucinated Concepts Cross Modals: Unveiling Backdoor Vulnerability in Multi-modal In-context Learning"
+  author_names: ["Guanyu Hou", "Jiaming He", "Yitong Qiao", "Jiachen Li", "Qiyang Song", "Ji Guo", "Zihan Wang", "Wenbo Jiang"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Proceedings of the ACM Multimedia Asia"
+  pages: "1-7"
+  publisher: "Association for Computing Machinery"
+  doi: "10.1145/3743093.3770938"
+  url: "https://ashessqy126.github.io/assets/pdf/when_hallucinated.pdf"
+  source_url: "https://ashessqy126.github.io/assets/pdf/when_hallucinated.pdf"
+  verified_at: "2026-11-30"
+
+"lv2026dylar":
+  title: "Beyond Tokens: Dynamic Latent Reasoning via Semantic Residual Refinement"
+  author_names: ["Fangrui Lv", "Lei Wang", "Ruixin Hong", "Yong Du", "Xiangyu Wu", "Tingting Gao", "Guorui Zhou", "Changshui Zhang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  pages: "32383-32391"
+  publisher: "Association for the Advancement of Artificial Intelligence"
+  doi: "10.1609/aaai.v40i38.40513"
+  url: "https://ojs.aaai.org/index.php/AAAI/article/download/40513/44474"
+  source_url: "https://ojs.aaai.org/index.php/AAAI/article/view/40513"
+  verified_at: "2026-11-30"
+  volume: "40"
+  issue: "38"

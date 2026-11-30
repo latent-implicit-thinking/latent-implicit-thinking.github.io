@@ -1,3 +1,10 @@
+- version: "0.20.0"
+  date: "2026-11-30"
+  title: "Recurrent models and reasoning compression"
+  changes: ["Added 71 papers on recurrent models, reasoning compression, latent computation, and evaluation. The collection now contains 527 papers plus eight background papers.", "Updated five records with revised titles and source versions.", "Added verified conference citations for five papers."]
+  added_papers: ["2412.21006", "hou2025hallucinated", "2601.03542", "2602.22766", "2603.10544", "lv2026dylar", "2605.01853", "2605.25230", "2605.30343", "2606.02248", "2606.29164", "2606.31986", "2607.04179", "2611.02666", "2611.03526", "2611.03998", "2611.04814", "2611.19803", "2611.20404", "2611.20454", "2611.21250", "2611.21301", "2611.22728", "2611.24001", "2611.24301", "2611.24576", "2611.24598", "2611.25210", "2611.25369", "2611.25595", "2611.25670", "2611.25763", "2611.26275", "2611.26389", "2611.26509", "2611.27326", "2611.27823", "2611.27962", "2611.28227", "2611.28285", "2611.28575", "2611.28603", "2611.28808", "2611.28971", "2611.29171", "2611.29180", "2611.29704", "2611.29813", "2611.29843", "2611.30205", "2611.30480", "2611.30581", "2611.30623", "2611.30879", "2611.31015", "2611.31154", "2611.33468", "2611.33823", "2611.33896", "2611.33952", "2611.33983", "2611.34199", "2611.34276", "2611.34492", "2611.34923", "2611.35712", "2611.36219", "2611.36567", "2611.36634", "2611.37223", "2611.37751"]
+  updated_papers: [{"id": "2609.19521", "fields": ["html_url", "previous_titles", "title"]}, {"id": "2609.27373", "fields": ["html_url", "previous_titles", "title"]}, {"id": "2611.02857", "fields": ["html_url"]}, {"id": "2611.04663", "fields": ["html_url"]}, {"id": "2611.17309", "fields": ["html_url"]}]
+
 - version: "0.19.0"
   date: "2026-11-25"
   title: "Recurrent models, thinking tokens, and reasoning analysis"
