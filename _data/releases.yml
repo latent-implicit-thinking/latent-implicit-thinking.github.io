@@ -1,3 +1,10 @@
+- version: "0.22.0"
+  date: "2026-12-06"
+  title: "Reasoning internalization and latent computation"
+  changes: ["Added 9 papers on reasoning internalization, recurrent computation, and diffusion models. The collection now contains 550 papers plus eight background papers.", "Updated 3 records for revised papers."]
+  added_papers: ["2601.15593", "2606.19257", "2611.30909", "2612.06444", "2612.06600", "2612.06768", "2612.07005", "2612.07060", "2612.07574"]
+  updated_papers: [{"id": "2611.17309", "fields": ["html_url"]}, {"id": "2611.22728", "fields": ["html_url"]}, {"id": "2611.29180", "fields": ["html_url", "summary"]}]
+
 - version: "0.21.0"
   date: "2026-12-01"
   title: "Looped models and latent reasoning"
