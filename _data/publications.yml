@@ -363,3 +363,50 @@
   url: "https://aclanthology.org/2026.emnlp-main.1508/"
   source_url: "https://aclanthology.org/2026.emnlp-main.1508/"
   verified_at: "2026-12-06"
+
+"2611.40535":
+  title: "Closing the Loop with Fixed-Point Self-Attention"
+  author_names: ["Mrinal Mathur", "Barak Pearlmutter", "Sergey Plis"]
+  year: 2026
+  container_title: "Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  type: "paper-conference"
+  url: "https://arxiv.org/abs/2611.40535"
+  source_url: "https://neurips.cc/virtual/2026/poster/153850"
+  verified_at: "2026-12-07"
+
+"2601.02989":
+  title: "Mechanistic Interpretability of Large-Scale Counting in LLMs through a System-2 Strategy"
+  author_names: ["Hosein Hasani", "Mohammadali Banayeeanzade", "Ali Nafisi", "Sadegh Mohammadian", "Fatemeh Askari", "Mobin Bagherian", "Amirmohammad Izadi", "Mahdieh Soleymani Baghshah"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  pages: "40885-40901"
+  doi: "10.18653/v1/2026.findings-acl.2031"
+  url: "https://aclanthology.org/2026.findings-acl.2031/"
+  source_url: "https://aclanthology.org/2026.findings-acl.2031.pdf"
+  verified_at: "2026-12-07"
+
+"2602.01148":
+  title: "Why Latent Chain-of-Thought Helps Exploration but Hurts Precise Computation"
+  author_names: ["Jiaxuan Zou", "Yaozhong Xiong", "Yong Liu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  pages: "53231-53258"
+  doi: "10.18653/2026.findings-emnlp.2474"
+  url: "https://aclanthology.org/2026.findings-emnlp.2474/"
+  source_url: "https://aclanthology.org/2026.findings-emnlp.2474.pdf"
+  verified_at: "2026-12-07"
+
+"2605.21488":
+  title: "Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning"
+  author_names: ["Benhao Huang", "Zhengyang Geng", "J Zico Kolter"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  pages: "46586-46616"
+  volume: "306"
+  publisher: "PMLR"
+  url: "https://proceedings.mlr.press/v306/huang26l.html"
+  source_url: "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26l/huang26l.pdf"
+  verified_at: "2026-12-07"

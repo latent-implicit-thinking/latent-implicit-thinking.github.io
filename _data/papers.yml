@@ -2179,6 +2179,26 @@
   summary: "Tests COCONUT with latent-state interventions and deliberately biased examples on MMLU and HotpotQA. Finds weak sensitivity to latent-state steering and dependence on dataset shortcuts."
   provenance: "Awesome-Latent-CoT; primary sources checked 2026-10-18"
 
+- id: "2601.02989"
+  title: "Mechanistic Interpretability of Large-Scale Counting in LLMs through a System-2 Strategy"
+  authors: "Hosein Hasani, Mohammadali Banayeeanzade, Ali Nafisi, Sadegh Mohammadian, Fatemeh Askari, Mobin Bagherian, Amirmohammad Izadi, Mahdieh Soleymani Baghshah"
+  author_names: ["Hosein Hasani", "Mohammadali Banayeeanzade", "Ali Nafisi", "Sadegh Mohammadian", "Fatemeh Askari", "Mobin Bagherian", "Amirmohammad Izadi", "Mahdieh Soleymani Baghshah"]
+  first_public: "2026-01-06"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2601.02989"
+  paper_url: "https://arxiv.org/abs/2601.02989"
+  html_url: "https://arxiv.org/html/2601.02989v2"
+  lens: ["analysis"]
+  representation: ["hidden-state", "text-latent-hybrid"]
+  computation: ["depth-wise", "token-wise"]
+  training: ["analysis-only", "inference-only"]
+  questions: ["interpretability", "capability", "limitations"]
+  evidence: ["empirical", "mechanistic", "probing"]
+  modality: ["language", "symbolic"]
+  summary: "Partitions long counting inputs into smaller groups, then traces how latent partial counts are stored and transferred into intermediate answers. Uses activation patching and attention knockout to study how the model aggregates those counts into a final total."
+  provenance: "Primary-source literature review, 2026-12-07"
+
 - id: "2601.02996"
   title: "Large Reasoning Models Are (Not Yet) Multilingual Latent Reasoners"
   authors: "Yihong Liu, Raoyuan Zhao, Hinrich Schütze, Michael A. Hedderich"
@@ -2415,15 +2435,17 @@
   venue: "arXiv"
   arxiv: "2602.01148"
   paper_url: "https://arxiv.org/abs/2602.01148"
-  lens: [analysis, continuous]
-  representation: [continuous-state]
-  computation: [recurrent, parallel]
-  training: [analysis-only]
-  questions: [theory, capability, limitations]
-  evidence: [formal, empirical, boundary]
-  modality: [symbolic]
-  summary: "Characterizes tasks that latent chain-of-thought can express and identifies theoretical and empirical limits of the approach."
+  lens: ["analysis", "continuous"]
+  representation: ["continuous-state"]
+  computation: ["recurrent", "parallel"]
+  training: ["analysis-only"]
+  questions: ["theory", "capability", "limitations"]
+  evidence: ["formal", "empirical", "boundary"]
+  modality: ["symbolic"]
+  summary: "Defines a Symbolic Index from the largest next-token probability to analyze the trade-off between exploration and precise execution in latent CoT. Connects decision margins, accumulated hidden-state noise and curriculum training through theoretical analysis and controlled experiments."
   provenance: "Primary-source literature search, 2026-09-04"
+  author_names: ["Jiaxuan Zou", "Yaozhong Xiong", "Yong Liu"]
+  html_url: "https://arxiv.org/html/2602.01148v1"
 
 - id: "2602.07035"
   title: "DLLM-Searcher: Adapting Diffusion Large Language Models for Search Agents"
@@ -3090,6 +3112,27 @@
   provenance: "Primary-source literature review, 2026-11-25"
   html_url: "https://arxiv.org/html/2605.11936v3"
 
+- id: "2605.16048"
+  title: "Reshape and Recur: Improving SSMs with Input Reshaping and Depth Recurrence"
+  authors: "Mónika Farsang, Ramin Hasani, Daniela Rus, Radu Grosu"
+  author_names: ["Mónika Farsang", "Ramin Hasani", "Daniela Rus", "Radu Grosu"]
+  first_public: "2026-05-15"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2605.16048"
+  paper_url: "https://arxiv.org/abs/2605.16048"
+  html_url: "https://arxiv.org/html/2605.16048v2"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["symbolic"]
+  summary: "Reuses state-space model blocks across depth and tests supervision and stopping rules for repeated refinement. Separately reshapes time-series inputs to trade sequence length against feature width, studying both choices across classification and regression tasks."
+  provenance: "Primary-source literature review, 2026-12-07"
+  previous_titles: ["Looped SSMs: Depth-Recurrence and Input Reshaping for Time Series Classification"]
+
 - id: "2605.17811"
   title: "One Model, Two Roles: Emergent Specialization in a Shared Recurrent Transformer"
   first_public: "2026-05-18"
@@ -3109,6 +3152,66 @@
   summary: "Uses one shared recurrent transformer to update two latent states, distinguishing their roles through asymmetric input injection. Studies decoded states, freeze interventions, and attention on Sudoku and mazes to identify when shared parameters develop separate local and global computations."
   provenance: "Primary-source literature review, 2026-11-25"
   author_names: ["Jucheng Shen", "Barbara Su", "Anastasios Kyrillidis"]
+
+- id: "2605.18464"
+  title: "PERL: Parameter Efficient Reasoning in CLIP Latent Space"
+  authors: "Simone Carnemolla, Salvatore Calcagno, Daniela Giordano, Concetto Spampinato, Matteo Pennisi"
+  author_names: ["Simone Carnemolla", "Salvatore Calcagno", "Daniela Giordano", "Concetto Spampinato", "Matteo Pennisi"]
+  first_public: "2026-05-18"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2605.18464"
+  paper_url: "https://arxiv.org/abs/2605.18464"
+  html_url: "https://arxiv.org/html/2605.18464v2"
+  lens: ["recurrent", "learned-tokens"]
+  representation: ["hidden-state", "multimodal-latent"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised"]
+  questions: ["architecture", "efficiency", "generalization"]
+  evidence: ["empirical"]
+  modality: ["vision", "language"]
+  summary: "Refines frozen CLIP representations by repeatedly turning pooled image and text features into latent tokens through a shared small MLP. Caches lower encoder layers and reruns the upper layers with the accumulated tokens for few-shot classification."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2605.20670"
+  title: "LT2: Linear-Time Looped Transformers"
+  authors: "Chunyuan Deng, Yizhe Zhang, Rui-Jie Zhu, Yuanyuan Xu, Jiarui Liu, T. S. Eugene Ng, Hanjie Chen"
+  author_names: ["Chunyuan Deng", "Yizhe Zhang", "Rui-Jie Zhu", "Yuanyuan Xu", "Jiarui Liu", "T. S. Eugene Ng", "Hanjie Chen"]
+  first_public: "2026-05-20"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2605.20670"
+  paper_url: "https://arxiv.org/abs/2605.20670"
+  html_url: "https://arxiv.org/html/2605.20670v2"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["pretraining", "distillation"]
+  questions: ["architecture", "efficiency", "theory"]
+  evidence: ["empirical", "formal"]
+  modality: ["language", "symbolic"]
+  summary: "Builds looped language models with linear and sparse attention to reduce the cost of repeated depth. Studies how token mixing changes expressivity across loops and distills a full-attention recurrent teacher using intermediate-loop supervision."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2605.21488"
+  title: "Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning"
+  authors: "Benhao Huang, Zhengyang Geng, Zico Kolter"
+  author_names: ["Benhao Huang", "Zhengyang Geng", "Zico Kolter"]
+  first_public: "2026-05-20"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2605.21488"
+  paper_url: "https://arxiv.org/abs/2605.21488"
+  html_url: "https://arxiv.org/html/2605.21488v1"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "hierarchical", "search"]
+  training: ["supervised"]
+  questions: ["architecture", "capability", "scaling"]
+  evidence: ["empirical"]
+  modality: ["symbolic"]
+  summary: "Trains recurrent puzzle solvers from randomized latent states with noise added during iterative updates. Scales inference through longer trajectories and independent restarts, using convergence residuals or voting to select solutions and a learned halting head to allocate computation."
+  provenance: "Primary-source literature review, 2026-12-07"
 
 - id: "2605.23605"
   title: "DiLaDiff: Distilled Latent-Augmented Diffusion for Language Modeling"
@@ -4710,22 +4813,24 @@
   added_at: "2026-10-18"
 
 - id: "2609.29102"
-  title: "ELF-REG: Scaling Continuous Diffusion Language Models to Reasoning Tasks"
+  title: "ELF-R: Extending Continuous Diffusion Language Models to Reasoning"
   authors: "Zeyu Michael Li, William Xingxu Chen, Bingshuo Qian, Jiayin Liu, Xiang Cheng"
   first_public: "2026-09-24"
-  lens: ["continuous","beyond-sequential"]
+  lens: ["continuous", "beyond-sequential"]
   representation: ["continuous-state"]
-  training: ["supervised","distillation"]
-  questions: ["capability","efficiency"]
+  training: ["supervised", "distillation"]
+  questions: ["capability", "efficiency"]
   evidence: ["empirical"]
-  modality: ["language","symbolic"]
-  summary: "Adapts continuous diffusion to mathematics and code using intermediate-feature supervision and a global representation from a frozen autoregressive teacher. It denoises continuous response representations and decodes all response tokens only at the end."
-  computation: ["diffusion","parallel"]
+  modality: ["language", "symbolic"]
+  summary: "Adapts continuous diffusion to math and code with tokenwise and global representation supervision from a frozen autoregressive teacher. Denoises continuous response states and decodes all tokens together, including an early-stop mode that reads the predicted clean endpoint before completing the diffusion trajectory."
+  computation: ["diffusion", "parallel"]
   venue: "arXiv"
   arxiv: "2609.29102"
   paper_url: "https://arxiv.org/abs/2609.29102"
   provenance: "Primary-source literature search, 2026-10-18"
   added_at: "2026-10-18"
+  html_url: "https://arxiv.org/html/2609.29102v4"
+  previous_titles: ["ELF-REG: Scaling Continuous Diffusion Language Models to Reasoning Tasks"]
 
 - id: "2610.08820"
   title: "Task-Oriented Key-Layer KV Communication for Efficient Latent Multi-Agent Collaboration"
@@ -6330,14 +6435,15 @@
   arxiv: "2610.21594"
   paper_url: "https://arxiv.org/abs/2610.21594"
   summary: "Trains a small drafter to predict several future tokens from early-loop hidden states. Later loops decide which speculative branches to continue, and full-depth verification determines the final output."
-  lens: ["recurrent","beyond-sequential"]
+  lens: ["recurrent", "beyond-sequential"]
   representation: ["hidden-state"]
-  computation: ["recurrent","depth-wise","parallel"]
+  computation: ["recurrent", "depth-wise", "parallel"]
   training: ["distillation"]
-  questions: ["efficiency","architecture"]
-  evidence: ["empirical","formal"]
+  questions: ["efficiency", "architecture"]
+  evidence: ["empirical", "formal"]
   modality: ["language"]
   provenance: "Primary-source literature search, 2026-10-18"
+  html_url: "https://arxiv.org/html/2610.21594v2"
 
 - id: "2610.22075"
   title: "Retrofitting Recurrent Vision-Language Models from Pretrained Backbones"
@@ -8435,7 +8541,7 @@
   modality: ["language", "symbolic"]
   summary: "Starts denoising the next block before the current block finishes, refining both in one forward pass. Tests the resulting speed and output quality across reasoning and generation benchmarks."
   provenance: "Primary-source literature search, 2026-11-16"
-  html_url: "https://arxiv.org/html/2611.14387v1"
+  html_url: "https://arxiv.org/html/2611.14387v2"
 
 - id: "2611.16265"
   title: "Rectified Looped Transformer"
@@ -9499,7 +9605,7 @@
   modality: ["language"]
   summary: "Adds loop-specific attention keys and a bounded residual window to repeated transformer layers. Tests supervised adaptation of pretrained language models across math and code benchmarks and varying loop budgets."
   provenance: "Primary-source literature review, 2026-11-25"
-  html_url: "https://arxiv.org/html/2611.31094v2"
+  html_url: "https://arxiv.org/html/2611.31094v3"
 
 - lens: ["recurrent"]
   representation: ["hidden-state", "cache-memory"]
@@ -9508,7 +9614,7 @@
   questions: ["architecture", "efficiency", "scaling"]
   evidence: ["empirical", "scaling"]
   modality: ["language"]
-  summary: "Feeds each transformer sublayer a learned attention mixture of same-depth or deeper states from the preceding token. Uses low-rank feedback projections and parallel training passes to learn the recurrent language-model computation."
+  summary: "Feeds each transformer sublayer a learned attention mixture of same-depth or deeper states from the preceding token. Uses low-rank feedback projections and parallel training passes, and evaluates both teacher-forced scoring and autoregressive generation."
   id: "2611.31154"
   title: "Attention Latent Feedback"
   authors: "Xuyuan Xiong, Siyu Chen, Mengzhao Chen, Yue Su, Zhuoran Yang, Ping Luo, Xihui Liu"
@@ -9519,7 +9625,7 @@
   paper_url: "https://arxiv.org/abs/2611.31154"
   provenance: "Primary-source literature review, 2026-11-30"
   arxiv: "2611.31154"
-  html_url: "https://arxiv.org/html/2611.31154v1"
+  html_url: "https://arxiv.org/html/2611.31154v2"
 
 - id: "2611.31481"
   title: "SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers"
@@ -10015,6 +10121,26 @@
   provenance: "Primary-source review, 2026-11-30"
   added_at: "2026-11-30"
 
+- id: "2611.38227"
+  title: "LoopVGGT: Training-Free Looped Vision Geometry Transformers"
+  authors: "Yifei Liu, Jiahui Sun, Huaxi Huang, Hongjie Zhang, Xiao Sun, Zhihang Zhong"
+  author_names: ["Yifei Liu", "Jiahui Sun", "Huaxi Huang", "Hongjie Zhang", "Xiao Sun", "Zhihang Zhong"]
+  first_public: "2026-11-27"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2611.38227"
+  paper_url: "https://arxiv.org/abs/2611.38227"
+  html_url: "https://arxiv.org/html/2611.38227v1"
+  lens: ["recurrent"]
+  representation: ["hidden-state", "cache-memory"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["inference-only"]
+  questions: ["architecture", "efficiency", "generalization"]
+  evidence: ["empirical", "probing"]
+  modality: ["vision"]
+  summary: "Repeats selected block windows in frozen vision geometry transformers with damped state updates. Preserves paired attention blocks and aligns intermediate feature caches with the looped state so geometric prediction heads can use the repeated computation."
+  provenance: "Primary-source literature review, 2026-12-07"
+
 - id: "2611.38273"
   title: "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting"
   authors: "Jiajun Fan, Ziwen Wang, Neil He, Changyi Yang, Qinglong Zheng, Andy Mao, Xi Zhu, Zetian Li, Tong Wei, Xianrui Zhong, Xizheng Yu, Kaiqu Liang, Ruihan Guo, Chaoran Cheng, Yanchuan Tang, Zhenyu Zhang, Xu Huang, Ge Liu"
@@ -10074,6 +10200,26 @@
   provenance: "Primary-source literature review, 2026-12-01"
   arxiv: "2611.39287"
   html_url: "https://arxiv.org/html/2611.39287v1"
+
+- id: "2611.39471"
+  title: "Intelligence per Iteration: Auditing the Cost of Looped Models on Edge Devices"
+  authors: "Steven Kolawole, Pearse Jim, Opegbemi M. Busoye, Virginia Smith"
+  author_names: ["Steven Kolawole", "Pearse Jim", "Opegbemi M. Busoye", "Virginia Smith"]
+  first_public: "2026-11-29"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2611.39471"
+  paper_url: "https://arxiv.org/abs/2611.39471"
+  html_url: "https://arxiv.org/html/2611.39471v1"
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent"]
+  training: ["analysis-only", "inference-only"]
+  questions: ["efficiency", "evaluation", "limitations"]
+  evidence: ["empirical", "probing"]
+  modality: ["language", "vision", "symbolic"]
+  summary: "Measures accuracy across recurrent iterations on a host, then combines it with device timing and energy measurements to estimate deployment cost. Compares hidden states after two iterations with the host reference to detect faulty builds and tests higher-precision continuation as a repair."
+  provenance: "Primary-source literature review, 2026-12-07"
 
 - lens: ["recurrent"]
   representation: ["hidden-state"]
@@ -10155,6 +10301,46 @@
   arxiv: "2611.40377"
   html_url: "https://arxiv.org/html/2611.40377v1"
 
+- id: "2611.40535"
+  title: "Closing the Loop with Fixed-Point Self-Attention"
+  authors: "Mrinal Mathur, Barak A. Pearlmutter, Sergey Plis"
+  author_names: ["Mrinal Mathur", "Barak A. Pearlmutter", "Sergey Plis"]
+  first_public: "2026-11-30"
+  added_at: "2026-12-07"
+  venue: "NeurIPS 2026"
+  arxiv: "2611.40535"
+  paper_url: "https://arxiv.org/abs/2611.40535"
+  html_url: "https://arxiv.org/html/2611.40535v1"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical", "formal"]
+  modality: ["language", "vision", "multimodal"]
+  summary: "Iterates self-attention within each transformer layer while holding values fixed and recomputing queries and keys from the evolving state. Stops converged coordinates and trains the fixed-point computation with implicit differentiation, leaving the surrounding residual and feed-forward operations outside the loop."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2611.40679"
+  title: "Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning"
+  authors: "Tiancheng Li, Qingyong Li, Minze Chen, Zhicheng Yan, Yang Liu, Wenju Sun"
+  author_names: ["Tiancheng Li", "Qingyong Li", "Minze Chen", "Zhicheng Yan", "Yang Liu", "Wenju Sun"]
+  first_public: "2026-11-30"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2611.40679"
+  paper_url: "https://arxiv.org/abs/2611.40679"
+  html_url: "https://arxiv.org/html/2611.40679v1"
+  lens: ["continuous"]
+  representation: ["cache-memory", "multimodal-latent"]
+  computation: ["stateful", "token-wise"]
+  training: ["supervised", "distillation"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["multimodal"]
+  summary: "Generates a visually conditioned plan with a vision-language model and transfers its image, question, and plan key–value states to a text language model. Trains separate key and value projectors with cache alignment and distribution matching, correcting positional encodings at the handoff."
+  provenance: "Primary-source literature review, 2026-12-07"
+
 - id: "2611.40948"
   title: "What Survives a Loop? A Shared Decision Model for Encoders and Decoders"
   authors: "Yixin Peng, Stefan Decker"
@@ -10175,6 +10361,26 @@
   html_url: "https://arxiv.org/html/2611.40948v1"
   provenance: "Primary-source review, 2026-12-01"
 
+- id: "2611.41108"
+  title: "Evolving Loop Programs: Discovering How Frozen Transformers Should Loop"
+  authors: "Yang Chen, Kaitai Shen, Xuemei Zhou, Teng Long, Vincent Tao Hu"
+  author_names: ["Yang Chen", "Kaitai Shen", "Xuemei Zhou", "Teng Long", "Vincent Tao Hu"]
+  first_public: "2026-11-30"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2611.41108"
+  paper_url: "https://arxiv.org/abs/2611.41108"
+  html_url: "https://arxiv.org/html/2611.41108v2"
+  lens: ["recurrent", "beyond-sequential"]
+  representation: ["hidden-state", "cache-memory"]
+  computation: ["recurrent", "depth-wise", "search"]
+  training: ["inference-only"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["language", "vision", "multimodal"]
+  summary: "Uses an LLM to search executable loop schedules, state updates, and cache-reuse rules for frozen transformers. Runtime diagnostics and development evaluations guide offline edits; selected programs then run without further search-model calls across language, image, and video models."
+  provenance: "Primary-source literature review, 2026-12-07"
+
 - id: "2611.41178"
   title: "IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction"
   authors: "Guanfeng Tang, Renkai Luo, Cheng Dai, Siming Li, Hao Zhao"
@@ -10192,7 +10398,7 @@
   evidence: ["empirical"]
   modality: ["vision"]
   summary: "Uses a shared-weight looped transformer to refine multi-frame geometry for camera and depth estimation. Instance queries retain object identities across frames and guide Gaussian reconstruction and motion prediction, enabling editable 4D driving scenes."
-  html_url: "https://arxiv.org/html/2611.41178v1"
+  html_url: "https://arxiv.org/html/2611.41178v2"
   provenance: "Primary-source review, 2026-12-01"
 
 - id: "2611.41582"
@@ -10214,6 +10420,527 @@
   summary: "Assigns image and text separate loop counts while each active stream attends to the other stream’s latest state. Trains intermediate generated-stream predictions along independently sampled depth paths, then studies how loop allocation affects text-to-image and image-to-text flow generation."
   html_url: "https://arxiv.org/html/2611.41582v1"
   provenance: "Primary-source review, 2026-12-01"
+
+- id: "2611.41903"
+  title: "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control"
+  authors: "Shu Han, Bohan Li, Shuaiwei Wang, Gen Li, Hangyu Li, Yu Dong, Ji Wu, Hao Zhao, Xiaopeng Li"
+  author_names: ["Shu Han", "Bohan Li", "Shuaiwei Wang", "Gen Li", "Hangyu Li", "Yu Dong", "Ji Wu", "Hao Zhao", "Xiaopeng Li"]
+  first_public: "2026-11-30"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2611.41903"
+  paper_url: "https://arxiv.org/abs/2611.41903"
+  html_url: "https://arxiv.org/html/2611.41903v1"
+  lens: ["recurrent", "beyond-sequential"]
+  representation: ["multimodal-latent", "continuous-state"]
+  computation: ["recurrent", "depth-wise", "diffusion"]
+  training: ["supervised"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["vision", "multimodal"]
+  summary: "Jointly generates future video and visible point maps with a shared diffusion-transformer core repeated across recurrent depths. Aligns camera and action conditioning in spatial fields and supervises intermediate exits, allowing the same model to use different loop counts at inference."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.00989"
+  title: "Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers"
+  authors: "Peihao Yang, Bo Gao, Teng Ma, Tinghe Zhu, Zheng Liu, Tao Ma"
+  author_names: ["Peihao Yang", "Bo Gao", "Teng Ma", "Tinghe Zhu", "Zheng Liu", "Tao Ma"]
+  first_public: "2026-12-01"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.00989"
+  paper_url: "https://arxiv.org/abs/2612.00989"
+  html_url: "https://arxiv.org/html/2612.00989v1"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["recurrent", "beyond-sequential", "analysis"]
+  representation: ["hidden-state", "cache-memory"]
+  computation: ["recurrent", "depth-wise", "parallel"]
+  training: ["inference-only"]
+  questions: ["efficiency", "evaluation"]
+  evidence: ["empirical"]
+  modality: ["language"]
+  summary: "Uses shallow passes of a looped model to draft tokens and full-depth passes of the same model to verify them. Measures how draft depth, window length and reuse of intermediate states affect decoding speed and acceptance."
+
+- id: "2612.01625"
+  title: "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems"
+  authors: "Yupei Du, Yuekun Yao, Michael Sullivan, Philipp Mondorf, Alexander Koller"
+  author_names: ["Yupei Du", "Yuekun Yao", "Michael Sullivan", "Philipp Mondorf", "Alexander Koller"]
+  first_public: "2026-12-01"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.01625"
+  paper_url: "https://arxiv.org/abs/2612.01625"
+  html_url: "https://arxiv.org/html/2612.01625v3"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["internalized", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise", "token-wise"]
+  training: ["supervised"]
+  questions: ["capability", "generalization", "interpretability"]
+  evidence: ["empirical", "probing"]
+  modality: ["language", "symbolic"]
+  summary: "Trains on complete chains of thought and versions with randomly omitted reasoning steps. The model learns to infer missing intermediate results internally, improving direct answers and explicit reasoning on harder problems."
+  previous_titles: ["Learning to Reason More Implicitly Improves Explicit Reasoning on Harder Problems"]
+
+- id: "2612.02327"
+  title: "A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization"
+  authors: "Nam H. Le"
+  author_names: ["Nam H. Le"]
+  first_public: "2026-12-01"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.02327"
+  paper_url: "https://arxiv.org/abs/2612.02327"
+  html_url: "https://arxiv.org/html/2612.02327v1"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["analysis", "internalized"]
+  representation: ["hidden-state"]
+  computation: ["token-wise"]
+  training: ["analysis-only"]
+  questions: ["theory", "capability", "scaling"]
+  evidence: ["formal", "empirical"]
+  modality: ["symbolic"]
+  summary: "Models post-training as learning from group reward statistics and studies when inference-time computation can be absorbed into a direct policy. In a parity model, relates internalization to representational capacity and analyzes how saturated group rewards can halt it."
+
+- id: "2612.02425"
+  title: "Characterizing Latent Reasoning Dynamics in LLMs"
+  authors: "Prateek Humane, Supriyo Chakraborty, Atharv Naphade, Sabmit Sahu, Irina Rish"
+  author_names: ["Prateek Humane", "Supriyo Chakraborty", "Atharv Naphade", "Sabmit Sahu", "Irina Rish"]
+  first_public: "2026-12-01"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.02425"
+  paper_url: "https://arxiv.org/abs/2612.02425"
+  html_url: "https://arxiv.org/html/2612.02425v1"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["analysis"]
+  representation: ["cache-memory", "continuous-state"]
+  computation: ["token-wise", "stateful"]
+  training: ["analysis-only"]
+  questions: ["interpretability", "evaluation"]
+  evidence: ["empirical", "mechanistic", "probing"]
+  modality: ["language", "symbolic"]
+  summary: "Compresses reasoning-prefix KV caches with a variational autoencoder to measure how language models move through latent state space. Relates these trajectories to answer-error estimates and tests token injections and cache perturbations as causal interventions."
+
+- id: "2612.02451"
+  title: "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers"
+  authors: "Shangye Song, Yun Sing Koh, Xinyu Zhang"
+  author_names: ["Shangye Song", "Yun Sing Koh", "Xinyu Zhang"]
+  first_public: "2026-12-01"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.02451"
+  paper_url: "https://arxiv.org/abs/2612.02451"
+  html_url: "https://arxiv.org/html/2612.02451v1"
+  lens: ["recurrent", "beyond-sequential"]
+  representation: ["hidden-state", "cache-memory"]
+  computation: ["recurrent", "diffusion"]
+  training: ["inference-only"]
+  questions: ["efficiency", "architecture"]
+  evidence: ["empirical"]
+  modality: ["vision"]
+  summary: "Uses the evolution of a looped diffusion model’s hidden-state update to decide when caching begins. Reuses predicted velocity during skipped steps and corrects accumulated displacement when the model next runs, reducing repeated diffusion computation."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.02990"
+  title: "DLA: Decomposed Latent Attention for Looped Language Models"
+  authors: "Zhenhe Wu, Weihua He, Xinlai Kang, Yaping Jin, Haoyu Wang, Hanlin Xu, Weizhe Lin, Yonghan Dong, Yihang Lou, Xianjie Wu, Yaoyuan Wang, Jie Hu, Hanting Chen"
+  author_names: ["Zhenhe Wu", "Weihua He", "Xinlai Kang", "Yaping Jin", "Haoyu Wang", "Hanlin Xu", "Weizhe Lin", "Yonghan Dong", "Yihang Lou", "Xianjie Wu", "Yaoyuan Wang", "Jie Hu", "Hanting Chen"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.02990"
+  paper_url: "https://arxiv.org/abs/2612.02990"
+  html_url: "https://arxiv.org/html/2612.02990v2"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["recurrent"]
+  representation: ["cache-memory", "continuous-state"]
+  computation: ["recurrent", "depth-wise", "stateful"]
+  training: ["supervised"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["language"]
+  summary: "Stores each token’s per-loop keys and values as an uncompressed mean plus low-rank contrast codes, reconstructing the requested loop on read. A sliding-window variant retains recent states in full and supports causal blockwise training."
+
+- id: "2612.03067"
+  title: "Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models"
+  authors: "Boshi Zhang, SiYuan Ma, Yudong Gao, Yutian Zhang, Fenghua Zhang, Xiaojin Huang, Runhan Huang"
+  author_names: ["Boshi Zhang", "SiYuan Ma", "Yudong Gao", "Yutian Zhang", "Fenghua Zhang", "Xiaojin Huang", "Runhan Huang"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.03067"
+  paper_url: "https://arxiv.org/abs/2612.03067"
+  html_url: "https://arxiv.org/html/2612.03067v1"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["reinforcement-learning"]
+  questions: ["efficiency", "capability", "scaling"]
+  evidence: ["empirical"]
+  modality: ["language", "multimodal", "vision"]
+  summary: "Fine-tunes looped models with rewards from shallow rollouts, then reuses the trained shared block at greater inference depth. Tests training cost, performance across depths, and which recurrent passes benefit from the learned update."
+
+- id: "2612.03102"
+  title: "BiLoopFormer: Reusing a Shared Transformer Stack Forward and Backward for Vision"
+  authors: "Zhuoran Zheng"
+  author_names: ["Zhuoran Zheng"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.03102"
+  paper_url: "https://arxiv.org/abs/2612.03102"
+  html_url: "https://arxiv.org/html/2612.03102v2"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical", "formal"]
+  modality: ["vision", "language"]
+  summary: "Alternates prefix-masked forward sweeps and suffix-masked backward sweeps through one shared transformer stack. Chains multiple cycles and reads out both directions, testing the resulting parameter sharing on vision and language tasks."
+
+- id: "2612.03329"
+  title: "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research"
+  authors: "Bohan Lyu, Hengyu Fu, Zhifei Li, Siqiao Huang, Jiaru Zhang, Fang Wu, Wenduo Cheng, Wenkun He, Zichen Wang, Ji Xie, Shuaike Shen, Bingda Tang, Qixin Xu, Haozhe Jiang, Zixuan Wang, Xingyu Dang, Jingxu Xie, Zhining Zhang, Yucheng Yang, Haixu Wu, Kazusato Oko, Gan Luo, Ruogu Chen, Ming Liu, Jayden Teoh, Kunjun Li, Zirui Wang, Zeyun Deng, Benhao Huang, Sumanth Varambally, Salva Rühling Cachay, Kun Wang, Hantao Lou, Yihan Geng, Hermann Kumbong, Yichuan Wang, Wenhao Chai, Xingyang Li, Runhan Huang, Xiangcheng Zhang, Yanay Rosen, Xinyue Ai, Zeyuan Hu, Evan Trop, Fan Nie, Haotian Ye, Yiran Zhang, Rushi Qiang, Yunjia He, Xinghan Li, Yuetai Li, Xinyang Han, Chengshuai Shi, Yadi Cao, Ruqi Zhang, Ziran Wang, Chao Beyond Zhou, Rose Yu, Serina Chang, Max Simchowitz, Louis-Philippe Morency, Jian Ma, Yilun Du, Kannan Ramchandran, Trevor Darrell, Pieter Abbeel, Jason D. Lee, Jose Blanchet, Jure Leskovec, Ravi Netravali, Tri Dao, Danqi Chen, Jiantao Jiao, Ion Stoica, Dawn Song"
+  author_names: ["Bohan Lyu", "Hengyu Fu", "Zhifei Li", "Siqiao Huang", "Jiaru Zhang", "Fang Wu", "Wenduo Cheng", "Wenkun He", "Zichen Wang", "Ji Xie", "Shuaike Shen", "Bingda Tang", "Qixin Xu", "Haozhe Jiang", "Zixuan Wang", "Xingyu Dang", "Jingxu Xie", "Zhining Zhang", "Yucheng Yang", "Haixu Wu", "Kazusato Oko", "Gan Luo", "Ruogu Chen", "Ming Liu", "Jayden Teoh", "Kunjun Li", "Zirui Wang", "Zeyun Deng", "Benhao Huang", "Sumanth Varambally", "Salva Rühling Cachay", "Kun Wang", "Hantao Lou", "Yihan Geng", "Hermann Kumbong", "Yichuan Wang", "Wenhao Chai", "Xingyang Li", "Runhan Huang", "Xiangcheng Zhang", "Yanay Rosen", "Xinyue Ai", "Zeyuan Hu", "Evan Trop", "Fan Nie", "Haotian Ye", "Yiran Zhang", "Rushi Qiang", "Yunjia He", "Xinghan Li", "Yuetai Li", "Xinyang Han", "Chengshuai Shi", "Yadi Cao", "Ruqi Zhang", "Ziran Wang", "Chao Beyond Zhou", "Rose Yu", "Serina Chang", "Max Simchowitz", "Louis-Philippe Morency", "Jian Ma", "Yilun Du", "Kannan Ramchandran", "Trevor Darrell", "Pieter Abbeel", "Jason D. Lee", "Jose Blanchet", "Jure Leskovec", "Ravi Netravali", "Tri Dao", "Danqi Chen", "Jiantao Jiao", "Ion Stoica", "Dawn Song"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.03329"
+  paper_url: "https://arxiv.org/abs/2612.03329"
+  html_url: "https://arxiv.org/html/2612.03329v1"
+  lens: ["analysis", "recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent"]
+  training: ["analysis-only"]
+  questions: ["evaluation", "architecture", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language"]
+  summary: "Evaluates agent-designed looped language models under fixed parameter, data, and training-compute budgets within a broader research benchmark. Compares whole-stack recurrence, learned mixing of earlier states, and final-pass supervision against reproduced recurrent baselines, with expert assessment of the designs."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.03355"
+  title: "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems"
+  authors: "Yicheng Tao, Yitian Wang, Haotian Liu, Hongteng Xu"
+  author_names: ["Yicheng Tao", "Yitian Wang", "Haotian Liu", "Hongteng Xu"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.03355"
+  paper_url: "https://arxiv.org/abs/2612.03355"
+  html_url: "https://arxiv.org/html/2612.03355v1"
+  lens: ["analysis", "continuous"]
+  representation: ["cache-memory", "hidden-state"]
+  computation: ["stateful", "recurrent"]
+  training: ["analysis-only"]
+  questions: ["evaluation", "efficiency", "interpretability", "limitations"]
+  evidence: ["empirical", "probing", "mechanistic"]
+  modality: ["language"]
+  summary: "Compares latent and textual agent communication under shared inputs and split private evidence, measuring task accuracy, latency, and payload. Message swaps, attention masks, and numerical-stability probes test whether receivers use transmitted content and how latent recursion interferes with evidence transfer."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.03418"
+  title: "LoopD: Diffusion Drafting for Looped Language Models"
+  authors: "Wanqi Yang, Shiwei Liu"
+  author_names: ["Wanqi Yang", "Shiwei Liu"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.03418"
+  paper_url: "https://arxiv.org/abs/2612.03418"
+  html_url: "https://arxiv.org/html/2612.03418v1"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["recurrent", "beyond-sequential"]
+  representation: ["hidden-state", "discrete-token"]
+  computation: ["recurrent", "depth-wise", "diffusion", "parallel"]
+  training: ["distillation"]
+  questions: ["efficiency"]
+  evidence: ["empirical"]
+  modality: ["language"]
+  summary: "Adapts one shallow loop into a diffusion drafter that proposes several tokens in parallel. Overlaps drafting with deeper-loop verification in a token tree while the frozen autoregressive model determines which tokens are accepted."
+
+- id: "2612.03897"
+  title: "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models"
+  authors: "Xuan Dong, Tianhao Niu, Zhe Han, Qingfu Zhu, Wanxiang Che"
+  author_names: ["Xuan Dong", "Tianhao Niu", "Zhe Han", "Qingfu Zhu", "Wanxiang Che"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.03897"
+  paper_url: "https://arxiv.org/abs/2612.03897"
+  html_url: "https://arxiv.org/html/2612.03897v2"
+  lens: ["analysis"]
+  representation: ["survey", "multimodal-latent"]
+  computation: ["survey"]
+  training: ["analysis-only"]
+  questions: ["survey", "taxonomy", "architecture", "efficiency"]
+  evidence: ["survey"]
+  modality: ["multimodal"]
+  summary: "Surveys deployment-time computation in vision-language-action models, including explicit plans, latent planning, and recurrent refinement. Organizes reasoning, action generation, verification, adaptation, and state reuse around their roles in closed-loop robot control."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.03907"
+  title: "Recurloop Transformer: Superposition Across Depth and Tokens"
+  authors: "Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He"
+  author_names: ["Wenjun Feng", "Yifei Shen", "Hao Liu", "Jinbo Sun", "Haoxiang Guan", "Guang Liang", "Xiaoqian Cheng", "Zhouchen Lin", "Bin Shao", "Jiyan He"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.03907"
+  paper_url: "https://arxiv.org/abs/2612.03907"
+  html_url: "https://arxiv.org/html/2612.03907v1"
+  lens: ["recurrent", "continuous"]
+  representation: ["hidden-state", "cache-memory"]
+  computation: ["recurrent", "depth-wise", "token-wise", "parallel"]
+  training: ["pretraining"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical", "mechanistic"]
+  modality: ["language"]
+  summary: "Combines repeated transformer blocks with hidden-state feedback between token positions. Keeps an unmodified token stream beside a feedback-augmented stream, mixes them dynamically, and trains with shifted parallel passes; separate per-pass key–value caches reproduce that recurrence during decoding."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.04683"
+  title: "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models"
+  authors: "Jonathan Williams, Wenhao Chai, Esin Tureci, Karthik R. Narasimhan"
+  author_names: ["Jonathan Williams", "Wenhao Chai", "Esin Tureci", "Karthik R. Narasimhan"]
+  first_public: "2026-12-02"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.04683"
+  paper_url: "https://arxiv.org/abs/2612.04683"
+  html_url: "https://arxiv.org/html/2612.04683v1"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise", "parallel"]
+  training: ["pretraining"]
+  questions: ["architecture", "scaling", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["language"]
+  summary: "Branches the final pass of a looped language model from the current hidden state and learned offsets, then mixes the resulting next-token distributions with a learned gate. Compares parallel final-pass branches with spending the same training compute on another sequential loop."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.04922"
+  title: "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA"
+  authors: "Canyu Chen, Yuguang Yang, Jianing Pang, Zhewen Tan, Cheng Chi, Chunyang Liu, Kehua Sheng, Linlin Yang, Xiaoyan Luo, Bo Zhang, Yan Wang, Baochang Zhang"
+  author_names: ["Canyu Chen", "Yuguang Yang", "Jianing Pang", "Zhewen Tan", "Cheng Chi", "Chunyang Liu", "Kehua Sheng", "Linlin Yang", "Xiaoyan Luo", "Bo Zhang", "Yan Wang", "Baochang Zhang"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.04922"
+  paper_url: "https://arxiv.org/abs/2612.04922"
+  html_url: "https://arxiv.org/html/2612.04922v1"
+  lens: ["analysis", "learned-tokens"]
+  representation: ["discrete-token", "text-latent-hybrid"]
+  computation: ["token-wise"]
+  training: ["supervised", "reinforcement-learning"]
+  questions: ["evaluation", "capability", "limitations", "interpretability"]
+  evidence: ["empirical", "mechanistic"]
+  modality: ["multimodal"]
+  summary: "Compares explicit reasoning, length-matched pause tokens, and direct refinement in driving trajectory prediction. Pause-token and no-reasoning controls retain the supervised refinement gains; activation interventions test dependence on reasoning fields, while reinforcement learning with pause tokens collapses into repetition."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.04990"
+  title: "EvoReasoner: Geometry Guided Expert Specialization for Recursive Reasoning"
+  authors: "Haowen Chen, Han Li, Junyu Zhong, Guozhang Chen"
+  author_names: ["Haowen Chen", "Han Li", "Junyu Zhong", "Guozhang Chen"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.04990"
+  paper_url: "https://arxiv.org/abs/2612.04990"
+  html_url: "https://arxiv.org/html/2612.04990v1"
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "hierarchical"]
+  training: ["supervised"]
+  questions: ["architecture", "efficiency", "generalization"]
+  evidence: ["empirical", "probing"]
+  modality: ["symbolic"]
+  summary: "Partitions a recursive solver’s intermediate hidden states into success- and failure-enriched regions. Trains successor experts on the failure region with larger recurrence budgets, then uses the same frozen geometric partition to route new instances through the expert cascade."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.05083"
+  title: "Turing Equivalence and Characterizing P with Chain of Continuous Thought Softmax Transformers"
+  authors: "Peng Yin, Xiao-Shan Gao"
+  author_names: ["Peng Yin", "Xiao-Shan Gao"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.05083"
+  paper_url: "https://arxiv.org/abs/2612.05083"
+  html_url: "https://arxiv.org/html/2612.05083v1"
+  lens: ["analysis", "continuous"]
+  representation: ["continuous-state"]
+  computation: ["token-wise", "recurrent"]
+  training: ["analysis-only"]
+  questions: ["theory", "capability"]
+  evidence: ["formal"]
+  modality: ["symbolic"]
+  summary: "Analyzes softmax transformers that feed their full hidden state into subsequent steps. Constructs Turing-machine simulations with and without positional encoding and characterizes polynomial-time language recognition under prescribed precision schedules and feedback deadlines."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.05253"
+  title: "Thoughtful Prediction for Data-Efficient Pretraining"
+  authors: "Jack Hsieh, Neil Band, Tengyu Ma, Tatsunori Hashimoto"
+  author_names: ["Jack Hsieh", "Neil Band", "Tengyu Ma", "Tatsunori Hashimoto"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.05253"
+  paper_url: "https://arxiv.org/abs/2612.05253"
+  html_url: "https://arxiv.org/html/2612.05253v1"
+  lens: ["learned-tokens"]
+  representation: ["text-latent-hybrid"]
+  computation: ["token-wise"]
+  training: ["pretraining", "reinforcement-learning", "self-training"]
+  questions: ["capability", "efficiency", "scaling"]
+  evidence: ["empirical", "scaling"]
+  modality: ["language"]
+  summary: "Trains a thinker to write intermediate thoughts before a predictor models the next span of a document. Alternates reinforcement learning from the predictor’s next-span log probability with continued pretraining of the predictor on fresh thoughts, and measures data efficiency across corpus and model sizes."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.05410"
+  title: "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech"
+  authors: "Bagzhan Karl"
+  author_names: ["Bagzhan Karl"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.05410"
+  paper_url: "https://arxiv.org/abs/2612.05410"
+  html_url: "https://arxiv.org/html/2612.05410v1"
+  lens: ["recurrent"]
+  representation: ["hidden-state", "multimodal-latent"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["pretraining", "supervised"]
+  questions: ["architecture", "capability"]
+  evidence: ["empirical"]
+  modality: ["language", "multimodal"]
+  summary: "Pretrains a speech language model with a shared temporal transformer core applied four times per frame, reinjecting the input representation at each loop. Adds text, voice-prompt, and phoneme inputs for text-to-speech while retaining the recurrent core and a separate transformer for acoustic codebooks."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.05572"
+  title: "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs"
+  authors: "Zhe Dong, Guanyu Cai, Jiliang Wang"
+  author_names: ["Zhe Dong", "Guanyu Cai", "Jiliang Wang"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.05572"
+  paper_url: "https://arxiv.org/abs/2612.05572"
+  html_url: "https://arxiv.org/html/2612.05572v1"
+  lens: ["recurrent"]
+  representation: ["hidden-state", "cache-memory"]
+  computation: ["recurrent", "parallel", "stateful"]
+  training: ["inference-only"]
+  questions: ["efficiency", "architecture"]
+  evidence: ["empirical"]
+  modality: ["language"]
+  summary: "Accelerates self-speculative decoding on mobile NPUs by batching projections across loop rounds and storing round-specific key–value caches in hardware-native tiles. Uses spare vocabulary-projection capacity for intermediate checks that correct speculative suffixes before full-depth verification."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.05733"
+  title: "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models"
+  authors: "Šimon Sukup, Albert Wilcox, Giuliano Albanese, Carl Brander, Isar Meijer, Reuben Tan, Marc Pollefeys, Oier Mees"
+  author_names: ["Šimon Sukup", "Albert Wilcox", "Giuliano Albanese", "Carl Brander", "Isar Meijer", "Reuben Tan", "Marc Pollefeys", "Oier Mees"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.05733"
+  paper_url: "https://arxiv.org/abs/2612.05733"
+  html_url: "https://arxiv.org/html/2612.05733v1"
+  provenance: "Primary-source literature review, 2026-12-07"
+  lens: ["internalized"]
+  representation: ["hidden-state", "text-latent-hybrid"]
+  computation: ["token-wise"]
+  training: ["supervised", "distillation"]
+  questions: ["efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["multimodal"]
+  summary: "Selects reasoning primitives for each robot observation by their effect on action prediction. Trains a policy on the shorter traces while matching a full-reasoning teacher’s action logits and hidden states, then generates reasoning and actions in one policy call."
+
+- id: "2612.06003"
+  title: "Towards Training Your Language Flow Model from Scratch"
+  authors: "Adnen Abdessaied, Ravichandra Addanki, Axel Sauer, Dustin Podell, Robin Rombach"
+  author_names: ["Adnen Abdessaied", "Ravichandra Addanki", "Axel Sauer", "Dustin Podell", "Robin Rombach"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.06003"
+  paper_url: "https://arxiv.org/abs/2612.06003"
+  html_url: "https://arxiv.org/html/2612.06003v1"
+  lens: ["beyond-sequential"]
+  representation: ["continuous-state"]
+  computation: ["diffusion", "parallel"]
+  training: ["pretraining", "self-distillation"]
+  questions: ["architecture", "efficiency", "scaling"]
+  evidence: ["empirical", "formal"]
+  modality: ["language"]
+  summary: "Trains a language flow model over continuous token embeddings, controlling embedding scale and the noise schedule so denoising requires contextual prediction. Combines feature self-distillation with blockwise generation and variable first-block lengths, and compares quality across parallel decoding budgets."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.06029"
+  title: "Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs"
+  authors: "Harel Mendelman, Shaked Brody, Roi Ronen, Tsachi Blau, Niv Nayman, Shai Mazor, Ronen Talmon, Shahar Tsiper, Alona Golts"
+  author_names: ["Harel Mendelman", "Shaked Brody", "Roi Ronen", "Tsachi Blau", "Niv Nayman", "Shai Mazor", "Ronen Talmon", "Shahar Tsiper", "Alona Golts"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.06029"
+  paper_url: "https://arxiv.org/abs/2612.06029"
+  html_url: "https://arxiv.org/html/2612.06029v1"
+  lens: ["beyond-sequential"]
+  representation: ["discrete-token"]
+  computation: ["diffusion", "parallel"]
+  training: ["inference-only"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+  summary: "Uses effective resistance in an attention graph to select weakly connected masked positions for parallel decoding. Tests multi-hop dependency selection on controlled reasoning graphs and math and code benchmarks."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.06316"
+  title: "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers"
+  authors: "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin Diao, Xiwu Chen, Feiyang Tan, Hangning Zhou, Hao Zhao"
+  author_names: ["Haodi Weng", "Bohan Li", "Tong Zhao", "Dongcheng Luo", "Zhenxin Diao", "Xiwu Chen", "Feiyang Tan", "Hangning Zhou", "Hao Zhao"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.06316"
+  paper_url: "https://arxiv.org/abs/2612.06316"
+  html_url: "https://arxiv.org/html/2612.06316v1"
+  lens: ["recurrent"]
+  representation: ["hidden-state", "multimodal-latent"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["distillation", "supervised"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["vision", "multimodal"]
+  summary: "Replaces separate encoder and trajectory-generation layers with repeatedly applied shared blocks while keeping the trajectory scorer untied. Distills visual features into the looped encoder and trains across loop counts to control the amount of recurrent computation used for driving."
+  provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2612.06439"
+  title: "Flux Learns to Write"
+  authors: "Onkar Susladkar, Tushar Prakash, Kiet A. Nguyen, Adheesh Sunil Juvekar, Tianjiao Yu, Yifan Shen, Sparsh Mittal, Inderjit S Dhillon, Xiaochen Zhao, Ismini Lourentzou"
+  author_names: ["Onkar Susladkar", "Tushar Prakash", "Kiet A. Nguyen", "Adheesh Sunil Juvekar", "Tianjiao Yu", "Yifan Shen", "Sparsh Mittal", "Inderjit S Dhillon", "Xiaochen Zhao", "Ismini Lourentzou"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-07"
+  venue: "arXiv"
+  arxiv: "2612.06439"
+  paper_url: "https://arxiv.org/abs/2612.06439"
+  html_url: "https://arxiv.org/html/2612.06439v1"
+  lens: ["beyond-sequential"]
+  representation: ["discrete-token", "multimodal-latent"]
+  computation: ["diffusion", "parallel"]
+  training: ["supervised", "reinforcement-learning"]
+  questions: ["architecture", "capability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["multimodal"]
+  summary: "Adapts a multimodal diffusion transformer to generate written visual reasoning block by block, refining tokens within each block in parallel. Couples text and image rewards so regenerated images provide feedback on the reasoning."
+  provenance: "Primary-source literature review, 2026-12-07"
 
 - id: "2612.06444"
   title: "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse"

@@ -1,3 +1,10 @@
+- version: "0.23.0"
+  date: "2026-12-07"
+  title: "Looped models and reasoning internalization"
+  changes: ["Added 36 papers on reasoning internalization, recurrent computation, and diffusion models. The collection now contains 586 papers plus eight background papers.", "Updated 7 records with revised-paper details and publication metadata."]
+  added_papers: ["2601.02989", "2605.16048", "2605.18464", "2605.20670", "2605.21488", "2611.38227", "2611.39471", "2611.40535", "2611.40679", "2611.41108", "2611.41903", "2612.00989", "2612.01625", "2612.02327", "2612.02425", "2612.02451", "2612.02990", "2612.03067", "2612.03102", "2612.03329", "2612.03355", "2612.03418", "2612.03897", "2612.03907", "2612.04683", "2612.04922", "2612.04990", "2612.05083", "2612.05253", "2612.05410", "2612.05572", "2612.05733", "2612.06003", "2612.06029", "2612.06316", "2612.06439"]
+  updated_papers: [{"id": "2609.29102", "fields": ["html_url", "previous_titles", "summary", "title"]}, {"id": "2610.21594", "fields": ["html_url"]}, {"id": "2611.14387", "fields": ["html_url"]}, {"id": "2611.31094", "fields": ["html_url"]}, {"id": "2611.31154", "fields": ["html_url", "summary"]}, {"id": "2611.41178", "fields": ["html_url"]}, {"id": "2602.01148", "fields": ["author_names", "html_url", "publication", "summary"]}]
+
 - version: "0.22.0"
   date: "2026-12-06"
   title: "Reasoning internalization and latent computation"
