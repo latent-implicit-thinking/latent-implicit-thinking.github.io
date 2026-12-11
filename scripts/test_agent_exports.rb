@@ -336,7 +336,7 @@ module AgentExports
     required.each { |field| assert(publication.key?(field) && publication[field] != "", "#{id}: publication lacks #{field}", errors) }
     names = publication["author_names"]
     assert(names.is_a?(Array) && !names.empty? && names.all? { |name| name.is_a?(String) && !name.strip.empty? }, "#{id}: publication authors must be an ordered name array", errors)
-    assert(%w[paper-conference article-journal].include?(publication["type"]), "#{id}: publication type must identify a conference or journal", errors)
+    assert(%w[paper-conference article-journal chapter].include?(publication["type"]), "#{id}: publication type must identify a conference paper, journal article or book chapter", errors)
     year = publication["year"]
     assert(year.is_a?(Integer) && year >= record.fetch("first_public").to_s[0, 4].to_i && year <= Date.today.year, "#{id}: publication year is not a plausible verified year", errors)
     %w[url source_url].each do |field|
@@ -356,6 +356,16 @@ module AgentExports
     if publication["doi"]
       assert(publication["doi"].match?(%r{\A10\.\d{4,9}/\S+\z}), "#{id}: publication DOI must be a DOI, not an invented URL", errors)
     end
+  end
+
+  def validate_publication_format(id, publication, citation, bib, errors)
+    kind = {"paper-conference" => "inproceedings", "article-journal" => "article", "chapter" => "incollection"}[publication["type"]]
+    container = kind == "article" ? "journal" : "booktitle"
+    other_container = container == "journal" ? "booktitle" : "journal"
+    assert(citation["type"] == publication["type"], "#{id}: CSL publication type differs", errors)
+    assert(kind && bib.start_with?("@#{kind}{"), "#{id}: BibTeX publication type differs", errors)
+    title = publication.fetch("container_title").gsub(/[&%_#$]/) { |char| "\\#{char}" }
+    assert(bib.include?("#{container} = {#{title}}") && !bib.match?(/^\s*#{other_container}\s*=/), "#{id}: BibTeX publication container differs", errors)
   end
 
   def arxiv_source?(paper)
@@ -509,14 +519,29 @@ module AgentExports
 
   def full_text_links(paper)
     links = {}
-    links["PDF"] = "https://arxiv.org/pdf/#{paper.fetch('id')}" if arxiv_source?(paper)
+    if arxiv_source?(paper)
+      links["PDF"] = "https://arxiv.org/pdf/#{paper.fetch('id')}"
+    elsif paper["pdf_url"]
+      links["PDF"] = paper["pdf_url"]
+    end
     links["HTML"] = paper["html_url"] if paper["html_url"]
     links
   end
 
   def validate_full_text_record(paper, record, context, errors)
     assert(record["paper_url"] == paper["paper_url"], "#{context}: primary source URL must remain the landing page", errors)
+    if paper.key?("pdf_url")
+      begin
+        parsed = URI.parse(paper["pdf_url"].to_s)
+        assert(parsed.scheme == "https" && parsed.host && !parsed.host.empty? && paper["pdf_url"] != paper["paper_url"], "#{context}: explicit PDF must be a separate public HTTPS source", errors)
+      rescue URI::InvalidURIError
+        errors << "Agent exports: #{context}: invalid explicit PDF URL"
+      end
+    end
     expected = full_text_links(paper)
+    if arxiv_source?(paper) && paper.key?("pdf_url")
+      assert(paper["pdf_url"] == expected["PDF"], "#{context}: explicit arXiv PDF must match its paper identifier", errors)
+    end
     %w[PDF HTML].each do |label|
       field = "#{label.downcase}_url"
       if expected[label]
@@ -552,17 +577,26 @@ module AgentExports
     paper = {"id" => "2311.01460", "arxiv" => "2311.01460", "paper_url" => "https://arxiv.org/abs/2311.01460", "html_url" => "https://arxiv.org/html/2311.01460v1"}
     valid = paper.merge("pdf_url" => "https://arxiv.org/pdf/2311.01460")
     doi = {"id" => "journal2026example", "doi" => "10.1234/example", "paper_url" => "https://doi.org/10.1234/example"}
+    repository_pdf = doi.merge("pdf_url" => "https://example.org/record/123/files/public%20paper.pdf?download=1")
     {
       "matching formats" => [paper, valid, true],
       "PDF as primary source" => [paper, valid.merge("paper_url" => valid["pdf_url"]), false],
       "legacy PDF suffix" => [paper, valid.merge("pdf_url" => valid["pdf_url"] + ".pdf"), false],
       "wrong PDF identity" => [paper, valid.merge("pdf_url" => "https://arxiv.org/pdf/2405.14838"), false],
+      "explicit arXiv PDF override" => [paper.merge("pdf_url" => "https://example.org/other.pdf"), valid, false],
       "missing PDF" => [paper, valid.reject { |key, _| key == "pdf_url" }, false],
       "changed HTML version" => [paper, valid.merge("html_url" => "https://arxiv.org/html/2311.01460"), false],
       "invented HTML" => [paper.reject { |key, _| key == "html_url" }, valid, false],
       "DOI without guessed formats" => [doi, doi, true],
       "DOI with guessed PDF" => [doi, doi.merge("pdf_url" => "https://arxiv.org/pdf/journal2026example"), false],
-      "DOI with null PDF" => [doi, doi.merge("pdf_url" => nil), false]
+      "DOI with null PDF" => [doi, doi.merge("pdf_url" => nil), false],
+      "verified repository PDF" => [repository_pdf, repository_pdf, true],
+      "missing repository PDF" => [repository_pdf, doi, false],
+      "wrong repository PDF" => [repository_pdf, repository_pdf.merge("pdf_url" => "https://example.org/other.pdf"), false],
+      "repository PDF as primary source" => [repository_pdf, repository_pdf.merge("paper_url" => repository_pdf["pdf_url"]), false],
+      "relative repository PDF" => [doi.merge("pdf_url" => "/paper.pdf"), doi.merge("pdf_url" => "/paper.pdf"), false],
+      "insecure repository PDF" => [doi.merge("pdf_url" => "http://example.org/paper.pdf"), doi.merge("pdf_url" => "http://example.org/paper.pdf"), false],
+      "landing page as PDF" => [doi.merge("pdf_url" => doi["paper_url"]), doi.merge("pdf_url" => doi["paper_url"]), false]
     }.each do |name, (source, record, accepted)|
       observed = []
       validate_full_text_record(source, record, name, observed)
@@ -580,6 +614,17 @@ module AgentExports
       observed = []
       validate_full_text_markdown(paper, markdown_content, name, observed)
       assert(observed.empty? == accepted, "full-text regression #{name}: Markdown check did not #{accepted ? 'accept' : 'reject'} fixture", errors)
+    end
+    url = repository_pdf.fetch("pdf_url")
+    {"matching repository PDF" => [url, "PDF", true],
+     "wrong repository PDF" => ["https://example.org/other.pdf", "PDF", false],
+     "unlabeled repository PDF" => [url, "Paper", false]}.each do |name, (target, label, accepted)|
+      observed = []
+      validate_full_text_html(repository_pdf, "<a href=\"#{target}\">#{label} ↗</a>", name, observed)
+      assert(observed.empty? == accepted, "full-text regression #{name}: HTML link validation differs", errors)
+      observed = []
+      validate_full_text_markdown(repository_pdf, "[#{label}](#{target})", name, observed)
+      assert(observed.empty? == accepted, "full-text regression #{name}: Markdown link validation differs", errors)
     end
   end
 
@@ -630,6 +675,35 @@ module AgentExports
     end
     ["../escape", "/absolute", "a/b", "a\\b", "a..b", "a%2fb", "a\nb", "A-title", "-title", "title-"].each do |id|
       assert(!PublicFiles.safe_paper_id?(id), "unsafe record path accepted: #{id.inspect}", errors)
+    end
+  end
+
+  def validate_chapter_citation_regressions(errors)
+    require "jekyll"
+    require_relative "../_plugins/paper_pages"
+    paper = {"id" => "chapter2026example", "title" => "A Chapter", "authors" => "A. Author, B. Author", "first_public" => "2025-01-05", "citation_date" => "2026-09-29", "doi" => "10.1234/chapter", "paper_url" => "https://example.org/manuscript"}
+    publication = {"title" => paper["title"], "author_names" => ["A. Author", "B. Author"], "year" => 2026, "type" => "chapter", "container_title" => "An Edited Book", "pages" => "349-383", "doi" => paper["doi"], "url" => paper["paper_url"], "source_url" => "https://doi.org/10.1234/chapter", "verified_at" => "2026-09-29"}
+    site = Struct.new(:config, :data).new({"url" => "https://example.org"}, {"precursors" => [], "methods" => [], "publications" => {paper["id"] => publication}})
+    validate_canonical_source(paper, publication, errors)
+    citation = Literature.csl(site, paper)
+    bib = Literature.bib(site, paper)
+    validate_publication_format(paper["id"], publication, citation, bib, errors)
+    assert(citation["author"] == publication["author_names"].map { |name| {"literal" => name} } && citation["container-title"] == "An Edited Book" && citation["page"] == "349-383", "chapter generator lost authors, book title or pages", errors)
+    assert(citation.dig("issued", "date-parts") == [[2026]] && citation.dig("custom", "first_public") == "2025-01-05", "chapter generator confused manuscript chronology with publication year", errors)
+    assert(citation["DOI"] == paper["doi"] && citation["URL"] == paper["paper_url"] && !citation.key?("archive") && !citation.key?("genre"), "chapter generator changed publication identity or public manuscript URL", errors)
+    %w[author pages doi url].each do |field|
+      value = field == "author" ? "A. Author and B. Author" : (field == "url" ? paper["paper_url"] : publication[field])
+      assert(bib.include?("#{field} = {#{value}}"), "chapter BibTeX lost #{field}", errors)
+    end
+    [
+      [citation.merge("type" => "article-journal"), bib],
+      [citation, bib.sub("@incollection", "@article")],
+      [citation, bib.sub("@incollection", "@inproceedings")],
+      [citation, bib.sub("booktitle =", "journal =")]
+    ].each do |wrong_csl, wrong_bib|
+      observed = []
+      validate_publication_format(paper["id"], publication, wrong_csl, wrong_bib, observed)
+      assert(!observed.empty?, "chapter format validator accepted a journal or conference citation", errors)
     end
   end
 
@@ -765,6 +839,7 @@ module AgentExports
     validate_comparison_regressions(errors)
     validate_dataset_regressions(errors)
     validate_citation_source_regressions(errors)
+    validate_chapter_citation_regressions(errors)
     validate_doi_preprint_regressions(errors)
     validate_web_publication_regressions(errors)
     validate_full_text_regressions(errors)
@@ -894,7 +969,7 @@ module AgentExports
         published = publication_csl.find { |item| item["id"] == citation_key + "_published" }
         assert(published && csl.first && csl.first.reject { |key, _| key == "id" } == published.reject { |key, _| key == "id" }, "#{id}: DOI-only canonical CSL differs from verified publication", errors)
         assert(entries[citation_key] == publication_bib[citation_key + "_published"], "#{id}: DOI-only canonical BibTeX differs from verified publication", errors)
-        assert(bib.start_with?(publications.dig(id, "type") == "paper-conference" ? "@inproceedings{" : "@article{"), "#{id}: DOI-only BibTeX must use a publication type", errors)
+        validate_publication_format(id, publications.fetch(id), csl.first || {}, bib, errors)
         assert(!visible.match?(/arxiv|preprint citation/i) && !markdown.match?(/arxiv|\[Preprint (?:BibTeX|CSL-JSON)\]/i), "#{id}: DOI-only page invents an arXiv/preprint version", errors)
         assert(!bib.include?("archivePrefix") && !bib.include?("eprint =") && csl.first && !csl.first.key?("archive") && csl.first["genre"] != "Preprint", "#{id}: DOI-only citations contain preprint fields", errors)
       end
@@ -1134,6 +1209,7 @@ module AgentExports
     return unless csl.length == 1 && csl.first.is_a?(Hash)
 
     citation = csl.first
+    validate_publication_format(id, publication, citation, bib, errors)
     key = citation["id"]
     prefix = paper.key?("connection") ? "lit_precursor_" : "lit_"
     assert(key == "#{prefix}#{id.tr('.', '_')}_published", "#{id}: publication citation key collides with or is disconnected from the preprint", errors)

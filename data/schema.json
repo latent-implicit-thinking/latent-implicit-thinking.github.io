@@ -98,7 +98,7 @@ permalink: /data/schema.json
         "arxiv": {"type": "string", "pattern": "^[0-9]{4}\\.[0-9]{4,5}$"},
         "doi": {"type": "string", "pattern": "^10\\.[0-9]{4,9}/\\S+$"},
         "paper_url": {"type": "string", "format": "uri", "description": "Primary source landing page: preprint repository or verified publication."},
-        "pdf_url": {"type": "string", "format": "uri", "pattern": "^https://arxiv\\.org/pdf/[0-9]{4}\\.[0-9]{4,5}$", "description": "Direct arXiv PDF, separate from the source landing page and citation URL."},
+        "pdf_url": {"type": "string", "format": "uri", "pattern": "^https://", "description": "Verified public PDF, separate from the source landing page and citation URL; arXiv records use their matching unversioned PDF."},
         "html_url": {"type": "string", "format": "uri", "description": "Verified full-text HTML: arXiv paper HTML or the original web publication."},
         "code_url": {"type": "string", "format": "uri"},
         "lens": {"$ref": "#/$defs/lensValues"},
@@ -142,7 +142,7 @@ permalink: /data/schema.json
         "first_public": {"type": "string", "format": "date"},
         "citation_date": {"type": "string", "format": "date"},
         "paper_url": {"type": "string", "format": "uri", "description": "Primary source landing page."},
-        "pdf_url": {"type": "string", "format": "uri", "pattern": "^https://arxiv\\.org/pdf/[0-9]{4}\\.[0-9]{4,5}$", "description": "Direct arXiv PDF, separate from the source landing page and citation URL."},
+        "pdf_url": {"type": "string", "format": "uri", "pattern": "^https://", "description": "Verified public PDF, separate from the source landing page and citation URL; arXiv records use their matching unversioned PDF."},
         "connection": {"type": "string"}
       },
       "additionalProperties": false
@@ -245,7 +245,7 @@ permalink: /data/schema.json
         "title": {"type": "string"},
         "author_names": {"type": "array", "items": {"type": "string"}, "minItems": 1},
         "year": {"type": "integer", "minimum": 1900},
-        "type": {"type": "string", "enum": ["paper-conference", "article-journal"]},
+        "type": {"type": "string", "enum": ["paper-conference", "article-journal", "chapter"]},
         "container_title": {"type": "string"},
         "publisher": {"type": "string"},
         "url": {"type": "string", "format": "uri"},

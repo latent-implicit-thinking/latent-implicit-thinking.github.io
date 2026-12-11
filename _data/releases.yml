@@ -1,3 +1,10 @@
+- version: "0.25.0"
+  date: "2026-12-11"
+  title: "Latent reasoning and looped models"
+  changes: ["Added 22 papers on latent reasoning, recurrent computation, and related methods. The collection now contains 623 papers plus eight background papers.", "Updated 2 records for revised papers."]
+  added_papers: ["buckner2025innerspeech", "2508.16817", "ban2026exploration", "maharaj2026intuition", "2612.10529", "2612.07510", "2612.08555", "2612.09015", "2612.09047", "2612.09421", "2612.10105", "2612.10152", "2612.10513", "2612.10865", "2612.11435", "2612.11641", "2612.12434", "2612.12987", "2612.15632", "2612.15928", "2612.16395", "2612.17080"]
+  updated_papers: [{"id": "2605.23605", "fields": ["author_names", "authors", "html_url", "provenance", "summary", "venue"]}, {"id": "2611.39694", "fields": ["author_names", "authors", "html_url", "provenance", "summary"]}]
+
 - version: "0.24.0"
   date: "2026-12-10"
   title: "Latent reasoning and looped models"

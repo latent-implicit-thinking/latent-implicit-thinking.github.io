@@ -39,7 +39,7 @@ For example: {{ method.example }}
 ### {{ paper.first_public }} — {{ paper.title }}
 
 Authors: {{ paper.authors | lit_authors_markdown }}.
-Source: [{% if paper.arxiv %}arXiv:{{ paper.arxiv }}{% elsif paper.source_type == 'web-publication' %}{{ paper.venue }}{% else %}DOI:{{ paper.doi }}{% endif %}]({{ paper.paper_url }}).{% if paper.arxiv %} [PDF](https://arxiv.org/pdf/{{ paper.arxiv }}).{% endif %}{% if paper.html_url %} [HTML]({{ paper.html_url }}).{% endif %} [Entry and citations]({{ '/papers/' | append: paper.id | append: '/' | absolute_url }}).{% if paper.code_url %} [Code]({{ paper.code_url }}).{% endif %}
+Source: [{% if paper.arxiv %}arXiv:{{ paper.arxiv }}{% elsif paper.source_type == 'web-publication' %}{{ paper.venue }}{% else %}DOI:{{ paper.doi }}{% endif %}]({{ paper.paper_url }}).{% if paper.arxiv %} [PDF](https://arxiv.org/pdf/{{ paper.arxiv }}).{% elsif paper.pdf_url %} [PDF]({{ paper.pdf_url }}).{% endif %}{% if paper.html_url %} [HTML]({{ paper.html_url }}).{% endif %} [Entry and citations]({{ '/papers/' | append: paper.id | append: '/' | absolute_url }}).{% if paper.code_url %} [Code]({{ paper.code_url }}).{% endif %}
 {% if paper.preprint %}{{ paper.preprint.repository }} preprint{% if paper.preprint.version %}, version {{ paper.preprint.version }}{% endif %}: {{ paper.citation_date }}.
 {% endif %}
 Categories: {% for value in paper.lens %}{% assign method = site.data.methods | where: 'id', value | first %}{{ method.label }}{% unless forloop.last %}; {% endunless %}{% endfor %}.

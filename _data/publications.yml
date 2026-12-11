@@ -410,3 +410,15 @@
   url: "https://proceedings.mlr.press/v306/huang26l.html"
   source_url: "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26l/huang26l.pdf"
   verified_at: "2026-12-07"
+
+"buckner2025innerspeech":
+  title: "The Talking of the Bot with Itself: Language Models for Inner Speech"
+  author_names: ["Cameron Buckner"]
+  year: 2026
+  type: "chapter"
+  container_title: "Communicating with AI"
+  pages: "349-383"
+  doi: "10.1093/9780191998317.003.0019"
+  url: "https://philsci-archive.pitt.edu/24473/"
+  source_url: "https://api.crossref.org/works/10.1093/9780191998317.003.0019"
+  verified_at: "2026-12-11"

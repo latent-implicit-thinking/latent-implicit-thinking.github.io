@@ -227,8 +227,8 @@ module Literature
     canonical = publication.nil?
     publication ||= canonical_publication(site, paper)
     if publication
-      kind = publication.fetch("type") == "paper-conference" ? "inproceedings" : "article"
-      container = kind == "inproceedings" ? "booktitle" : "journal"
+      kind = {"paper-conference" => "inproceedings", "article-journal" => "article", "chapter" => "incollection"}.fetch(publication.fetch("type"))
+      container = kind == "article" ? "journal" : "booktitle"
       fields = {"title" => " {#{tex(publication.fetch('title'))}} ", "author" => bib_authors(publication.fetch("author_names"), paper),
                 "year" => publication.fetch("year"), container => tex(publication.fetch("container_title"))}
       %w[publisher volume pages doi].each { |field| fields[field] = tex(publication[field]) if publication[field] }
@@ -408,7 +408,7 @@ module Literature
         site.pages << GeneratedPage.new(site, dir + "publication.bib", bib)
         site.pages << GeneratedPage.new(site, dir + "publication.csl.json", JSON.pretty_generate([csl]) + "\n")
       end
-      site.pages << GeneratedPage.new(site, "data/publications.bib", "% Available conference and journal citations. For the complete reading list, use papers.bib.\n" + publication_bib.join("\n"))
+      site.pages << GeneratedPage.new(site, "data/publications.bib", "% Available publication citations. For the complete reading list, use papers.bib.\n" + publication_bib.join("\n"))
       site.pages << GeneratedPage.new(site, "data/publications.csl.json", JSON.pretty_generate(publication_csl) + "\n")
       site.data.fetch("methods").each do |method|
         papers = site.data.fetch("papers").select { |paper| paper.fetch("lens").include?(method["id"]) }

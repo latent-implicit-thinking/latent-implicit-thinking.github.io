@@ -193,7 +193,7 @@ js:
           </div>
           <div class="lit-paper-actions">
             <a href="{{ paper.paper_url }}">Paper ↗</a>
-            {% if paper.arxiv %}<a href="https://arxiv.org/pdf/{{ paper.arxiv }}">PDF ↗</a>{% endif %}
+            {% if paper.arxiv %}<a href="https://arxiv.org/pdf/{{ paper.arxiv }}">PDF ↗</a>{% elsif paper.pdf_url %}<a href="{{ paper.pdf_url }}">PDF ↗</a>{% endif %}
             {% if paper.html_url %}<a href="{{ paper.html_url }}">HTML ↗</a>{% endif %}
             {% if paper.code_url %}<a href="{{ paper.code_url }}">Code ↗</a>{% endif %}
             <a class="lit-record-link" href="{{ '/papers/' | append: paper.id | append: '/' | relative_url }}" aria-label="Details and citations for {{ paper.title | escape }}">Details &amp; citations</a>
