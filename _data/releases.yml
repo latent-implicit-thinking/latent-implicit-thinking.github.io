@@ -1,3 +1,11 @@
+- version: "0.27.2"
+  date: "2026-12-14"
+  title: "Revised papers on latent reasoning"
+  changes: ["Updated the full-text links for MIRAGE, CaLR and BRIDGE. Added WSDM 2027 as the venue for BRIDGE."]
+  search_refreshed_at: "2026-12-14"
+  added_papers: []
+  updated_papers: [{"id": "2606.04627", "fields": ["html_url", "provenance"]}, {"id": "2609.20981", "fields": ["html_url", "provenance"]}, {"id": "2611.07425", "fields": ["html_url", "provenance", "venue"]}]
+
 - version: "0.27.1"
   date: "2026-12-14"
   title: "Literature check"

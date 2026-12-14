@@ -9607,7 +9607,7 @@
   venue: "arXiv"
   arxiv: "2606.04627"
   paper_url: "https://arxiv.org/abs/2606.04627"
-  html_url: "https://arxiv.org/html/2606.04627v2"
+  html_url: "https://arxiv.org/html/2606.04627v3"
   lens: [internalized, continuous]
   representation: [multimodal-latent, continuous-state]
   computation: [parallel, recurrent]
@@ -9616,7 +9616,7 @@
   evidence: [empirical]
   modality: [multimodal, vision]
   summary: "Replaces a mobile agent’s written observations, rationale and predicted next screen with continuous thought slots. Parallel refinement updates these slots, while next-frame feature prediction provides training supervision before action decoding."
-  provenance: "Primary-source literature review, 2026-11-02"
+  provenance: "Primary-source literature review, 2026-12-14"
 
 - id: "2606.04678"
   title: "Test-Time Compute Scaling for ASR with Depth-Conditioned Looped Transformers"
@@ -13149,7 +13149,8 @@
   venue: "arXiv"
   arxiv: "2609.20981"
   paper_url: "https://arxiv.org/abs/2609.20981"
-  provenance: "Primary-source literature search, 2026-10-18"
+  html_url: "https://arxiv.org/html/2609.20981v2"
+  provenance: "Primary-source literature review, 2026-12-14"
   added_at: "2026-10-18"
 
 - id: "2609.21383"
@@ -18000,10 +18001,10 @@
   authors: "Yatong Xiao, Mingjie Sun, Peng Wang, Wenjin Wu, Peng Jiang"
   first_public: "2026-11-05"
   added_at: "2026-11-09"
-  venue: "arXiv"
+  venue: "WSDM 2027"
   arxiv: "2611.07425"
   paper_url: "https://arxiv.org/abs/2611.07425"
-  html_url: "https://arxiv.org/html/2611.07425v1"
+  html_url: "https://arxiv.org/html/2611.07425v2"
   lens: ["continuous", "recurrent"]
   representation: ["continuous-state", "hidden-state"]
   computation: ["recurrent", "hierarchical"]
@@ -18012,7 +18013,7 @@
   evidence: ["empirical"]
   modality: ["language"]
   summary: "Refines a continuous state before generating recommendation identifiers, anchoring that state to semantic codebook clusters during training. Distills a teacher with item-neighborhood information and allocates more recurrent steps to early identifier levels."
-  provenance: "Primary-source literature review, 2026-11-09"
+  provenance: "Primary-source literature review, 2026-12-14"
 
 - id: "2611.07736"
   title: "Extending Reasoning in Typed Decision Models via Adaptive Looping"

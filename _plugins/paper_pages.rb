@@ -392,10 +392,14 @@ module Literature
       release = releases.find do |entry|
         !entry["search_refreshed_at"] || %w[added_papers updated_papers removed_papers].any? { |key| !Array(entry[key]).empty? }
       end || releases.first
-      additions = Array(release["added_papers"])
-      updates = Array(release["updated_papers"]).map { |change| change.fetch("id") }
+      # A second release on the same date must retain the day's earlier edits.
+      same_day = releases.select { |entry| entry["date"] == release["date"] }
+      additions = same_day.flat_map { |entry| Array(entry["added_papers"]) }
+      updates = same_day.flat_map { |entry| Array(entry["updated_papers"]) }.map { |change| change.fetch("id") }
+      removals = same_day.flat_map { |entry| Array(entry["removed_papers"]) }
       changed_ids = additions | updates
-      update_hub_sitemap_dates(site, release, papers.select { |paper| additions.include?(paper["id"]) })
+      added_papers = papers.select { |paper| additions.include?(paper["id"]) }
+      update_hub_sitemap_dates(site, release.fetch("date").to_s, added_papers, removals)
       publications = site.data.fetch("publications", {})
       publication_bib, publication_csl = [], []
       records.each do |paper|
@@ -465,10 +469,8 @@ module Literature
 
     private
 
-    def update_hub_sitemap_dates(site, release, additions)
-      paper_date = release.fetch("date").to_s
+    def update_hub_sitemap_dates(site, paper_date, additions, removals)
       added_methods = additions.flat_map { |paper| paper.fetch("lens") }.uniq
-      removals = Array(release["removed_papers"])
       site.pages.each do |page|
         date = paper_date
         changed = case page.url
