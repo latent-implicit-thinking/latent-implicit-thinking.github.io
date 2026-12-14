@@ -1,3 +1,10 @@
+- version: "0.28.0"
+  date: "2026-12-14"
+  title: "Hidden states, recurrent depth and arithmetic reasoning"
+  changes: ["Added four papers on controlling a language model’s recurrent depth, sharing hidden states between models, comparing explanations for chain of thought, and testing whether a model uses the carry it writes down in addition."]
+  search_refreshed_at: "2026-12-14"
+  added_papers: ["umar2026latentrecurrentdepthlm", "zhang2026theoreticalmap", "huang2026rise", "patil2026trace"]
+
 - version: "0.27.3"
   date: "2026-12-14"
   title: "Revisions to latent reasoning and looped transformer papers"

@@ -6652,6 +6652,29 @@
   evidence: ["empirical"]
   modality: ["language"]
 
+- id: "umar2026latentrecurrentdepthlm"
+  title: "LatentRecurrentDepthLM: An Open-Source Framework for Recurrent-Depth Language Models with Controllable Test-Time Compute"
+  authors: "Ahsan Umar"
+  author_names: ["Ahsan Umar"]
+  first_public: "2026-02-24"
+  citation_date: "2026-02-24"
+  added_at: "2026-12-14"
+  venue: "EngrXiv"
+  doi: "10.31224/6512"
+  preprint: {"repository": "EngrXiv", "version": "1", "source_url": "https://engrxiv.org/preprint/view/6512/version/8478", "verified_at": "2026-12-14"}
+  paper_url: "https://doi.org/10.31224/6512"
+  pdf_url: "https://engrxiv.org/preprint/download/6512/10668"
+  code_url: "https://github.com/codewithdark-git/LatentRecurrentDepthLM"
+  summary: "Implements a recurrent language model in PyTorch. A shared transformer block refines the hidden state several times before predicting a token. Training samples a loop count for each batch, and users set the count at inference."
+  provenance: "Primary-source literature review, 2026-12-14"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent"]
+  training: ["pretraining"]
+  questions: ["architecture", "controllability"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "2602.22441"
   title: "How Do Latent Reasoning Methods Perform Under Weak and Strong Supervision?"
   authors: "Yingqian Cui, Zhenwei Dai, Bing He, Zhan Shi, Hui Liu, Rui Sun, Zhiji Liu, Yue Xing, Jiliang Tang, Benoit Dumoulin"
@@ -7393,6 +7416,27 @@
   evidence: ["probing", "mechanistic"]
   modality: ["language"]
   arxiv: "2604.04902"
+
+- id: "zhang2026theoreticalmap"
+  title: "Theoretical Map of Thought Chains: Evaluating Explanatory Power Based on Task-Theory Matching"
+  authors: "Youtian Zhang"
+  author_names: ["Youtian Zhang"]
+  first_public: "2026-04-06"
+  added_at: "2026-12-14"
+  venue: "ITM Web of Conferences 2026"
+  doi: "10.1051/itmconf/20268403012"
+  link_doi: false
+  paper_url: "https://www.researchgate.net/publication/403541656_Theoretical_Map_of_Thought_Chains_Evaluating_Explanatory_Power_Based_on_Task-Theory_Matching"
+  code_url: "https://github.com/Htian-66/CoT"
+  summary: "Compares six explanations for why chain of thought helps across ten tasks. Zhang analyzes five-digit multiplication separately because the gain from hidden-state reasoning was much larger there than on the other tasks."
+  provenance: "Primary-source literature review, 2026-12-14"
+  lens: ["analysis"]
+  representation: ["hidden-state", "discrete-token"]
+  computation: ["depth-wise", "token-wise"]
+  training: ["analysis-only"]
+  questions: ["theory", "evaluation"]
+  evidence: ["survey"]
+  modality: ["language", "symbolic"]
 
 - id: "2604.06374"
   title: "The Illusion of Superposition? A Principled Analysis of Latent Thinking in Language Models"
@@ -11254,6 +11298,27 @@
   modality: ["language"]
   arxiv: "2607.16051"
 
+- id: "huang2026rise"
+  title: "Sharing Beyond Decision: Deep Collaboration between Large Language Models via Representation Ensemble"
+  authors: "Yichong Huang, Xiaocheng Feng, Jinlan Fu, Xiachong Feng, Baohang Li, Zekai Ye, Libo Qin, Hao Fei, See-Kiong Ng, Bing Qin"
+  author_names: ["Yichong Huang", "Xiaocheng Feng", "Jinlan Fu", "Xiachong Feng", "Baohang Li", "Zekai Ye", "Libo Qin", "Hao Fei", "See-Kiong Ng", "Bing Qin"]
+  first_public: "2026-07-17"
+  added_at: "2026-12-14"
+  venue: "TACL 2026"
+  doi: "10.1162/tacl.a.773"
+  link_doi: false
+  paper_url: "https://aclanthology.org/2026.tacl-1.79/"
+  pdf_url: "https://aclanthology.org/2026.tacl-1.79.pdf"
+  summary: "RISE aligns hidden states from several language models and combines them before the central model predicts the next token. On TriviaQA, two models using RISE together answered questions that both got wrong individually."
+  provenance: "Primary-source literature review, 2026-12-14"
+  lens: ["continuous"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise", "parallel"]
+  training: ["inference-only"]
+  questions: ["architecture", "capability"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "2607.16872"
   title: "Trace-Based On-Policy Distillation for Masked Diffusion Language Models"
   authors: "Haolin Ren, Ziyang Huang, Chenhao Yuan, Jun Zhao, Kang Liu"
@@ -11708,6 +11773,32 @@
   evidence: ["empirical"]
   modality: ["language"]
   arxiv: "2608.02870"
+
+- id: "patil2026trace"
+  title: "The Trace Is Not the State: A Counterfactual Test of What Controls Multi-Digit Addition"
+  previous_titles: ["The Trace Is Not the State: Finding What Controls Multi-Digit Addition"]
+  authors: "Tanmay Patil"
+  author_names: ["Tanmay Patil"]
+  first_public: "2026-08-03"
+  first_public_note: "Patil first posted the paper on SSRN and deposited the revised manuscript on viXra in October."
+  first_public_source: "https://api.crossref.org/works/10.2139/ssrn.7165998"
+  citation_date: "2026-08-03"
+  added_at: "2026-12-14"
+  venue: "SSRN"
+  doi: "10.2139/ssrn.7165998"
+  link_doi: false
+  preprint: {"repository": "SSRN", "source_url": "https://api.crossref.org/works/10.2139/ssrn.7165998", "verified_at": "2026-12-14"}
+  paper_url: "https://vixra.org/abs/2610.0041"
+  pdf_url: "https://vixra.org/pdf/2610.0041v1.pdf"
+  summary: "Proposes a test for whether a model uses the carry it writes down when adding numbers. The test changes the carry in hidden activations, written steps, or both, then checks whether each later step follows the edited carry."
+  provenance: "Primary-source literature review, 2026-12-14"
+  lens: ["analysis"]
+  representation: ["hidden-state", "discrete-token"]
+  computation: ["token-wise", "depth-wise"]
+  training: ["analysis-only"]
+  questions: ["interpretability", "evaluation"]
+  evidence: ["mechanistic"]
+  modality: ["language", "symbolic"]
 
 - id: "2608.03263"
   title: "The Ignition Is Real, and It Lives at the Readout: Latent composition, difficulty-clocked ignition, and the interface-constituted commit in a recurrent-depth reasoner"

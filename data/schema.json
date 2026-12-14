@@ -97,6 +97,7 @@ permalink: /data/schema.json
         "source_type": {"type": "string", "enum": ["web-publication"]},
         "arxiv": {"type": "string", "pattern": "^[0-9]{4}\\.[0-9]{4,5}$"},
         "doi": {"type": "string", "pattern": "^10\\.[0-9]{4,9}/\\S+$"},
+        "link_doi": {"type": "boolean", "description": "Whether to link the displayed DOI to the resolver."},
         "paper_url": {"type": "string", "format": "uri", "description": "Primary source landing page: preprint repository or verified publication."},
         "pdf_url": {"type": "string", "format": "uri", "pattern": "^https://", "description": "Verified public PDF, separate from the source landing page and citation URL; arXiv records use their matching unversioned PDF."},
         "html_url": {"type": "string", "format": "uri", "description": "Verified full-text HTML: arXiv paper HTML or the original web publication."},

@@ -988,3 +988,31 @@
   url: "https://arxiv.org/abs/2607.16972"
   source_url: "https://arxiv.org/pdf/2607.16972v2"
   verified_at: "2026-12-14"
+
+"zhang2026theoreticalmap":
+  title: "Theoretical Map of Thought Chains: Evaluating Explanatory Power Based on Task-Theory Matching"
+  author_names: ["Youtian Zhang"]
+  year: 2026
+  container_title: "ITM Web of Conferences"
+  type: "article-journal"
+  volume: "84"
+  article_number: "03012"
+  publisher: "EDP Sciences"
+  doi: "10.1051/itmconf/20268403012"
+  url: "https://www.researchgate.net/publication/403541656_Theoretical_Map_of_Thought_Chains_Evaluating_Explanatory_Power_Based_on_Task-Theory_Matching"
+  source_url: "https://www.researchgate.net/publication/403541656_Theoretical_Map_of_Thought_Chains_Evaluating_Explanatory_Power_Based_on_Task-Theory_Matching"
+  verified_at: "2026-12-14"
+
+"huang2026rise":
+  title: "Sharing Beyond Decision: Deep Collaboration between Large Language Models via Representation Ensemble"
+  author_names: ["Yichong Huang", "Xiaocheng Feng", "Jinlan Fu", "Xiachong Feng", "Baohang Li", "Zekai Ye", "Libo Qin", "Hao Fei", "See-Kiong Ng", "Bing Qin"]
+  year: 2026
+  container_title: "Transactions of the Association for Computational Linguistics"
+  type: "article-journal"
+  volume: "14"
+  pages: "1765-1787"
+  publisher: "MIT Press"
+  doi: "10.1162/tacl.a.773"
+  url: "https://aclanthology.org/2026.tacl-1.79/"
+  source_url: "https://aclanthology.org/2026.tacl-1.79/"
+  verified_at: "2026-12-14"
