@@ -583,3 +583,388 @@
   url: "https://arxiv.org/abs/2511.19418"
   source_url: "https://api.crossref.org/works/10.1007/978-3-032-37359-5_25"
   verified_at: "2026-12-14"
+
+"afzal2025knowing":
+  title: "Knowing Before Saying: LLM Representations Encode Information About Chain-of-Thought Success Before Completion"
+  author_names: ["Anum Afzal", "Florian Matthes", "Gal Chechik", "Yftah Ziser"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2025"
+  pages: "12791-12806"
+  url: "https://aclanthology.org/2025.findings-acl.662/"
+  source_url: "https://aclanthology.org/2025.findings-acl.662/"
+  verified_at: "2026-12-14"
+  doi: "10.18653/v1/2025.findings-acl.662"
+
+"zhang2026iris":
+  title: "IRIS: Iterative Refinement of Internal States for Safer Language Models"
+  author_names: ["Beize Zhang", "Yuchen Feng", "Peize Li", "Zhitong Zhu", "Peng Fu", "Mu Weimin", "Zheng Lin", "Weiping Wang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  pages: "19288-19302"
+  url: "https://aclanthology.org/2026.findings-emnlp.912/"
+  source_url: "https://aclanthology.org/2026.findings-emnlp.912/"
+  verified_at: "2026-12-14"
+  doi: "10.18653/2026.findings-emnlp.912"
+
+"lee2026quality":
+  title: "When Quality Filters Backfire: Agreement-Based Latent Filtering Hurts Bootstrap Pretraining"
+  author_names: ["Suan Lee", "JaeSeong Kim"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026"
+  pages: "2672-2687"
+  url: "https://aclanthology.org/2026.findings-aacl.137/"
+  source_url: "https://aclanthology.org/2026.findings-aacl.137/"
+  verified_at: "2026-12-14"
+  doi: "10.18653/2026.findings-aacl.137"
+
+"jin2026mirage":
+  title: "The Mirage of Explainability: A Survey on Chain-of-Thought Faithfulness in Large Language Models"
+  author_names: ["Xi Jin", "Lechen Qi", "Houfeng Wang", "Liangming Pan"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "14122-14136"
+  url: "https://aclanthology.org/2026.emnlp-main.614/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.614/"
+  verified_at: "2026-12-14"
+  doi: "10.18653/2026.emnlp-main.614"
+
+"potapczynski2026linear":
+  title: "Understanding and Relaxing the Limitations of Transformers for Linear Algebra"
+  author_names: ["Andres Potapczynski", "Alex Ali", "Andrew Gordon Wilson"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "92355-92383"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/94f7c80260eea8d52a5c0ec7b1637c04-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/94f7c80260eea8d52a5c0ec7b1637c04-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"jiang2026equilibrium":
+  title: "Equilibrium Language Models"
+  author_names: ["Yikun Jiang", "Huanyu Wang", "Tianhong Ding", "Wenhu Zhang", "Yiming Wu", "Hanbin Zhao", "John C.S. Lui"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "58783-58806"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6041ba59d44d7d1c150334b8bb02497c-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6041ba59d44d7d1c150334b8bb02497c-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"zheng2026chaingpt":
+  title: "ChainGPT: Dual-Reasoning Model with Recurrent Depth and Multi-Rank State Updates"
+  author_names: ["Yunao Zheng", "Xiaojie Wang", "Lei Ren", "Wei Chen"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "71606-71633"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/74aec30590e07dbe2e29879f9df14fb2-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/74aec30590e07dbe2e29879f9df14fb2-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"li2026sonata":
+  title: "Adaptive Thinking: Large Language Models Know When to Think in Latent Space"
+  author_names: ["Pingzhi Li", "Bairu Hou", "Yun Zhu", "Yihao Feng", "Ke Ye", "Tao Lei", "Zhifeng Chen", "Tianlong Chen", "Xianzhi Du"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "93424-93440"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/96dd7b14cde7e0a5194eceedafb2f249-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/96dd7b14cde7e0a5194eceedafb2f249-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"oytac2026trlm":
+  title: "TRLM: Shared-Weight Recursive Reasoning for Non-Autoregressive Language Generation"
+  author_names: ["Doğa Oytaç"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the Second BabyLM Workshop"
+  pages: "358-368"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.babylm-main.29/"
+  source_url: "https://aclanthology.org/2026.babylm-main.29/"
+  verified_at: "2026-12-14"
+  doi: "10.18653/2026.babylm-main.29"
+
+"haller2026puzzle":
+  title: "From Puzzle-Solver to Language Model: Recurrent Inductive Bias, Data Scale, and Benchmark Validity in BabyLM"
+  author_names: ["Patrick Haller", "Filipe Laitenberger", "Jonas Golde", "Alan Akbik"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the Second BabyLM Workshop"
+  pages: "722-734"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.babylm-main.57/"
+  source_url: "https://aclanthology.org/2026.babylm-main.57/"
+  verified_at: "2026-12-14"
+  doi: "10.18653/2026.babylm-main.57"
+
+"sasidhar2026depth":
+  title: "When Does Depth Recursion Pay? A Parameter-Matched Study of Weight-Tied Hybrid Transformers on 100M Unique Words"
+  author_names: ["Aditya Sasidhar"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the Second BabyLM Workshop"
+  pages: "123-133"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.babylm-main.10/"
+  source_url: "https://aclanthology.org/2026.babylm-main.10/"
+  verified_at: "2026-12-14"
+  doi: "10.18653/2026.babylm-main.10"
+
+"yang2026loopcoder":
+  title: "LoopCoder: Scaling Code Intelligence via Looped Language Models"
+  author_names: ["Jian Yang", "Wei Zhang", "Shawn Guo", "Yizhi Li", "Lin Jing", "Zhengmao Ye", "Shark Liu", "Yuyang Song", "Jiajun Wu", "Che Liu", "Tunny Zheng", "Leo L", "Xi Lin", "Chuan Hao", "Ran Tao", "Yan Xing", "Jianzhou Wang", "Mingjie Tang", "Aishan Liu", "Zhoujun Li", "Xianglong Liu", "Weifeng Lv", "Bryan Dai"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  doi: "10.18653/v1/2026.findings-acl.796"
+  pages: "16209-16223"
+  url: "https://aclanthology.org/2026.findings-acl.796/"
+  source_url: "https://aclanthology.org/2026.findings-acl.796.pdf"
+  verified_at: "2026-12-14"
+
+"long2026latentreasoning":
+  title: "Are Latent Reasoning Tokens Unnecessary for Model Performance?"
+  author_names: ["Austin Long", "Colin Paterson", "Jing Xu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 9th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP"
+  doi: "10.18653/2026.blackboxnlp-1.70"
+  pages: "1223-1232"
+  url: "https://aclanthology.org/2026.blackboxnlp-1.70/"
+  source_url: "https://aclanthology.org/2026.blackboxnlp-1.70/"
+  verified_at: "2026-12-14"
+
+"dong2026itot":
+  title: "Thinking Without Speaking: Efficient Tree of Thoughts Reasoning via Latent Steering"
+  author_names: ["Zhanshuo Dong", "Zhenyu Wen", "Xiong Li", "Jie Su", "Jianbin Qin", "Ye Yuan", "Zhen Hong"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  doi: "10.18653/2026.emnlp-main.224"
+  pages: "5182-5202"
+  url: "https://aclanthology.org/2026.emnlp-main.224/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.224/"
+  verified_at: "2026-12-14"
+
+"2510.01591":
+  title: "Your Reasoning Model is Secretly a Reward Model - Optimization-Free Verification from Experience"
+  author_names: ["Zhenwen Liang", "Ruosen Li", "Yujun Zhou", "Linfeng Song", "Dian Yu", "Xinya Du", "Haitao Mi", "Dong Yu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  doi: "10.18653/v1/2026.acl-long.788"
+  pages: "17358-17372"
+  url: "https://aclanthology.org/2026.acl-long.788/"
+  source_url: "https://aclanthology.org/2026.acl-long.788/"
+  verified_at: "2026-12-14"
+
+"miles2026weighttied":
+  title: "Weight-Tied Looped Depth for Data-Constrained Pretraining"
+  author_names: ["Sebastian Miles"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the Second BabyLM Workshop"
+  doi: "10.18653/2026.babylm-main.41"
+  pages: "525-538"
+  url: "https://aclanthology.org/2026.babylm-main.41/"
+  source_url: "https://aclanthology.org/2026.babylm-main.41/"
+  verified_at: "2026-12-14"
+
+"kamzela2026iterative":
+  title: "Scaling Compute Instead of Parameters: Exploring Iterative Transformers for Data-Efficient Language Modeling"
+  author_names: ["Wiktor Kamzela", "Ondřej Dušek", "Mateusz Lango"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the Second BabyLM Workshop"
+  doi: "10.18653/2026.babylm-main.54"
+  pages: "678-688"
+  url: "https://aclanthology.org/2026.babylm-main.54/"
+  source_url: "https://aclanthology.org/2026.babylm-main.54/"
+  verified_at: "2026-12-14"
+
+"storai2025smarter":
+  title: "Smarter, Not Harder: Training-Free Adaptive Computation for Transformers"
+  author_names: ["Romain Storaï", "Jaeseong Lee", "Seung-won Hwang"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2025"
+  doi: "10.18653/v1/2025.findings-acl.426"
+  pages: "8147-8155"
+  url: "https://aclanthology.org/2025.findings-acl.426/"
+  source_url: "https://aclanthology.org/2025.findings-acl.426/"
+  verified_at: "2026-12-14"
+
+"yan2025lean":
+  title: "From Long to Lean: Performance-aware and Adaptive Chain-of-Thought Compression via Multi-round Refinement"
+  author_names: ["JianZhi Yan", "Le Liu", "Youcheng Pan", "Shiwei Chen", "Zike Yuan", "Yang Xiang", "Buzhou Tang"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+  doi: "10.18653/v1/2025.emnlp-main.618"
+  pages: "12279-12295"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2025.emnlp-main.618/"
+  source_url: "https://aclanthology.org/2025.emnlp-main.618/"
+  verified_at: "2026-12-14"
+
+"chen2026condenseflow":
+  title: "CondenseFlow: Scalable Latent Space Collaboration via Semantic Compression for Multi-Agent Systems"
+  author_names: ["Xiaoyu Chen", "Fengge Wu", "Junsuo Zhao", "Yun Fan"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  doi: "10.18653/v1/2026.findings-acl.669"
+  pages: "13694-13712"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.findings-acl.669/"
+  source_url: "https://aclanthology.org/2026.findings-acl.669/"
+  verified_at: "2026-12-14"
+
+"li2026zerotoken":
+  title: "Efficient Transformer Parameter Reuse via Zero-Token Mechanism"
+  author_names: ["Guanghao Li", "Wenhao Jiang", "Li Shen", "Ming Tang", "Chun Yuan"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  doi: "10.18653/v1/2026.findings-acl.711"
+  pages: "14498-14515"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.findings-acl.711/"
+  source_url: "https://aclanthology.org/2026.findings-acl.711/"
+  verified_at: "2026-12-14"
+
+"jiang2026silently":
+  title: "Thinking Silently for Patent Claim Generation"
+  author_names: ["Lekang Jiang", "Wenjun Sun", "Stephan Goetz"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026"
+  doi: "10.18653/2026.findings-aacl.18"
+  pages: "329-341"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.findings-aacl.18/"
+  source_url: "https://aclanthology.org/2026.findings-aacl.18/"
+  verified_at: "2026-12-14"
+
+"chen2026latentguide":
+  title: "Latent-Guided Reasoning: Empowering Small LLMs with Large-Model Thinking"
+  author_names: ["Hanzhu Chen", "Lin Yang", "Jie Wang", "Junhao Yan", "Zhe Wang", "Xize Liang", "Jianye Hao"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "64406-64434"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6958e9d0f5a76d54ff97da8c45f4d52e-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/6958e9d0f5a76d54ff97da8c45f4d52e-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"shen2026dare":
+  title: "Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing"
+  author_names: ["Yixian Shen", "Qi Bi", "Zihan Wang", "Zhiheng Yang", "Changshuo Wang", "Zhi Zhang", "Prayag Tiwari", "Andy D. Pimentel", "Anuj Pathania"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "45590-45623"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4bd2ab7c614bc9ce646ba5559bb1fa67-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4bd2ab7c614bc9ce646ba5559bb1fa67-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"2503.09573":
+  title: "Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models"
+  author_names: ["Marianne Arriola", "Aaron Kerem Gokaslan", "Justin T. Chiu", "Zhihan Yang", "Zhixuan Qi", "Jiaqi Han", "Subham Sekhar Sahoo", "Volodymyr Kuleshov"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "50726-50753"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7ede97c3e082c6df10a8d6103a2eebd2-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7ede97c3e082c6df10a8d6103a2eebd2-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"zhang2026modr":
+  title: "MoDr: Mixture-of-Depth-Recurrent Transformers for Test-Time Reasoning"
+  author_names: ["Xiaojing Zhang", "Haifeng Wu", "Gang He", "Jiyang Shen", "Bochen Lyu", "Zhanxing Zhu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "85952-85975"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8a81180649011d1690e05c68bfeaa57c-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8a81180649011d1690e05c68bfeaa57c-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"zhao2026compositional":
+  title: "Compositional Learning and Recurrent Reasoning for Continual Skill Acquisition"
+  author_names: ["Zixuan Zhao"]
+  year: 2026
+  type: "thesis"
+  container_title: "University of Chicago"
+  doi: "10.6082/3bqxj-ezs03"
+  url: "https://knowledge.uchicago.edu/records/3bqxj-ezs03"
+  source_url: "https://knowledge.uchicago.edu/records/3bqxj-ezs03"
+  verified_at: "2026-12-14"
+
+"jiang2025curriculum":
+  title: "Teach Small Models to Reason by Curriculum Distillation"
+  author_names: ["Wangyi Jiang", "Yaojie Lu", "Hongyu Lin", "Xianpei Han", "Le Sun"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+  doi: "10.18653/v1/2025.emnlp-main.376"
+  pages: "7412-7422"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2025.emnlp-main.376/"
+  source_url: "https://aclanthology.org/2025.emnlp-main.376/"
+  verified_at: "2026-12-14"
+
+"kim2026amortizing":
+  title: "Amortizing Self-Correction for Continual Embodied Adaptation"
+  author_names: ["Woo Kyung Kim", "Jooyoung Kim", "Minjong Yoo", "Honguk Woo"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  doi: "10.18653/2026.aacl-long.264"
+  pages: "5858-5878"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.aacl-long.264/"
+  source_url: "https://aclanthology.org/2026.aacl-long.264/"
+  verified_at: "2026-12-14"
+
+"chiu2026probing":
+  title: "Probing Functional Correctness in Diffusion Language Models"
+  author_names: ["Guan-Ming Chiu", "Jeng-Yue Liu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop)"
+  doi: "10.18653/v1/2026.acl-srw.15"
+  pages: "163-172"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.acl-srw.15/"
+  source_url: "https://aclanthology.org/2026.acl-srw.15/"
+  verified_at: "2026-12-14"
+
+"li2026gotr1":
+  title: "GoT-R1: Internalizing Graph-of-Thought via Structural Reinforcement for High-Density Reasoning"
+  author_names: ["Zuchao Li", "Qiwei Li", "Yao Yao", "Hai Zhao", "Lefei Zhang", "Bo Du"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  doi: "10.18653/v1/2026.findings-acl.352"
+  pages: "7090-7104"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.findings-acl.352/"
+  source_url: "https://aclanthology.org/2026.findings-acl.352/"
+  verified_at: "2026-12-14"
+
+"2509.24704":
+  title: "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents"
+  author_names: ["Guibin Zhang", "Muxin Fu", "Shuicheng Yan"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "22555-22588"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/26407588dfb08e48c459c074ab6adb7d-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/file/26407588dfb08e48c459c074ab6adb7d-Paper-Conference.pdf"
+  verified_at: "2026-12-14"

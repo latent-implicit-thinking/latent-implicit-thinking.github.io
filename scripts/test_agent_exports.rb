@@ -336,7 +336,7 @@ module AgentExports
     required.each { |field| assert(publication.key?(field) && publication[field] != "", "#{id}: publication lacks #{field}", errors) }
     names = publication["author_names"]
     assert(names.is_a?(Array) && !names.empty? && names.all? { |name| name.is_a?(String) && !name.strip.empty? }, "#{id}: publication authors must be an ordered name array", errors)
-    assert(%w[paper-conference article-journal chapter].include?(publication["type"]), "#{id}: publication type must identify a conference paper, journal article or book chapter", errors)
+    assert(%w[paper-conference article-journal chapter thesis].include?(publication["type"]), "#{id}: unsupported publication type", errors)
     year = publication["year"]
     assert(year.is_a?(Integer) && year >= record.fetch("first_public").to_s[0, 4].to_i && year <= Date.today.year, "#{id}: publication year is not a plausible verified year", errors)
     %w[url source_url].each do |field|
@@ -359,13 +359,21 @@ module AgentExports
   end
 
   def validate_publication_format(id, publication, citation, bib, errors)
-    kind = {"paper-conference" => "inproceedings", "article-journal" => "article", "chapter" => "incollection"}[publication["type"]]
-    container = kind == "article" ? "journal" : "booktitle"
-    other_container = container == "journal" ? "booktitle" : "journal"
+    kind = {"paper-conference" => "inproceedings", "article-journal" => "article", "chapter" => "incollection", "thesis" => "phdthesis"}[publication["type"]]
+    container = {"article" => "journal", "phdthesis" => "school"}.fetch(kind, "booktitle")
+    other_containers = %w[journal booktitle school] - [container]
     assert(citation["type"] == publication["type"], "#{id}: CSL publication type differs", errors)
     assert(kind && bib.start_with?("@#{kind}{"), "#{id}: BibTeX publication type differs", errors)
     title = publication.fetch("container_title").gsub(/[&%_#$]/) { |char| "\\#{char}" }
-    assert(bib.include?("#{container} = {#{title}}") && !bib.match?(/^\s*#{other_container}\s*=/), "#{id}: BibTeX publication container differs", errors)
+    assert(bib.include?("#{container} = {#{title}}") && !bib.match?(/^\s*(?:#{other_containers.join('|')})\s*=/), "#{id}: BibTeX publication container differs", errors)
+    if publication["type"] == "thesis"
+      assert(citation["genre"] == "PhD thesis" && citation["publisher"] == publication["container_title"] && !citation.key?("container-title"), "#{id}: CSL thesis needs its degree and university", errors)
+    else
+      assert(citation["container-title"] == publication["container_title"] && citation["publisher"] == publication["publisher"], "#{id}: publication venue or publisher differs from verified metadata", errors)
+    end
+    unless publication.key?("doi")
+      assert(!citation.key?("DOI") && !bib.match?(/^\s*doi\s*=/i), "#{id}: citation invented a DOI", errors)
+    end
   end
 
   def arxiv_source?(paper)
@@ -383,10 +391,10 @@ module AgentExports
   def source_identifier(paper)
     kind, value = if arxiv_source?(paper)
                     ["arXiv", paper.fetch("id")]
-                  elsif web_publication?(paper)
-                    ["URL", paper.fetch("paper_url")]
-                  else
+                  elsif paper["doi"]
                     ["DOI", paper["doi"]]
+                  else
+                    ["URL", paper.fetch("paper_url")]
                   end
     {"@type" => "PropertyValue", "propertyID" => kind, "value" => value}
   end
@@ -648,10 +656,12 @@ module AgentExports
     validate_publication_source(id, publication, paper, errors)
     return unless publication.is_a?(Hash)
 
-    assert(paper["doi"].to_s.match?(%r{\A10\.\d{4,9}/\S+\z}) && paper["doi"] == publication["doi"], "#{id}: DOI-only entry needs the verified publication DOI", errors)
-    assert(paper["paper_url"] == publication["url"], "#{id}: DOI-only entry must link to its verified publication", errors)
-    assert(paper["title"] == publication["title"] && paper["authors"].to_s.split(", ") == publication["author_names"], "#{id}: DOI-only title and authors must match the publication", errors)
-    assert(paper.fetch("citation_date", paper["first_public"]).to_s[0, 4].to_i == publication["year"], "#{id}: DOI-only citation date must match publication year", errors)
+    unless publication["type"] == "paper-conference" && !publication.key?("doi") && !paper.key?("doi")
+      assert(paper["doi"].to_s.match?(%r{\A10\.\d{4,9}/\S+\z}) && paper["doi"] == publication["doi"], "#{id}: missing or mismatched publication DOI", errors)
+    end
+    assert(paper["paper_url"] == publication["url"], "#{id}: publication entry must link to its verified publication", errors)
+    assert(paper["title"] == publication["title"] && paper["authors"].to_s.split(", ") == publication["author_names"], "#{id}: publication title and authors must match the publication", errors)
+    assert(paper.fetch("citation_date", paper["first_public"]).to_s[0, 4].to_i == publication["year"], "#{id}: publication citation date must match publication year", errors)
   end
 
   def validate_citation_source_regressions(errors)
@@ -705,6 +715,32 @@ module AgentExports
       validate_publication_format(paper["id"], publication, wrong_csl, wrong_bib, observed)
       assert(!observed.empty?, "chapter format validator accepted a journal or conference citation", errors)
     end
+  end
+
+  def validate_proceedings_and_thesis_regressions(errors)
+    require "jekyll"
+    require_relative "../_plugins/paper_pages"
+    paper = {"id" => "author2026paper", "title" => "A Paper", "authors" => "A. Author", "first_public" => "2025-10-08", "citation_date" => "2026-04-20", "paper_url" => "https://example.org/proceedings/paper"}
+    publication = {"title" => paper["title"], "author_names" => ["A. Author"], "year" => 2026, "type" => "paper-conference", "container_title" => "Example Conference", "pages" => "17-28", "url" => paper["paper_url"], "source_url" => paper["paper_url"], "verified_at" => "2026-04-20"}
+    site = Struct.new(:config, :data).new({"url" => "https://example.org"}, {"precursors" => [], "methods" => [], "publications" => {paper["id"] => publication}})
+    validate_canonical_source(paper, publication, errors)
+    citation, bib = Literature.csl(site, paper), Literature.bib(site, paper)
+    validate_publication_format(paper["id"], publication, citation, bib, errors)
+    assert(citation["URL"] == paper["paper_url"] && bib.include?("url = {#{paper['paper_url']}}") && source_identifier(paper)["value"] == paper["paper_url"], "proceedings URL lost", errors)
+    assert(citation["page"] == "17-28" && citation.dig("issued", "date-parts") == [[2026]] && citation.dig("custom", "first_public") == "2025-10-08", "proceedings pages or chronology lost", errors)
+    [publication.merge("url" => "https://example.org/other"), publication.merge("type" => "article-journal"), publication.merge("doi" => "10.1234/unmatched")].each do |bad|
+      observed = []
+      validate_canonical_source(paper, bad, observed)
+      assert(!observed.empty?, "accepted unverified publication identity", errors)
+    end
+
+    paper["doi"] = "10.1234/thesis"
+    publication.merge!("type" => "thesis", "container_title" => "Example University", "doi" => paper["doi"])
+    publication.delete("pages")
+    validate_canonical_source(paper, publication, errors)
+    citation, bib = Literature.csl(site, paper), Literature.bib(site, paper)
+    validate_publication_format(paper["id"], publication, citation, bib, errors)
+    assert(citation["DOI"] == paper["doi"] && !citation.key?("page") && !bib.include?("pages ="), "thesis DOI or pagination differs", errors)
   end
 
   def validate_doi_preprint_regressions(errors)
@@ -840,6 +876,7 @@ module AgentExports
     validate_dataset_regressions(errors)
     validate_citation_source_regressions(errors)
     validate_chapter_citation_regressions(errors)
+    validate_proceedings_and_thesis_regressions(errors)
     validate_doi_preprint_regressions(errors)
     validate_web_publication_regressions(errors)
     validate_full_text_regressions(errors)
@@ -967,11 +1004,11 @@ module AgentExports
         validate_doi_preprint_artifacts(paper, record, csl.first || {}, bib, visible, markdown, errors)
       elsif !preprint
         published = publication_csl.find { |item| item["id"] == citation_key + "_published" }
-        assert(published && csl.first && csl.first.reject { |key, _| key == "id" } == published.reject { |key, _| key == "id" }, "#{id}: DOI-only canonical CSL differs from verified publication", errors)
-        assert(entries[citation_key] == publication_bib[citation_key + "_published"], "#{id}: DOI-only canonical BibTeX differs from verified publication", errors)
+        assert(published && csl.first && csl.first.reject { |key, _| key == "id" } == published.reject { |key, _| key == "id" }, "#{id}: publication canonical CSL differs from verified publication", errors)
+        assert(entries[citation_key] == publication_bib[citation_key + "_published"], "#{id}: publication canonical BibTeX differs from verified publication", errors)
         validate_publication_format(id, publications.fetch(id), csl.first || {}, bib, errors)
-        assert(!visible.match?(/arxiv|preprint citation/i) && !markdown.match?(/arxiv|\[Preprint (?:BibTeX|CSL-JSON)\]/i), "#{id}: DOI-only page invents an arXiv/preprint version", errors)
-        assert(!bib.include?("archivePrefix") && !bib.include?("eprint =") && csl.first && !csl.first.key?("archive") && csl.first["genre"] != "Preprint", "#{id}: DOI-only citations contain preprint fields", errors)
+        assert(!visible.match?(/arxiv|preprint citation/i) && !markdown.match?(/arxiv|\[Preprint (?:BibTeX|CSL-JSON)\]/i), "#{id}: publication page invents an arXiv/preprint version", errors)
+        assert(!bib.include?("archivePrefix") && !bib.include?("eprint =") && csl.first && !csl.first.key?("archive") && csl.first["genre"] != "Preprint", "#{id}: publication citations contain preprint fields", errors)
       end
       related_terms = paper.fetch("related_terms", [])
       assert(record.fetch("related_terms", []) == related_terms, "#{id}: exported related terms differ from source", errors)
@@ -1218,7 +1255,6 @@ module AgentExports
     assert(citation["title"] == publication["title"] && citation["URL"] == publication["url"] && citation["type"] == publication["type"], "#{id}: publication title, URL or type differs from verified metadata", errors)
     assert(citation["author"] == publication.fetch("author_names", []).map { |name| {"literal" => name} }, "#{id}: publication author list differs from verified order", errors)
     assert(citation.dig("issued", "date-parts") == [[publication["year"]]], "#{id}: publication year must not be replaced by arXiv chronology", errors)
-    assert(citation["container-title"] == publication["container_title"] && citation["publisher"] == publication["publisher"], "#{id}: publication venue or publisher differs from verified metadata", errors)
     {"doi" => "DOI", "volume" => "volume", "issue" => "issue"}.each do |source_key, csl_key|
       assert(citation[csl_key] == publication[source_key], "#{id}: publication #{csl_key} differs from verified metadata", errors)
     end

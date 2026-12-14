@@ -156,7 +156,13 @@ module Literature
     return nil if preprint?(paper) || web_publication?(paper)
 
     publication = site.data.fetch("publications", {})[paper.fetch("id")]
-    raise "#{paper['id']}: non-arXiv paper requires verified DOI publication metadata" unless publication && publication["doi"].to_s.match?(%r{\A10\.\d{4,9}/\S+\z})
+    raise "#{paper['id']}: missing verified publication" unless publication && publication["url"] == paper.fetch("paper_url")
+
+    if publication["type"] == "paper-conference" && !publication.key?("doi") && !paper.key?("doi")
+      raise "#{paper['id']}: missing proceedings URL" unless publication["url"].to_s.start_with?("https://")
+    elsif !publication["doi"].to_s.match?(%r{\A10\.\d{4,9}/\S+\z}) || publication["doi"] != paper["doi"]
+      raise "#{paper['id']}: missing or mismatched publication DOI"
+    end
 
     publication
   end
@@ -184,6 +190,10 @@ module Literature
                                          "source_url" => publication.fetch("source_url"), "verified_at" => publication.fetch("verified_at"))}
       {"DOI" => "doi", "page" => "pages", "volume" => "volume", "publisher" => "publisher"}.each do |target, source|
         value[target] = publication[source] if publication[source]
+      end
+      if publication["type"] == "thesis"
+        value["publisher"] = value.delete("container-title")
+        value["genre"] = "PhD thesis"
       end
       value["issue"] = publication["issue"] if publication["issue"]
       value["page"] = publication["article_number"] if publication["article_number"] && !publication["pages"]
@@ -227,11 +237,12 @@ module Literature
     canonical = publication.nil?
     publication ||= canonical_publication(site, paper)
     if publication
-      kind = {"paper-conference" => "inproceedings", "article-journal" => "article", "chapter" => "incollection"}.fetch(publication.fetch("type"))
-      container = kind == "article" ? "journal" : "booktitle"
+      kind = {"paper-conference" => "inproceedings", "article-journal" => "article", "chapter" => "incollection", "thesis" => "phdthesis"}.fetch(publication.fetch("type"))
+      container = {"article" => "journal", "phdthesis" => "school"}.fetch(kind, "booktitle")
       fields = {"title" => " {#{tex(publication.fetch('title'))}} ", "author" => bib_authors(publication.fetch("author_names"), paper),
                 "year" => publication.fetch("year"), container => tex(publication.fetch("container_title"))}
       %w[publisher volume pages doi].each { |field| fields[field] = tex(publication[field]) if publication[field] }
+      fields.delete("publisher") if kind == "phdthesis"
       fields["number"] = tex(publication["issue"]) if publication["issue"]
       fields["pages"] = tex(publication["article_number"]) if publication["article_number"] && !publication["pages"]
       fields["url"] = publication.fetch("url")

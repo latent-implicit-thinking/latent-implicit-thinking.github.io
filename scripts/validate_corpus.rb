@@ -235,8 +235,10 @@ all_records.each_with_index do |paper, index|
     errors << "#{key}: canonical citation does not identify the verified DOI preprint" unless citation["DOI"] == paper["doi"] && citation["type"] == "article" && citation["genre"] == "Preprint" && citation["archive"] == paper.dig("preprint", "repository") && !citation.key?("container-title")
     errors << "#{key}: BibTeX source identity differs" unless bib_entry.include?("doi = {#{paper['doi']}}") && bib_entry.include?("url = {#{paper['paper_url']}}") && !bib_entry.include?("eprint =") && !bib_entry.include?("arXiv")
   else
-    errors << "#{key}: canonical citation does not identify the verified publication" unless publication && citation["DOI"] == publication["doi"] && citation["type"] == publication["type"] && citation["container-title"] == publication["container_title"] && !citation.key?("archive") && citation["genre"] != "Preprint"
-    errors << "#{key}: BibTeX source identity differs" unless bib_entry.include?("doi = {#{paper['doi']}}") && bib_entry.include?("url = {#{paper['paper_url']}}") && !bib_entry.include?("eprint =") && !bib_entry.include?("arXiv")
+    venue_field = publication["type"] == "thesis" ? "publisher" : "container-title"
+    errors << "#{key}: canonical citation does not identify the verified publication" unless citation["DOI"] == publication["doi"] && citation["type"] == publication["type"] && citation[venue_field] == publication["container_title"] && !citation.key?("archive") && citation["genre"] != "Preprint"
+    doi_matches = paper["doi"] ? bib_entry.include?("doi = {#{paper['doi']}}") : !bib_entry.match?(/^\s*doi\s*=/i)
+    errors << "#{key}: BibTeX source identity differs" unless doi_matches && bib_entry.include?("url = {#{paper['paper_url']}}") && !bib_entry.include?("eprint =") && !bib_entry.include?("arXiv")
   end
   errors << "#{key}: BibTeX year differs from citation version" unless bib_entry.match?(/year\s*=\s*\{\s*#{date_parts.first}\s*\}/)
   expected_bib_authors = authors.map { |name| Array(paper["organization_authors"]).include?(name) ? "{#{name}}" : name }.join(" and ")
@@ -251,7 +253,8 @@ all_records.each_with_index do |paper, index|
 
   row = paper_html.match(/<article\s+id="#{Regexp.escape(anchor)}"(.*?)<\/article>/m)&.[](1).to_s
   searchable = CGI.unescapeHTML(row[/data-search="([^"]*)"/, 1].to_s)
-  source_identifier = AgentExports.web_publication?(paper) ? paper["paper_url"] : (AgentExports.arxiv_source?(paper) ? "arXiv:#{paper['arxiv']}" : "DOI:#{paper['doi']}")
+  identifier = AgentExports.source_identifier(paper)
+  source_identifier = identifier["propertyID"] == "URL" ? identifier["value"] : "#{identifier['propertyID']}:#{identifier['value']}"
   [paper["id"], source_identifier, paper["venue"], paper["title"], paper["authors"]].each do |term|
     errors << "#{key}: search index omits #{term}" unless searchable.include?(term.downcase)
   end

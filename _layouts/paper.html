@@ -26,7 +26,7 @@ layout: base
       <h2>Cite this paper</h2>
       {% if page.publication %}{% assign publication = page.publication %}
       <div class="lit-citation-choice">
-        <h3>Published version</h3>
+        <h3>{% if publication.type == 'thesis' %}PhD thesis{% else %}Published version{% endif %}</h3>
         <p><a href="{{ publication.url }}">{{ publication.title | escape }}</a><br>{{ publication.author_names | join: ', ' | escape }}<br>{{ publication.container_title | escape }}, {{ publication.year }}{% unless arxiv_id %}{% if publication.volume %}, {{ publication.volume | escape }}{% if publication.issue %}({{ publication.issue | escape }}){% endif %}{% endif %}{% endunless %}{% if publication.pages %}, pp. {{ publication.pages | escape }}{% elsif publication.article_number %}, article {{ publication.article_number | escape }}{% endif %}.</p>
         {% if publication.doi %}<p>DOI: <a href="https://doi.org/{{ publication.doi | escape }}">{{ publication.doi | escape }}</a></p>{% endif %}
         <p><a href="{% if arxiv_id or paper.preprint %}{{ record.publication_bibtex_url }}{% else %}{{ record.bibtex_url }}{% endif %}">BibTeX</a> · <a href="{% if arxiv_id or paper.preprint %}{{ record.publication_csl_url }}{% else %}{{ record.csl_url }}{% endif %}">CSL-JSON</a></p>

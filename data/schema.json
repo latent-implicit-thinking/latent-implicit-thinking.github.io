@@ -115,6 +115,7 @@ permalink: /data/schema.json
       "anyOf": [
         {"type": "object", "required": ["arxiv"]},
         {"type": "object", "required": ["doi", "publication"], "properties": {"publication": {"type": "object", "required": ["doi"]}}},
+        {"type": "object", "required": ["publication"], "properties": {"publication": {"type": "object", "properties": {"type": {"enum": ["paper-conference"]}}}}},
         {"type": "object", "required": ["doi", "preprint"]},
         {"type": "object", "required": ["source_type"], "properties": {"source_type": {"enum": ["web-publication"]}}}
       ]
@@ -245,7 +246,7 @@ permalink: /data/schema.json
         "title": {"type": "string"},
         "author_names": {"type": "array", "items": {"type": "string"}, "minItems": 1},
         "year": {"type": "integer", "minimum": 1900},
-        "type": {"type": "string", "enum": ["paper-conference", "article-journal", "chapter"]},
+        "type": {"type": "string", "enum": ["paper-conference", "article-journal", "chapter", "thesis"]},
         "container_title": {"type": "string"},
         "publisher": {"type": "string"},
         "url": {"type": "string", "format": "uri"},
