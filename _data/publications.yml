@@ -422,3 +422,164 @@
   url: "https://philsci-archive.pitt.edu/24473/"
   source_url: "https://api.crossref.org/works/10.1093/9780191998317.003.0019"
   verified_at: "2026-12-11"
+
+"2510.15522":
+  title: "Latent-SFT: LLM Latent Reasoning as Chain of Superposition"
+  author_names: ["Jingcheng Deng", "Liang Pang", "Zihao Wei", "Shicheng Xu", "Zenghao Duan", "Kun Xu", "Yang Song", "Huawei Shen", "Xueqi Cheng"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "53289-53309"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.emnlp-main.2346/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.2346/"
+  verified_at: "2026-12-14"
+  doi: "10.18653/2026.emnlp-main.2346"
+
+"2612.07853":
+  title: "Unifying Reasoning and Planning through Energy Minimization"
+  author_names: ["Adrian Rodriguez", "Angelica Kim", "Yunhui Guo", "Yilun Du"]
+  year: 2026
+  container_title: "Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  type: "paper-conference"
+  url: "https://arxiv.org/abs/2612.07853"
+  source_url: "https://neurips.cc/virtual/2026/poster/154954"
+  verified_at: "2026-12-14"
+
+"2606.06188":
+  title: "The Tell-Tale Norm: ℓ₂ Magnitude as a Signal for Reasoning Dynamics in Large Language Models"
+  author_names: ["Jinyang Zhang", "Hongxin Ding", "Yue Fang", "Weibin Liao", "Muyang Ye", "Junfeng Zhao", "Yasha Wang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  volume: "306"
+  publisher: "PMLR"
+  pages: "154886-154944"
+  url: "https://proceedings.mlr.press/v306/zhang26ae.html"
+  source_url: "https://proceedings.mlr.press/v306/zhang26ae.html"
+  verified_at: "2026-12-14"
+
+"zhang2026knowledgeprobe":
+  title: "Exploring Layer Activation Dynamic of CoT via Knowledge Probe"
+  author_names: ["Chuanxin Zhang", "Jiajun Liu", "Yao He", "Wenjun Ke", "Peng Wang", "Yankun Le", "Sirui Liu", "Zhaoyu Yang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  doi: "10.18653/v1/2026.acl-long.542"
+  pages: "11811-11830"
+  url: "https://aclanthology.org/2026.acl-long.542/"
+  source_url: "https://aclanthology.org/2026.acl-long.542/"
+  verified_at: "2026-12-14"
+
+"2606.06574":
+  title: "Skip a Layer or Loop It? Learning Program-of-Layers in LLMs"
+  author_names: ["Ziyue Li", "Yang Li", "Tianyi Zhou"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  volume: "306"
+  publisher: "PMLR"
+  pages: "68114-68135"
+  url: "https://proceedings.mlr.press/v306/li26cq.html"
+  source_url: "https://proceedings.mlr.press/v306/li26cq.html"
+  verified_at: "2026-12-14"
+
+"xiao2026blto":
+  title: "Latent Thoughts, Certain Gains: Bayesian Optimization for LLM Reasoning"
+  author_names: ["Xin Xiao", "Jiang Zhong"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  doi: "10.18653/2026.emnlp-main.1128"
+  pages: "25844-25853"
+  url: "https://aclanthology.org/2026.emnlp-main.1128/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.1128/"
+  verified_at: "2026-12-14"
+
+"li2026latentprobe":
+  title: "Decoding Self-Knowledge from Latent Reasoning Models for Selective Prediction and Adaptive Routing"
+  author_names: ["Zhiqi Li", "Yichi Zhang", "Cunjie He", "Ziheng Hua", "Maolin Wang", "Zenglin Xu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  doi: "10.18653/2026.findings-emnlp.1187"
+  pages: "25076-25088"
+  url: "https://aclanthology.org/2026.findings-emnlp.1187/"
+  source_url: "https://aclanthology.org/2026.findings-emnlp.1187/"
+  verified_at: "2026-12-14"
+
+"2411.02344":
+  title: "Seq-VCR: Preventing Collapse in Intermediate Transformer Representations for Enhanced Reasoning"
+  author_names: ["Md Rifat Arefin", "Gopeshh Subbaraj", "Nicolas Gontier", "Yann LeCun", "Irina Rish", "Ravid Shwartz-Ziv", "Christopher Pal"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "72939-72960"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b577c062bd4f894b7e05fab6440373ed-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b577c062bd4f894b7e05fab6440373ed-Abstract-Conference.html"
+  verified_at: "2026-12-14"
+
+"2406.07393":
+  title: "Large Language Models are Limited in Out-of-Context Knowledge Reasoning"
+  author_names: ["Peng Hu", "Changjiang Gao", "Ruiqi Gao", "Jiajun Chen", "Shujian Huang"]
+  year: 2024
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2024"
+  doi: "10.18653/v1/2024.findings-emnlp.178"
+  pages: "3144-3155"
+  url: "https://aclanthology.org/2024.findings-emnlp.178/"
+  source_url: "https://aclanthology.org/2024.findings-emnlp.178/"
+  verified_at: "2026-12-14"
+
+"2405.15071":
+  title: "Grokking of Implicit Reasoning in Transformers: A Mechanistic Journey to the Edge of Generalization"
+  author_names: ["Boshi Wang", "Xiang Yue", "Yu Su", "Huan Sun"]
+  year: 2024
+  type: "paper-conference"
+  container_title: "Advances in Neural Information Processing Systems"
+  pages: "95238-95265"
+  publisher: "Curran Associates, Inc."
+  url: "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ad217e0c7fecc71bdf48660ad6714b07-Abstract-Conference.html"
+  source_url: "https://proceedings.neurips.cc/paper_files/paper/2024/file/ad217e0c7fecc71bdf48660ad6714b07-Paper-Conference.pdf"
+  verified_at: "2026-12-14"
+  doi: "10.52202/079017-3017"
+  volume: "37"
+
+"2505.14827":
+  title: "Mixture of Inputs: Text Generation Beyond Discrete Token Sampling"
+  author_names: ["Yufan Zhuang", "Liyuan Liu", "Chandan Singh", "Jingbo Shang", "Jianfeng Gao"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Advances in Neural Information Processing Systems"
+  pages: "26363-26387"
+  publisher: "Curran Associates, Inc."
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/25c61012c845908bff2ea6223cdc6192-Abstract-Conference.html"
+  source_url: "https://proceedings.neurips.cc/paper_files/paper/2025/file/25c61012c845908bff2ea6223cdc6192-Paper-Conference.pdf"
+  verified_at: "2026-12-14"
+  doi: "10.52202/085713-0889"
+  volume: "38"
+
+"2609.04489":
+  title: "Towards Understanding Pause Token Fine-Tuning Dynamics: A Mode Retention Perspective"
+  author_names: ["Jaehyeon Kim", "Suhwan Kim", "Nakyung Lee", "Yeongoon Kim", "Jimin Seo", "Giho Lee", "Jungwoo Lee"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "38957-38980"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.emnlp-main.1710/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.1710.pdf"
+  verified_at: "2026-12-14"
+  doi: "10.18653/2026.emnlp-main.1710"
+
+"2511.19418":
+  title: "Chain-of-Visual-Thought: Teaching VLMs to See and Think Better with Continuous Visual Tokens"
+  author_names: ["Yiming Qin", "Bomin Wei", "Jiaxin Ge", "Konstantinos Kallidromitis", "Stephanie Fu", "Trevor Darrell", "XuDong Wang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Computer Vision – ECCV 2026"
+  pages: "445-462"
+  doi: "10.1007/978-3-032-37359-5_25"
+  url: "https://arxiv.org/abs/2511.19418"
+  source_url: "https://api.crossref.org/works/10.1007/978-3-032-37359-5_25"
+  verified_at: "2026-12-14"

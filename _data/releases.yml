@@ -1,3 +1,10 @@
+- version: "0.26.0"
+  date: "2026-12-14"
+  title: "Looped transformers and parallel decoding"
+  changes: ["Added 27 papers on hidden-state reasoning, looped transformers, and parallel decoding. The collection now contains 650 papers plus eight background papers.", "Updated five revised papers and added 13 conference citations."]
+  added_papers: ["2406.07393", "2411.02344", "2411.16353", "2511.19418", "2606.00605", "2606.03741", "2606.06188", "2606.06574", "2606.18023", "zhang2026knowledgeprobe", "li2026latentprobe", "xiao2026blto", "2611.32802", "2612.07853", "2612.08309", "2612.08401", "2612.08874", "2612.09152", "2612.09347", "2612.10208", "2612.11290", "2612.11533", "2612.17246", "2612.17704", "2612.18366", "2612.18672", "zheng2026sgloop"]
+  updated_papers: [{"id": "2610.25464", "fields": ["author_names", "authors", "code_url", "html_url", "previous_titles", "provenance", "summary", "title"]}, {"id": "2510.15522", "fields": ["author_names", "html_url", "provenance", "publication", "summary", "venue"]}, {"id": "2611.16265", "fields": ["author_names", "code_url", "html_url", "provenance", "summary"]}, {"id": "2611.37751", "fields": ["code_url", "html_url", "provenance", "summary"]}, {"id": "2611.39471", "fields": ["html_url", "previous_titles", "provenance", "summary", "title"]}, {"id": "2405.15071", "fields": ["publication", "venue"]}, {"id": "2505.14827", "fields": ["publication", "venue"]}, {"id": "2609.04489", "fields": ["publication", "venue"]}]
+
 - version: "0.25.0"
   date: "2026-12-11"
   title: "Latent reasoning and looped models"
