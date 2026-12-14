@@ -968,3 +968,23 @@
   url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/26407588dfb08e48c459c074ab6adb7d-Abstract-Conference.html"
   source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/file/26407588dfb08e48c459c074ab6adb7d-Paper-Conference.pdf"
   verified_at: "2026-12-14"
+
+"2606.18206":
+  title: "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers"
+  author_names: ["Sajad Movahedi", "Vera Milovanović", "Shlomo Libo Feigin", "Alexander Theus", "Thomas Hofmann", "Valentina Boeva", "T. Konstantin Rusch", "Antonio Orvieto"]
+  year: 2026
+  container_title: "Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  type: "paper-conference"
+  url: "https://arxiv.org/abs/2606.18206"
+  source_url: "https://neurips.cc/virtual/2026/poster/148540"
+  verified_at: "2026-12-14"
+
+"2607.16972":
+  title: "Training Continuous Chain of Thought Models: A Tale of Two Regimes"
+  author_names: ["Varun Yerram", "He He", "Eunsol Choi"]
+  year: 2026
+  container_title: "Transactions on Machine Learning Research"
+  type: "article-journal"
+  url: "https://arxiv.org/abs/2607.16972"
+  source_url: "https://arxiv.org/pdf/2607.16972v2"
+  verified_at: "2026-12-14"

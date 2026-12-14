@@ -10117,9 +10117,10 @@
   title: "Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers"
   authors: "Sajad Movahedi, Vera Milovanović, Shlomo Libo Feigin, Alexander Theus, Thomas Hofmann, Valentina Boeva, T. Konstantin Rusch, Antonio Orvieto"
   first_public: "2026-06-16"
-  venue: "arXiv"
+  venue: "NeurIPS 2026"
   arxiv: "2606.18206"
   paper_url: "https://arxiv.org/abs/2606.18206"
+  html_url: "https://arxiv.org/html/2606.18206v2"
   code_url: "https://github.com/nilskiKonjIzDunava/fprm"
   lens: [recurrent]
   representation: [hidden-state]
@@ -10129,7 +10130,7 @@
   evidence: [empirical]
   modality: [language, symbolic]
   summary: "Stabilizes repeated transformer layers and stops looping when the hidden state converges, allowing the model to spend different amounts of computation on different problems."
-  provenance: "Primary-source literature search, 2026-09-04"
+  provenance: "Primary-source literature review, 2026-12-14"
 
 - id: "2606.18208"
   title: "Looped World Models"
@@ -10978,15 +10979,16 @@
   venue: "arXiv"
   arxiv: "2607.06648"
   paper_url: "https://arxiv.org/abs/2607.06648"
+  html_url: "https://arxiv.org/html/2607.06648v3"
   lens: [analysis, continuous]
   representation: [continuous-state]
   computation: [token-wise]
-  training: [analysis-only]
+  training: ["supervised", "curriculum"]
   questions: [interpretability, evaluation, limitations]
   evidence: [empirical, mechanistic, boundary]
   modality: [language, symbolic]
-  summary: "Tests how answers respond to changed inputs and altered hidden reasoning states throughout training. These responses can change even while accuracy remains high."
-  provenance: "Primary-source literature search, 2026-09-05"
+  summary: "On ProsQA, GPT-2 trained with COCONUT gains accuracy but becomes less responsive to edits that change the correct answer. For questions the model initially answers correctly, supervising its hidden states raises accuracy on the edited questions from 10% to 30%."
+  provenance: "Primary-source literature review, 2026-12-14"
 
 - id: "2607.20519"
   title: "Adaptive Depth in Looped Transformers: Diagnosing Learned Halting Gates and Trajectory Readouts"
@@ -11275,9 +11277,10 @@
   title: "Training Continuous Chain of Thought Models: A Tale of Two Regimes"
   authors: "Varun Yerram, He He, Eunsol Choi"
   first_public: "2026-07-18"
-  venue: "arXiv"
+  venue: "TMLR 2026"
   arxiv: "2607.16972"
   paper_url: "https://arxiv.org/abs/2607.16972"
+  html_url: "https://arxiv.org/html/2607.16972v2"
   code_url: "https://github.com/Varun221/cmtp_research"
   lens: [continuous, analysis]
   representation: [continuous-state]
@@ -11286,8 +11289,8 @@
   questions: [capability, efficiency, evaluation, limitations]
   evidence: [empirical, boundary]
   modality: [language, symbolic]
-  summary: "Introduces direct latent supervision through averaged trace embeddings and finds that both direct and indirect continuous-CoT training degrade sharply on tasks with substantially longer reasoning traces."
-  provenance: "Primary-source literature search, 2026-09-05"
+  summary: "C-MTP averages token embeddings within each span of a reasoning trace and predicts the tokens in the next span. It trains faster than indirect supervision on short, structured traces. On MATH, both approaches fall well short of models trained on written reasoning steps."
+  provenance: "Primary-source literature review, 2026-12-14"
 
 - id: "2607.17843"
   title: "Mobius Learning: Cyclic Depth Folding in Transformers"
@@ -12147,6 +12150,8 @@
   venue: "arXiv"
   arxiv: "2608.18230"
   paper_url: "https://arxiv.org/abs/2608.18230"
+  html_url: "https://arxiv.org/html/2608.18230v2"
+  code_url: "https://github.com/ruhai-lin/MixerLoop"
   lens: [recurrent, analysis]
   representation: [hidden-state]
   computation: [recurrent, depth-wise]
@@ -12154,8 +12159,8 @@
   questions: [architecture, efficiency, capability]
   evidence: [empirical, mechanistic]
   modality: [language]
-  summary: "Studies which transformer components should recur and introduces MixerLoop, which repeats the sequence mixer while applying the dense feed-forward component once."
-  provenance: "Primary-source literature search, 2026-09-05"
+  summary: "MixerLoop repeats the Gated DeltaNet mixer in each layer and runs the feed-forward network once. On a KV260 FPGA, the extra passes overlap with weight transfers. Four mixer passes reach 152.3 tokens per second, compared with 152.2 for a single pass."
+  provenance: "Primary-source literature review, 2026-12-14"
 
 - id: "2608.18486"
   title: "WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing"
@@ -12557,6 +12562,7 @@
   venue: "arXiv"
   arxiv: "2609.01924"
   paper_url: "https://arxiv.org/abs/2609.01924"
+  html_url: "https://arxiv.org/html/2609.01924v2"
   lens: [analysis, recurrent]
   representation: [hidden-state]
   computation: [recurrent, depth-wise]
@@ -12564,8 +12570,8 @@
   questions: [interpretability, architecture, limitations]
   evidence: [empirical, mechanistic, probing]
   modality: [language]
-  summary: "Tracks information that can be decoded from, and altered within, repeated transformer layers. Finds that Ouro reconstructs this information each loop, while Huginn carries it forward."
-  provenance: "Primary-source literature search, 2026-09-05"
+  summary: "Uses a separate Jacobian lens for each loop to read and edit hidden states. Ouro rebuilds its state in each loop. Huginn recomputes its answer from the prompt it receives at every iteration."
+  provenance: "Primary-source literature review, 2026-12-14"
 
 - id: "maharaj2026intuition"
   title: "Machine Intuition"
@@ -12598,6 +12604,8 @@
   venue: "arXiv"
   arxiv: "2609.03379"
   paper_url: "https://arxiv.org/abs/2609.03379"
+  html_url: "https://arxiv.org/html/2609.03379v3"
+  code_url: "https://github.com/JensenYX/RecurTrace"
   lens: [recurrent]
   representation: [hidden-state, cache-memory]
   computation: [recurrent, depth-wise, stateful]
@@ -12606,7 +12614,7 @@
   evidence: [empirical, scaling]
   modality: [language, symbolic]
   summary: "Lets looped layers attend to their own earlier iteration states and learns a halting head that allocates recurrent depth per input."
-  provenance: "Primary-source literature search, 2026-09-05"
+  provenance: "Primary-source literature review, 2026-12-14"
 
 - id: "2609.03807"
   title: "Almost Free State Prediction Separation"

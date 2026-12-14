@@ -1,3 +1,11 @@
+- version: "0.27.3"
+  date: "2026-12-14"
+  title: "Revisions to latent reasoning and looped transformer papers"
+  changes: ["Updated six full-text links and four summaries, including the revised finding on how Huginn computes its answer.", "Added the NeurIPS 2026 citation for Fixed-Point Reasoners, the TMLR citation for C-MTP, and code links for MixerLoop and RecurTrace."]
+  search_refreshed_at: "2026-12-14"
+  added_papers: []
+  updated_papers: [{"id": "2606.18206", "fields": ["html_url", "provenance", "publication", "venue"]}, {"id": "2607.06648", "fields": ["html_url", "provenance", "summary", "training"]}, {"id": "2607.16972", "fields": ["html_url", "provenance", "publication", "summary", "venue"]}, {"id": "2608.18230", "fields": ["code_url", "html_url", "provenance", "summary"]}, {"id": "2609.01924", "fields": ["html_url", "provenance", "summary"]}, {"id": "2609.03379", "fields": ["code_url", "html_url", "provenance"]}]
+
 - version: "0.27.2"
   date: "2026-12-14"
   title: "Revised papers on latent reasoning"
