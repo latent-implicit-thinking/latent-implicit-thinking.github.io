@@ -833,6 +833,21 @@ module AgentExports
     require "jekyll"
     require_relative "../_plugins/paper_pages"
     releases = load_yaml(repo_root, "releases")
+    checked = load_yaml(repo_root, "meta").fetch("search_refreshed_at")
+    checks = releases.map { |entry| entry["search_refreshed_at"] }.compact
+    assert(checks.first == checked, "literature check differs from release history", errors)
+    assert(checks == checks.sort.reverse, "literature check moved backwards", errors)
+    assert(releases.all? { |entry| entry["search_refreshed_at"].to_s <= entry["date"].to_s }, "literature check is later than its release", errors)
+    check_date = Date.iso8601(checked).strftime("%B %-d, %Y")
+    assert(visible_text(read_file(site_root, "data/index.html", errors)).include?("Literature checked through #{check_date}"), "downloads page has a stale literature check", errors)
+    {"data/papers.json" => "metadata", "data/ontology.json" => "scope"}.each do |path, section|
+      data = read_json(site_root, path, errors)
+      assert(data.is_a?(Hash) && data.dig(section, "search_refreshed_at") == checked, "#{path}: stale literature check", errors)
+    end
+    {"llms.txt" => "Literature checked through: ", "data/reading-list.md" => "literature checked through ",
+     "data/zh/reading-guide.md" => "文献核查至："}.each do |path, label|
+      assert(read_file(site_root, path, errors).include?(label + checked), "#{path}: stale literature check", errors)
+    end
     expected = releases.select { |release| !Array(release["added_papers"]).empty? }.map { |release| release.fetch("date").to_s }.max
     # A later site edit or removal must not announce a new addition.
     older = {"date" => "2026-10-01", "added_papers" => ["2301.00001"]}
@@ -953,6 +968,7 @@ module AgentExports
       record = read_json(site_root, "#{path}/record.json", errors)
       html = read_file(site_root, "#{path}/index.html", errors)
       markdown = read_file(site_root, "#{path}/index.md", errors)
+      assert(markdown.include?("literature checked through #{meta.fetch('search_refreshed_at')}."), "#{id}: stale Markdown literature check", errors)
       bib = read_file(site_root, "#{path}/citation.bib", errors)
       csl = citations(read_json(site_root, "#{path}/citation.csl.json", errors))
       authors = paper.fetch("authors").split(", ")

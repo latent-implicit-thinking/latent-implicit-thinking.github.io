@@ -387,7 +387,11 @@ module Literature
     def generate(site)
       papers = site.data.fetch("papers")
       records = papers + site.data.fetch("precursors")
-      release = site.data.fetch("releases").first
+      releases = site.data.fetch("releases")
+      # A literature check without paper edits leaves existing sitemap dates intact.
+      release = releases.find do |entry|
+        !entry["search_refreshed_at"] || %w[added_papers updated_papers removed_papers].any? { |key| !Array(entry[key]).empty? }
+      end || releases.first
       additions = Array(release["added_papers"])
       updates = Array(release["updated_papers"]).map { |change| change.fetch("id") }
       changed_ids = additions | updates
@@ -462,12 +466,15 @@ module Literature
     private
 
     def update_hub_sitemap_dates(site, release, additions)
-      date = release.fetch("date").to_s
+      paper_date = release.fetch("date").to_s
       added_methods = additions.flat_map { |paper| paper.fetch("lens") }.uniq
       removals = Array(release["removed_papers"])
       site.pages.each do |page|
+        date = paper_date
         changed = case page.url
-                  when "/changelog/", "/data/" then true # Both display the release version.
+                  when "/changelog/", "/data/"
+                    date = site.data.fetch("releases").first.fetch("date").to_s
+                    true # Both display the release version.
                   when "/", "/index.html", "/topics/" then additions.size != removals.size
                   when "/papers/" then additions.any? || removals.any?
                   when "/recent/" then additions.any?

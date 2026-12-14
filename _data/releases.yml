@@ -1,3 +1,10 @@
+- version: "0.27.1"
+  date: "2026-12-14"
+  title: "Literature check"
+  changes: ["Checked the literature through December 14, 2026. This update adds no papers."]
+  search_refreshed_at: "2026-12-14"
+  added_papers: []
+
 - version: "0.27.0"
   date: "2026-12-14"
   title: "Latent reasoning, recurrent models and parallel generation"
