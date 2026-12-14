@@ -317,8 +317,22 @@ methods.each do |method|
 end
 
 feed = REXML::Document.new(File.read(File.join(site_root, "feed.xml")))
-REXML::XPath.each(feed, "/rss/channel/item/description") do |description|
-  errors << "RSS contains an empty paper entry" if description.text.to_s.include?("()") || description.text.to_s.include?("Added papers: .")
+feed_items = REXML::XPath.match(feed, "/rss/channel/item")
+feed_releases = release_entries.first(20)
+errors << "RSS release count differs from release history" unless feed_items.size == feed_releases.size
+papers_by_id = papers.to_h { |paper| [paper.fetch("id"), paper] }
+feed_releases.zip(feed_items).each do |release, item|
+  next unless item
+
+  text = item.elements["description"]&.text.to_s
+  errors << "RSS contains an empty paper entry" if text.include?("()") || text.include?("Added papers: .")
+  Array(release["added_papers"]).each do |id|
+    paper = papers_by_id[id]
+    next unless paper # Removed papers remain in the historical release.
+
+    expected = "#{paper.fetch('title')} (#{paper.fetch('paper_url')})"
+    errors << "RSS v#{release['version']} omits the title or source for #{id}" unless text.include?(expected)
+  end
 end
 
 Dir[File.join(site_root, "**", "*.html")].each do |html_file|
