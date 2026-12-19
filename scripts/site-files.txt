@@ -55,6 +55,7 @@ index.html
 license/index.html
 llms.txt
 organizers/index.html
+papers-sitemap.txt
 papers/index.html
 recent/index.html
 robots.txt

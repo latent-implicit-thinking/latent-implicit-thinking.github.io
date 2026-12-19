@@ -251,6 +251,9 @@ module NavigationChecks
     sitemap = read_file(site_root, "sitemap.xml", errors)
     begin
       urls = REXML::XPath.match(REXML::Document.new(sitemap), "//*[local-name()='loc']").map(&:text)
+      paper_urls = urls.select { |url| url.start_with?(base + "/papers/") && url != base + "/papers/" }
+      text_urls = read_file(site_root, "papers-sitemap.txt", errors).lines.map(&:chomp)
+      assert(!paper_urls.empty? && text_urls.sort == paper_urls.uniq.sort, "paper sitemap must list each canonical paper URL exactly once", errors)
       assert(urls.count(base + "/topics/") == 1, "canonical introduction must have exactly one sitemap entry", errors)
       assert(!urls.any? { |url| url.start_with?(base + "/start-here/") }, "introduction alias should not compete with the canonical sitemap entry", errors)
     rescue REXML::ParseException => error

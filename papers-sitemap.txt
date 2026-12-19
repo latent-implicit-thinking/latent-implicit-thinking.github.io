@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /papers-sitemap.txt
+sitemap: false
+---
+{%- assign records = site.data.papers | concat: site.data.precursors -%}
+{%- for paper in records -%}
+{{ '/papers/' | append: paper.id | append: '/' | absolute_url }}
+{% endfor -%}
