@@ -49,6 +49,7 @@ data/reading-list.md
 data/schema.json
 data/zh/reading-guide.md
 dd148e3a0d2a5b3c8ff432434e76c99b.txt
+favicon.ico
 feed.xml
 googleb4edee92770c6007.html
 index.html
