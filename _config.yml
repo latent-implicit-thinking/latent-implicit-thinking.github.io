@@ -24,18 +24,18 @@ author: LIT research map
 
 navbar-links:
   Overview: "/"
-  Explore papers: "papers"
-  Recent additions: "recent"
-  Start here: "topics"
-  Downloads: "data"
-  Contribute: "contribute"
+  Explore papers: "papers/"
+  Recent additions: "recent/"
+  Start here: "topics/"
+  Downloads: "data/"
+  Contribute: "contribute/"
   Workshop archive:
-    - Overview: "workshop/2026"
-    - Schedule: "schedule"
-    - Speakers: "speakers"
-    - Organizers: "organizers"
-    - Sponsors: "sponsors"
-    - Call for Papers: "callforpapers"
+    - Overview: "workshop/2026/"
+    - Schedule: "schedule/"
+    - Speakers: "speakers/"
+    - Organizers: "organizers/"
+    - Sponsors: "sponsors/"
+    - Call for Papers: "callforpapers/"
   
 
 ################
