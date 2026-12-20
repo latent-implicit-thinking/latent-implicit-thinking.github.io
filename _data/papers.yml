@@ -3568,6 +3568,28 @@
   summary: "Derives bounds on how many symbolic reasoning steps a transformer can perform in one forward pass under specified information-propagation rules. Tests how layer depth and input order affect these bounds."
   provenance: "Primary-source literature review, 2026-11-16"
 
+- id: "2509.23184"
+  title: "PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space"
+  authors: "Boyi Zeng, He Li, Shixiang Song, Yixuan Wang, Zitong Wang, Ziwei He, Xinbing Wang, Zhouhan Lin"
+  author_names: ["Boyi Zeng", "He Li", "Shixiang Song", "Yixuan Wang", "Zitong Wang", "Ziwei He", "Xinbing Wang", "Zhouhan Lin"]
+  first_public: "2025-09-27"
+  added_at: "2026-12-20"
+  venue: "ICML 2026"
+  arxiv: "2509.23184"
+  paper_url: "https://arxiv.org/abs/2509.23184"
+  html_url: "https://arxiv.org/html/2509.23184v4"
+  code_url: "https://github.com/LUMIA-Group/PonderLM-2"
+  related_terms: ["horizontal reasoning", "vertical reasoning", "horizontal scaling", "vertical scaling", "latent thoughts"]
+  lens: [continuous]
+  representation: [continuous-state, hidden-state]
+  computation: [recurrent, token-wise]
+  training: [pretraining]
+  questions: [architecture, capability, efficiency, scaling]
+  evidence: [empirical, scaling]
+  modality: [language]
+  summary: "PonderLM-2 learns during pretraining to take an extra step before predicting each text token. It feeds the final hidden state back as the input at a new position in the sequence. Repeating this step creates a chain of continuous thoughts between successive text tokens."
+  provenance: "Primary-source literature review, 2026-12-20"
+
 - id: "2509.23314"
   title: "Two-Scale Latent Dynamics for Recurrent-Depth Transformers"
   authors: "Francesco Pappone, Donato Crisostomi, Emanuele Rodolà"

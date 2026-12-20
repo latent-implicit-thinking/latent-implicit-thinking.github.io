@@ -1029,3 +1029,16 @@
   url: "https://aclanthology.org/2026.findings-emnlp.1323/"
   source_url: "https://aclanthology.org/2026.findings-emnlp.1323.pdf"
   verified_at: "2026-12-20"
+
+"2509.23184":
+  title: "PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space"
+  author_names: ["Boyi Zeng", "He Li", "Shixiang Song", "Yixuan Wang", "Zitong Wang", "Ziwei He", "Xinbing Wang", "Zhouhan Lin"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  pages: "153459-153482"
+  volume: "306"
+  publisher: "PMLR"
+  url: "https://proceedings.mlr.press/v306/zeng26l.html"
+  source_url: "https://proceedings.mlr.press/v306/zeng26l.html"
+  verified_at: "2026-12-20"

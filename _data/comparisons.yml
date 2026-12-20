@@ -42,23 +42,27 @@ internalized:
   - title: "Horizontal and vertical reasoning"
     text: >-
       In the 2023 Implicit CoT paper, Deng et al. distinguished horizontal
-      reasoning across tokens from vertical reasoning through layers.
+      reasoning along a sequence from vertical reasoning through layers.
       To turn one into the other, they trained successive layers of an emulator
       to predict the teacher’s hidden states at different points in a written
       solution. A student used those predictions to answer directly.
+      PonderLM-2 shows how horizontal reasoning can also use continuous
+      states. Before predicting each text token, it feeds the final hidden
+      state into a new position in the sequence.
       OISD uses depth differently. At each token, the final layer teaches
       earlier layers what to predict and where to attend. Loop2Vec uses
       repeated passes through a shared block of layers for document retrieval.
       Its trace distillation pairs successive steps in a written solution
       with successive passes at the query’s final token.
-    source_ids: ["2311.01460", "2605.29089", "2612.07682"]
+    source_ids: ["2311.01460", "2509.23184", "2605.29089", "2612.07682"]
     source_urls:
       - "https://arxiv.org/html/2311.01460v1#S1"
       - "https://arxiv.org/html/2311.01460v1#S3"
+      - "https://arxiv.org/html/2509.23184v4#S3.SS1"
       - "https://arxiv.org/html/2605.29089v2#S3.SS1"
       - "https://arxiv.org/html/2605.29089v2#S3.SS2"
       - "https://arxiv.org/html/2612.07682v1#S3.SS2"
-    source_labels: ["Deng et al. (2023), §1", "Hidden-state distillation, §3", "OISD, §3.1", "OISD, §3.2", "Loop2Vec, §3.2"]
+    source_labels: ["Deng et al. (2023), §1", "Hidden-state distillation, §3", "PonderLM-2, §3.1", "OISD, §3.1", "OISD, §3.2", "Loop2Vec, §3.2"]
   - title: "Hidden-state distillation: the 2023 method and CODI"
     text: >-
       The 2023 implicit CoT paper proposes reasoning through hidden states and
@@ -106,6 +110,23 @@ continuous:
       - "https://arxiv.org/html/2311.01460v1#S3"
       - "https://arxiv.org/html/2412.06769v3#S3"
     source_labels: ["Implicit CoT proposal, §2.3", "Distillation implementation, §3", "Coconut, §3"]
+  - title: "Where does the extra step happen in PonderLM and PonderLM-2?"
+    text: >-
+      Both models pass continuous vectors between steps. They illustrate the
+      two directions of computation that Deng et al. distinguished in 2023.
+      PonderLM adds depth at the current position (vertical scaling).
+      PonderLM-2 adds a position to the sequence (horizontal scaling).
+      Zeng et al. tested both choices in PonderLM-2 using a 410M-parameter
+      LLaMA trained on 6 billion tokens. On the Pile validation set, perplexity
+      was 11.197 when the model appended the hidden state at a new position
+      and 11.748 when it added the state to the current position’s embedding.
+    source_ids: ["2311.01460", "2505.20674", "2509.23184"]
+    source_urls:
+      - "https://arxiv.org/html/2311.01460v1#S1"
+      - "https://arxiv.org/html/2505.20674v3#S2"
+      - "https://arxiv.org/html/2509.23184v4#S2"
+      - "https://arxiv.org/html/2509.23184v4#A8.T9"
+    source_labels: ["Deng et al. (2023), §1", "PonderLM, §2", "PonderLM-2, §2", "PonderLM-2, Table 9"]
   - title: "From stepwise internalization to Coconut"
     text: >-
       Coconut explicitly credits Deng et al. (2024) as the inspiration for its

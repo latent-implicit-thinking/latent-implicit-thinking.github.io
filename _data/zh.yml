@@ -40,9 +40,13 @@ reasoning_axes:
   title: "横向推理与纵向推理"
   paragraphs:
     - >-
-      Yuntian Deng 等人在 [2023 年的 Implicit CoT 论文](https://arxiv.org/html/2311.01460v1#S1)中区分了两种推理方式。横向推理（horizontal reasoning）沿着词元序列展开，模型把中间结果写出来，供下一步使用。纵向推理（vertical reasoning）沿着网络层展开，模型通过隐藏状态把中间结果传给更深的层。
+      Yuntian Deng 等人在 [2023 年的 Implicit CoT 论文](https://arxiv.org/html/2311.01460v1#S1)中区分了两种推理方式。横向推理（horizontal reasoning）沿着序列展开。例如，模型可以写出中间结果，供后面的步骤使用。纵向推理（vertical reasoning）沿着网络层展开，模型通过隐藏状态把中间结果传给更深的层。
     - >-
       论文用[知识蒸馏](https://arxiv.org/html/2311.01460v1#S3)把横向推理转为纵向推理。教师模型先写出解题过程。模拟器只看题目，在不同层预测教师模型写到不同步骤时的隐藏状态。学生模型根据这些预测直接作答。
+    - >-
+      横向推理也可以在连续空间中进行。[PonderLM-2](https://arxiv.org/html/2509.23184v4#S3.SS1) 在预测下一个文本词元之前，先把最后一层的隐藏状态放到序列中的新位置。模型没有多写一个字，序列却多了一步。早期的 [PonderLM](https://arxiv.org/html/2505.20674v3#S2) 则在原位置上反复计算，增加了模型的有效深度。
+    - >-
+      Zeng 等人在 [PonderLM-2 的表 9](https://arxiv.org/html/2509.23184v4#A8.T9) 中比较了这两种做法。他们用 60 亿个词元训练了一个 4.1 亿参数的 LLaMA 模型。在 Pile 验证集上，把隐藏状态放到新位置时，困惑度为 11.197。把它加到原位置的词向量上时，困惑度为 11.748。
     - >-
       [OISD](https://arxiv.org/html/2605.29089v2#S3.SS1) 在同一个词元位置上比较不同层的计算结果。训练时，最后一层指导浅层预测下一个词元，并学习该关注哪些位置。
     - >-

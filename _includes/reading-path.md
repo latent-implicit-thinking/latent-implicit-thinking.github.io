@@ -4,6 +4,8 @@
 
 {% for url in axes.source_urls %}[{{ axes.source_labels[forloop.index0] }}]({{ url }}){% unless forloop.last %} · {% endunless %}{% endfor %}
 
+[PonderLM-2]({{ '/papers/2509.23184/' | absolute_url }}) compares adding a new position with updating the current one in [Table 9](https://arxiv.org/html/2509.23184v4#A8.T9).
+
 ## A short reading path
 
 Five papers, in date order: the implicit-CoT proposal, stepwise internalization, recurrent continuous states, self-distillation, and a survey of the wider field. [Read the guide]({{ '/topics/#reading-path' | absolute_url }}) or [browse all papers]({{ '/papers/' | absolute_url }}).
