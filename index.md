@@ -6,7 +6,7 @@ share-title: "Implicit Chain-of-Thought — Reading List and Research Guide"
 share-description: "A reading guide and bibliography for implicit chain-of-thought and latent reasoning: papers by approach, method comparisons, examples, and downloadable citations."
 show-avatar: false
 nav-short: true
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-20
 ---
 
 <main class="lit-home">
@@ -34,6 +34,7 @@ last_modified_at: 2026-11-19
       <div class="lit-section-heading">
         <h2 id="map-title">How do these methods work?</h2>
         <p>Some learn to skip written steps. Others add computation between words or reuse model layers. The list also covers related generation methods and studies of when these approaches work or fail.</p>
+        <p>Deng et al. (2023) distinguished <a href="{{ '/topics/#horizontal-and-vertical-reasoning' | relative_url }}">horizontal reasoning across tokens from vertical reasoning through layers</a>.</p>
         <p><a href="{{ '/topics/internalized-reasoning/#method-comparisons' | relative_url }}">From System 2 reasoning to System 1 models</a>: distillation, stepwise internalization, and direct decisions.</p>
       </div>
       <div class="lit-route-grid">

@@ -1016,3 +1016,16 @@
   url: "https://aclanthology.org/2026.tacl-1.79/"
   source_url: "https://aclanthology.org/2026.tacl-1.79/"
   verified_at: "2026-12-14"
+
+"2605.29089":
+  title: "OISD: On-Policy Internal Self-Distillation of Language Models"
+  author_names: ["Xinyu Liu", "Darryl C. Jacob", "Yang Zhou", "Jindong Wang", "Pan He"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  pages: "28049-28065"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/2026.findings-emnlp.1323"
+  url: "https://aclanthology.org/2026.findings-emnlp.1323/"
+  source_url: "https://aclanthology.org/2026.findings-emnlp.1323.pdf"
+  verified_at: "2026-12-20"

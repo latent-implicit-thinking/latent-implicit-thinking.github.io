@@ -36,6 +36,18 @@ papers:
   "2505.16782":
     summary: "综述 Implicit CoT 与 latent CoT 的主要方法、表示方式和评测问题，并维护 Awesome-Latent-CoT 论文目录。"
 
+reasoning_axes:
+  title: "横向推理与纵向推理"
+  paragraphs:
+    - >-
+      Yuntian Deng 等人在 [2023 年的 Implicit CoT 论文](https://arxiv.org/html/2311.01460v1#S1)中区分了两种推理方式。横向推理（horizontal reasoning）沿着词元序列展开，模型把中间结果写出来，供下一步使用。纵向推理（vertical reasoning）沿着网络层展开，模型通过隐藏状态把中间结果传给更深的层。
+    - >-
+      论文用[知识蒸馏](https://arxiv.org/html/2311.01460v1#S3)把横向推理转为纵向推理。教师模型先写出解题过程。模拟器只看题目，在不同层预测教师模型写到不同步骤时的隐藏状态。学生模型根据这些预测直接作答。
+    - >-
+      [OISD](https://arxiv.org/html/2605.29089v2#S3.SS1) 在同一个词元位置上比较不同层的计算结果。训练时，最后一层指导浅层预测下一个词元，并学习该关注哪些位置。
+    - >-
+      [Loop2Vec](https://arxiv.org/html/2612.07682v1#S3.SS2) 把推理过程蒸馏到文档检索模型中。模型反复运行同一组网络层，每轮都读取查询末尾的隐藏状态。训练时，第一轮对应书面推理过程中选出的第一个位置，第二轮对应第二个位置，依此类推。
+
 system_transition:
   title: "从 System 2 到 System 1：把推理过程学进模型"
   paragraphs:

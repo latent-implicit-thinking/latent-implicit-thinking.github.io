@@ -1,3 +1,9 @@
+## Horizontal and vertical reasoning
+
+{% assign axes = site.data.comparisons.internalized | where: "title", "Horizontal and vertical reasoning" | first %}{{ axes.text }}
+
+{% for url in axes.source_urls %}[{{ axes.source_labels[forloop.index0] }}]({{ url }}){% unless forloop.last %} · {% endunless %}{% endfor %}
+
 ## A short reading path
 
 Five papers, in date order: the implicit-CoT proposal, stepwise internalization, recurrent continuous states, self-distillation, and a survey of the wider field. [Read the guide]({{ '/topics/#reading-path' | absolute_url }}) or [browse all papers]({{ '/papers/' | absolute_url }}).

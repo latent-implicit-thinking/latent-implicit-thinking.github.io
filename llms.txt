@@ -1,7 +1,7 @@
 ---
 layout: null
 permalink: /llms.txt
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-20
 ---
 # Implicit Chain-of-Thought
 

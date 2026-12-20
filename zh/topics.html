@@ -7,7 +7,7 @@ language: zh-Hans
 permalink: /zh/topics/
 show-avatar: false
 nav-short: true
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-20
 ---
 <main class="lit-topic-page">
   <header class="lit-index-hero">
@@ -26,6 +26,14 @@ last_modified_at: 2026-11-19
         <div><h3>写出中间步骤</h3><p class="lit-example-output">3 × 8 = 24 元，加上 2 元手续费，共 26 元。</p></div>
         <div><h3>不写中间步骤</h3><p class="lit-example-output">共 26 元。</p></div>
       </div>
+    </div>
+  </section>
+
+  <section class="lit-section" id="horizontal-and-vertical-reasoning" aria-labelledby="reasoning-axes-title">
+    <div class="lit-shell lit-narrow-shell">
+      <h2 id="reasoning-axes-title">{{ site.data.zh.reasoning_axes.title }}</h2>
+      <p>上例中，模型可以先写出“24 元”，再加上手续费。它也可以把票价小计保存在隐藏状态里，交给后面的网络层继续计算。</p>
+      {% for paragraph in site.data.zh.reasoning_axes.paragraphs %}{{ paragraph | markdownify }}{% endfor %}
     </div>
   </section>
 

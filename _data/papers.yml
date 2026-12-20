@@ -108,7 +108,7 @@
 
 - id: "2311.01460"
   title: "Implicit Chain of Thought Reasoning via Knowledge Distillation"
-  related_terms: ["implicit CoT", "latent reasoning", "latent chain-of-thought", "latent CoT", "System 1", "System One", "System 2", "System 2 to System 1", "System 2 distillation", "reasoning internalization"]
+  related_terms: ["implicit CoT", "latent reasoning", "latent chain-of-thought", "latent CoT", "System 1", "System One", "System 2", "System 2 to System 1", "System 2 distillation", "reasoning internalization", "horizontal reasoning", "vertical reasoning"]
   authors: "Yuntian Deng, Kiran Prasad, Roland Fernandez, Paul Smolensky, Vishrav Chaudhary, Stuart Shieber"
   first_public: "2023-11-02"
   venue: "arXiv"
@@ -123,7 +123,7 @@
   questions: [capability, efficiency]
   evidence: [empirical]
   modality: [language, symbolic]
-  summary: "First proposes implicit chain-of-thought reasoning: language models carry out intermediate reasoning in continuous hidden states rather than generate it as text. Frames this as compiling deliberate System 2 reasoning into intuitive System 1 responses. Defines the setting separately from its implementation, which distills an explicit-CoT teacher's hidden states into an emulator and a student that produces the answer."
+  summary: "Deng et al. first proposed implicit chain-of-thought reasoning in 2023, using continuous hidden states to carry intermediate results. They distinguished horizontal reasoning across generated tokens from vertical reasoning through layers. To turn deliberate System 2 reasoning into a direct System 1 response, they trained an emulator to predict a teacher’s intermediate hidden states and a student to answer from those predictions."
   provenance: "Awesome-Latent-CoT"
 
 - id: "2312.03052"
@@ -9227,10 +9227,12 @@
   author_names: ["Xinyu Liu", "Darryl Cherian Jacob", "Yang Zhou", "Jindong Wang", "Pan He"]
   first_public: "2026-05-27"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "Findings of EMNLP 2026"
   paper_url: "https://arxiv.org/abs/2605.29089"
-  summary: "OISD uses a model’s final layer to teach its intermediate layers during reinforcement learning. The authors compare these internal prediction targets with standard reward training on four math tasks."
-  provenance: "Primary-source literature review, 2026-12-14"
+  html_url: "https://arxiv.org/html/2605.29089v2"
+  related_terms: ["horizontal reasoning", "vertical reasoning"]
+  summary: "OISD compares the next-token predictions and attention patterns of earlier layers with those of the final layer. During reinforcement learning, it encourages agreement for responses that score above average among answers to the same question and discourages agreement for those that score below average."
+  provenance: "Primary-source literature review, 2026-12-20"
   arxiv: "2605.29089"
   lens: ["analysis"]
   representation: ["hidden-state"]
@@ -21129,6 +21131,27 @@
   modality: ["symbolic", "language"]
   summary: "Learns orthogonal relation maps and solves a graph-based equilibrium to compose them across paths. Combines cycle inconsistency and triangle curvature to detect contradictory premises and trigger abstention, with tests of compositional generalization, knowledge-graph prediction, and text-based relational reasoning."
   provenance: "Primary-source literature review, 2026-12-06"
+
+- id: "2612.07682"
+  title: "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers"
+  authors: "Jakob Sturm, Altin Azizi, Andre Luckow, Georg Groh"
+  author_names: ["Jakob Sturm", "Altin Azizi", "Andre Luckow", "Georg Groh"]
+  first_public: "2026-12-04"
+  added_at: "2026-12-20"
+  venue: "arXiv"
+  arxiv: "2612.07682"
+  paper_url: "https://arxiv.org/abs/2612.07682"
+  html_url: "https://arxiv.org/html/2612.07682v1"
+  related_terms: ["horizontal reasoning", "vertical reasoning", "trace distillation"]
+  lens: ["internalized", "recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised", "self-distillation"]
+  questions: ["architecture", "capability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language"]
+  summary: "Loop2Vec trains a language model to retrieve documents by passing a query through the same block of layers several times. In one training variant, each pass learns from a different point in a written reasoning trace. Adding this training signal improved retrieval for two of the four models, Ouro and HRM."
+  provenance: "Primary-source literature review, 2026-12-20"
 
 - id: "2612.07853"
   title: "Unifying Reasoning and Planning through Energy Minimization"

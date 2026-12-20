@@ -39,6 +39,26 @@ internalized:
       - "https://arxiv.org/html/2405.14838v1#S3"
       - "https://docs.typesafe.ai/introduction"
     source_labels: ["Implicit CoT, §1", "Stepwise internalization, §3", "Jev documentation"]
+  - title: "Horizontal and vertical reasoning"
+    text: >-
+      In the 2023 Implicit CoT paper, Deng et al. distinguished horizontal
+      reasoning across tokens from vertical reasoning through layers.
+      To turn one into the other, they trained successive layers of an emulator
+      to predict the teacher’s hidden states at different points in a written
+      solution. A student used those predictions to answer directly.
+      OISD uses depth differently. At each token, the final layer teaches
+      earlier layers what to predict and where to attend. Loop2Vec uses
+      repeated passes through a shared block of layers for document retrieval.
+      Its trace distillation pairs successive steps in a written solution
+      with successive passes at the query’s final token.
+    source_ids: ["2311.01460", "2605.29089", "2612.07682"]
+    source_urls:
+      - "https://arxiv.org/html/2311.01460v1#S1"
+      - "https://arxiv.org/html/2311.01460v1#S3"
+      - "https://arxiv.org/html/2605.29089v2#S3.SS1"
+      - "https://arxiv.org/html/2605.29089v2#S3.SS2"
+      - "https://arxiv.org/html/2612.07682v1#S3.SS2"
+    source_labels: ["Deng et al. (2023), §1", "Hidden-state distillation, §3", "OISD, §3.1", "OISD, §3.2", "Loop2Vec, §3.2"]
   - title: "Hidden-state distillation: the 2023 method and CODI"
     text: >-
       The 2023 implicit CoT paper proposes reasoning through hidden states and

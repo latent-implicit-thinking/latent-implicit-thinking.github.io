@@ -7,5 +7,5 @@ permalink: /topics/implicit-reasoning-evaluation/
 method_id: analysis
 show-avatar: false
 nav-short: true
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-20
 ---
