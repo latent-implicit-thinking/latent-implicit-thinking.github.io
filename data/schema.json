@@ -156,7 +156,7 @@ permalink: /data/schema.json
       "properties": {
         "title": {"type": "string", "minLength": 1},
         "text": {"type": "string", "minLength": 1},
-        "source_ids": {"type": "array", "items": {"type": "string", "pattern": "^[0-9]{4}\\.[0-9]{4,5}$"}, "minItems": 1, "uniqueItems": true},
+        "source_ids": {"type": "array", "items": {"type": "string", "pattern": "^(?:[0-9]{4}\\.[0-9]{4,5}|[a-z][a-z0-9]*(?:-[a-z0-9]+)*)$"}, "minItems": 1, "uniqueItems": true},
         "source_urls": {"type": "array", "items": {"type": "string", "format": "uri"}, "minItems": 1, "uniqueItems": true},
         "source_labels": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1},
         "topic_id": {"type": "string"},

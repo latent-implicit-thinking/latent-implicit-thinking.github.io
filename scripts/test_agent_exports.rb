@@ -1014,6 +1014,7 @@ module AgentExports
       assert(csl.length == 1 && csl.first["title"] == paper["title"], "#{id}: citation title must remain the original paper title", errors)
       entries = bib_entries(bib)
       assert(entries.keys == [citation_key] && entries[citation_key] == aggregate_bib[citation_key], "#{id}: standalone BibTeX differs from aggregate citation", errors)
+      expected_comparisons = expected_paper_comparisons(id, comparisons, methods, canonical)
       if web_publication?(paper)
         validate_web_publication_artifacts(paper, record, csl.first || {}, bib, visible, markdown, errors)
       elsif paper["preprint"]
@@ -1023,7 +1024,14 @@ module AgentExports
         assert(published && csl.first && csl.first.reject { |key, _| key == "id" } == published.reject { |key, _| key == "id" }, "#{id}: publication canonical CSL differs from verified publication", errors)
         assert(entries[citation_key] == publication_bib[citation_key + "_published"], "#{id}: publication canonical BibTeX differs from verified publication", errors)
         validate_publication_format(id, publications.fetch(id), csl.first || {}, bib, errors)
-        assert(!visible.match?(/arxiv|preprint citation/i) && !markdown.match?(/arxiv|\[Preprint (?:BibTeX|CSL-JSON)\]/i), "#{id}: publication page invents an arXiv/preprint version", errors)
+        # Proceedings-only papers can compare methods with papers on arXiv.
+        citation_text = markdown.dup
+        expected_comparisons.each do |note|
+          note.fetch("source_urls").each_with_index do |url, index|
+            citation_text.sub!("[#{note.fetch('source_labels')[index]}](#{url})", "")
+          end
+        end
+        assert(!visible.match?(/arxiv|preprint citation/i) && !citation_text.match?(/arxiv|\[Preprint (?:BibTeX|CSL-JSON)\]/i), "#{id}: publication page invents an arXiv/preprint version", errors)
         assert(!bib.include?("archivePrefix") && !bib.include?("eprint =") && csl.first && !csl.first.key?("archive") && csl.first["genre"] != "Preprint", "#{id}: publication citations contain preprint fields", errors)
       end
       related_terms = paper.fetch("related_terms", [])
@@ -1036,7 +1044,6 @@ module AgentExports
         recent_row = recent_html.scan(/<article\b[^>]*>.*?<\/article>/m).find { |entry| linked?(entry, paper["paper_url"], canonical) }.to_s
         validate_full_text_html(paper, recent_row, "#{id} recent additions", errors)
       end
-      expected_comparisons = expected_paper_comparisons(id, comparisons, methods, canonical)
       validate_comparison_record(record, expected_comparisons, id, errors)
       validate_comparison_html(expected_comparisons, html, source_by_id, canonical, id, errors)
       validate_comparison_markdown(expected_comparisons, markdown, comparison_titles, source_by_id, canonical, id, errors)

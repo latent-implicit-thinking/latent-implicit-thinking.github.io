@@ -1449,6 +1449,28 @@
   summary: "Trains on reasoning traces pruned by token importance, with a requested compression ratio. Produces shorter written chains of thought while retaining the answer."
   provenance: "Primary-source literature review, 2026-11-16"
 
+- id: "2502.12134"
+  title: "SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs"
+  authors: "Yige Xu, Xu Guo, Zhiwei Zeng, Chunyan Miao"
+  author_names: ["Yige Xu", "Xu Guo", "Zhiwei Zeng", "Chunyan Miao"]
+  first_public: "2025-02-17"
+  added_at: "2026-12-20"
+  venue: "ACL 2025"
+  arxiv: "2502.12134"
+  paper_url: "https://arxiv.org/abs/2502.12134"
+  html_url: "https://arxiv.org/html/2502.12134v2"
+  code_url: "https://github.com/xuyige/SoftCoT"
+  related_terms: ["SoftCoT", "soft chain of thought"]
+  summary: "A small frozen model generates a sequence of continuous thoughts. A learned projection turns them into a prefix for a larger frozen language model, which then writes a rationale and an answer."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["continuous"]
+  representation: ["text-latent-hybrid", "continuous-state"]
+  computation: ["token-wise"]
+  training: ["supervised"]
+  questions: ["efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "2502.13842"
   title: "Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking"
   authors: "Yilong Chen, Junyuan Shang, Zhenyu Zhang, Yanxi Xie, Jiawei Sheng, Tingwen Liu, Shuohuan Wang, Yu Sun, Hua Wu, Haifeng Wang"
@@ -2177,6 +2199,29 @@
   provenance: "Primary-source literature review, 2026-11-25"
   html_url: "https://arxiv.org/html/2505.10518v1"
 
+- id: "2505.12514"
+  title: "Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought"
+  authors: "Hanlin Zhu, Shibo Hao, Zhiting Hu, Jiantao Jiao, Stuart Russell, Yuandong Tian"
+  author_names: ["Hanlin Zhu", "Shibo Hao", "Zhiting Hu", "Jiantao Jiao", "Stuart Russell", "Yuandong Tian"]
+  first_public: "2025-05-18"
+  added_at: "2026-12-20"
+  venue: "NeurIPS 2025"
+  arxiv: "2505.12514"
+  paper_url: "https://arxiv.org/abs/2505.12514"
+  html_url: "https://arxiv.org/html/2505.12514v3"
+  code_url: "https://github.com/Ber666/reasoning-by-superposition"
+  link_doi: false
+  related_terms: ["superposition", "graph reachability", "continuous chain of thought"]
+  summary: "Zhu et al. construct a two-layer transformer that solves graph reachability with a continuous chain of thought. A single vector represents multiple possible next nodes, allowing the model to explore several paths at once. They also test trained models on graphs."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["continuous", "analysis"]
+  representation: ["continuous-state"]
+  computation: ["token-wise", "search"]
+  training: ["analysis-only", "supervised"]
+  questions: ["theory", "capability"]
+  evidence: ["formal", "empirical"]
+  modality: ["symbolic"]
+
 - id: "2505.12629"
   title: "Enhancing Latent Computation in Transformers with Latent Tokens"
   authors: "Yuchang Sun, Yanxi Chen, Yaliang Li, Bolin Ding"
@@ -2430,6 +2475,28 @@
   questions: ["architecture", "efficiency"]
   evidence: ["empirical"]
   modality: ["multimodal"]
+
+- id: "2505.17746"
+  title: "Fast Quiet-STaR: Thinking Without Thought Tokens"
+  authors: "Wei Huang, Yizhe Xiong, Xin Ye, Zhijie Deng, Hui Chen, Zijia Lin, Guiguang Ding"
+  author_names: ["Wei Huang", "Yizhe Xiong", "Xin Ye", "Zhijie Deng", "Hui Chen", "Zijia Lin", "Guiguang Ding"]
+  first_public: "2025-05-23"
+  added_at: "2026-12-20"
+  venue: "Findings of EMNLP 2025"
+  arxiv: "2505.17746"
+  paper_url: "https://arxiv.org/abs/2505.17746"
+  html_url: "https://arxiv.org/html/2505.17746v2"
+  code_url: "https://github.com/huangwei200012/Fast-Quiet-STaR"
+  related_terms: ["Fast Quiet-STaR", "thought tokens", "next-token prediction"]
+  summary: "Fast Quiet-STaR gradually shortens the thoughts a language model generates before predicting each token. Reinforcement learning rewards better next-token predictions. The resulting Fast Quiet-STaR NTP model predicts the next token directly at inference."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["internalized"]
+  representation: ["hidden-state", "discrete-token"]
+  computation: ["token-wise"]
+  training: ["curriculum", "reinforcement-learning"]
+  questions: ["efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["language"]
 
 - id: "2505.17923"
   title: "Language Models Can Learn Implicit Multi-Hop Reasoning, but Only If They Have Lots of Training Data"
@@ -4314,6 +4381,27 @@
   evidence: ["formal"]
   modality: ["language", "symbolic"]
 
+- id: "2510.14095"
+  title: "Unlocking Out-of-Distribution Generalization in Transformers via Recursive Latent Space Reasoning"
+  authors: "Awni Altabaa, Siyu Chen, John Lafferty, Zhuoran Yang"
+  author_names: ["Awni Altabaa", "Siyu Chen", "John Lafferty", "Zhuoran Yang"]
+  first_public: "2025-10-15"
+  added_at: "2026-12-20"
+  venue: "arXiv"
+  arxiv: "2510.14095"
+  paper_url: "https://arxiv.org/abs/2510.14095"
+  html_url: "https://arxiv.org/html/2510.14095v2"
+  related_terms: ["recursive latent space reasoning", "arithmetic circuits"]
+  summary: "A recurrent transformer learns to evaluate arithmetic circuits with intermediate targets at each iteration. It can compute nodes at the same depth in parallel. The authors compare how the number of iterations and the length of a written solution grow as circuits get larger."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "parallel"]
+  training: ["supervised"]
+  questions: ["generalization", "scaling", "interpretability"]
+  evidence: ["empirical", "mechanistic"]
+  modality: ["symbolic"]
+
 - id: "2510.15244"
   title: "Planner and Executor: Collaboration between Discrete Diffusion And Autoregressive Models in Reasoning"
   authors: "Lina Berrayana, Ahmed Heakl, Muhammad Abdullah Sohail, Thomas Hofmann, Salman Khan, Wei Chen"
@@ -5079,6 +5167,27 @@
   modality: ["symbolic", "vision"]
   summary: "Reuses a transformer block across reasoning iterations and adds short convolutions across depth to its gated feed-forward layers. Trains with truncated backpropagation and evaluates the resulting recurrent model on ARC and Sudoku."
   provenance: "Primary-source literature review, 2026-11-16"
+
+- id: "2512.19171"
+  title: "JEPA-Reasoner: Decoupling Latent Reasoning from Token Generation"
+  authors: "Bingyang Kelvin Liu, Ziyu Patrick Chen, David P. Woodruff"
+  author_names: ["Bingyang Kelvin Liu", "Ziyu Patrick Chen", "David P. Woodruff"]
+  first_public: "2025-12-22"
+  added_at: "2026-12-20"
+  venue: "arXiv"
+  arxiv: "2512.19171"
+  paper_url: "https://arxiv.org/abs/2512.19171"
+  html_url: "https://arxiv.org/html/2512.19171v3"
+  related_terms: ["JEPA-Reasoner", "latent prediction", "horizontal reasoning", "vertical reasoning"]
+  summary: "JEPA-Reasoner learns to predict the representation of the next segment of text. A separate decoder turns these representations into words, so the predictor can take its next reasoning step without relying on the decoder’s wording."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["continuous"]
+  representation: ["continuous-state"]
+  computation: ["token-wise"]
+  training: ["pretraining"]
+  questions: ["capability", "architecture"]
+  evidence: ["empirical"]
+  modality: ["language"]
 
 - id: "2512.19941"
   title: "Block-Recurrent Dynamics in ViTs"
@@ -6165,6 +6274,27 @@
   modality: ["language"]
   arxiv: "2602.08100"
 
+- id: "2602.08220"
+  title: "Pretraining with Token-Level Adaptive Latent Chain-of-Thought"
+  authors: "Boyi Zeng, Yiqin Hao, He Li, Shixiang Song, Feichen Song, Zitong Wang, Siyuan Huang, Yi Xu, ZiWei He, Xinbing Wang, Zhouhan Lin"
+  author_names: ["Boyi Zeng", "Yiqin Hao", "He Li", "Shixiang Song", "Feichen Song", "Zitong Wang", "Siyuan Huang", "Yi Xu", "ZiWei He", "Xinbing Wang", "Zhouhan Lin"]
+  first_public: "2026-02-09"
+  added_at: "2026-12-20"
+  venue: "arXiv"
+  arxiv: "2602.08220"
+  paper_url: "https://arxiv.org/abs/2602.08220"
+  html_url: "https://arxiv.org/html/2602.08220v2"
+  related_terms: ["adaptive latent CoT", "token-level recurrence"]
+  summary: "During pretraining, the model learns how many latent steps to take before predicting each token. The steps share a position ID, so the model can take extra steps at one position and train across positions in parallel at each depth."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["recurrent", "continuous"]
+  representation: ["continuous-state", "hidden-state"]
+  computation: ["recurrent", "parallel"]
+  training: ["pretraining"]
+  questions: ["efficiency", "architecture"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "2602.08332"
   title: "Latent Reasoning with Supervised Thinking States"
   authors: "Ido Amos, Avi Caciularu, Mor Geva, Amir Globerson, Jonathan Herzig, Lior Shani, Idan Szpektor"
@@ -6887,6 +7017,27 @@
   provenance: "Primary-source literature search, 2026-11-16"
   html_url: "https://arxiv.org/html/2603.03475v1"
 
+- id: "2603.20219"
+  title: "Thinking into the Future: Latent Lookahead Training for Transformers"
+  authors: "Lorenzo Noci, Gregor Bachmann, Seyed-Mohsen Moosavi-Dezfooli, Moin Nabi"
+  author_names: ["Lorenzo Noci", "Gregor Bachmann", "Seyed-Mohsen Moosavi-Dezfooli", "Moin Nabi"]
+  first_public: "2026-03-03"
+  added_at: "2026-12-20"
+  venue: "LIT Workshop at ICLR 2026"
+  arxiv: "2603.20219"
+  paper_url: "https://arxiv.org/abs/2603.20219"
+  html_url: "https://arxiv.org/html/2603.20219v1"
+  related_terms: ["latent lookahead", "multi-token prediction"]
+  summary: "Before choosing the next token, the model appends a sequence of latent predictions to the context. Training uses the next several tokens as targets. The authors test whether this lookahead helps the model solve Sudoku puzzles and navigate mazes."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["continuous"]
+  representation: ["continuous-state"]
+  computation: ["token-wise", "recurrent"]
+  training: ["supervised", "pretraining"]
+  questions: ["architecture", "capability"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+
 - id: "2603.23507"
   title: "Beyond Masks: Efficient, Flexible Diffusion Language Models via Deletion-Insertion Processes"
   authors: "Fangyu Ding, Ding Ding, Sijin Chen, Kaibo Wang, Peng Xu, Zijin Feng, Haoli Bai, Kai Han, Youliang Yan, Binhang Yuan, Jiacheng Sun"
@@ -7192,6 +7343,29 @@
   evidence: ["mechanistic", "probing"]
   modality: ["vision"]
   arxiv: "2603.16870"
+
+- id: "2603.21676"
+  title: "Thinking Deeper, Not Longer: Memory-Efficient Latent Chain-of-Thought with Depth-Recurrent Transformers for Compositional Generalization"
+  previous_titles: ["Thinking Deeper, Not Longer: Depth-Recurrent Transformers for Compositional Generalization", "Thinking Deeper, Not Longer: Memory-Efficient Test-Time Reasoning with Depth-Recurrent Transformers for Compositional Generalization"]
+  authors: "Hung-Hsuan Chen"
+  author_names: ["Hung-Hsuan Chen"]
+  first_public: "2026-03-23"
+  added_at: "2026-12-20"
+  venue: "IEEE BigData 2026"
+  arxiv: "2603.21676"
+  paper_url: "https://arxiv.org/abs/2603.21676"
+  html_url: "https://arxiv.org/html/2603.21676v3"
+  code_url: "https://github.com/hhchen1105/Depth-Recurrent-Transformer"
+  related_terms: ["vertical CoT", "depth recurrence", "horizontal reasoning", "vertical reasoning"]
+  summary: "Chen trains a transformer on final answers to graph reachability and nested logic problems. Each pass through a shared block updates the same sequence positions. The experiments test whether extra passes help the model solve longer chains of dependencies."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise", "recurrent"]
+  training: ["supervised"]
+  questions: ["architecture", "generalization", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["symbolic", "language"]
 
 - id: "2603.23998"
   title: "Sparse Growing Transformer: Training-Time Sparse Depth Allocation via Progressive Attention Looping"
@@ -8466,6 +8640,27 @@
   evidence: ["empirical"]
   modality: ["language"]
   arxiv: "2605.11051"
+
+- id: "2605.11262"
+  title: "Latent Chain-of-Thought Improves Structured-Data Transformers"
+  authors: "Carson Dudley, Samet Oymak"
+  author_names: ["Carson Dudley", "Samet Oymak"]
+  first_public: "2026-05-11"
+  added_at: "2026-12-20"
+  venue: "ICML 2026 Workshop on Foundation Models for Structured Data"
+  arxiv: "2605.11262"
+  paper_url: "https://arxiv.org/abs/2605.11262"
+  html_url: "https://arxiv.org/html/2605.11262v2"
+  related_terms: ["continuous feedback tokens", "tabular prediction", "time series forecasting"]
+  summary: "Dudley and Oymak transform the hidden states at query positions into new tokens and append them to the input. Across 36 tabular and time-series datasets, they compare this approach with adding layers and repeating a block at fixed sequence length."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["continuous", "recurrent"]
+  representation: ["continuous-state"]
+  computation: ["token-wise", "recurrent", "depth-wise"]
+  training: ["supervised"]
+  questions: ["architecture", "generalization"]
+  evidence: ["empirical"]
+  modality: ["symbolic"]
 
 - id: "2605.18797"
   title: "Simply Stabilizing the Loop via Fully Looped Transformer"
@@ -10556,6 +10751,28 @@
   evidence: ["empirical"]
   modality: ["language"]
 
+- id: "wang2026hiar"
+  title: "More Thinking, Less Talking: Internalizing Deliberative Safety into LLM Parameters"
+  authors: "Guan Wang, Xuehai Tang, Biyu Zhou, Jizhong Han, Songlin Hu"
+  author_names: ["Guan Wang", "Xuehai Tang", "Biyu Zhou", "Jizhong Han", "Songlin Hu"]
+  first_public: "2026-06-23"
+  first_public_source: "https://github.com/acl-org/acl-anthology/commit/ba4f39e29e78167a188821ad9e5ce796a7f8b09a"
+  first_public_note: "ACL Anthology release date."
+  added_at: "2026-12-20"
+  venue: "ACL 2026"
+  doi: "10.18653/v1/2026.acl-long.1572"
+  paper_url: "https://aclanthology.org/2026.acl-long.1572/"
+  related_terms: ["HIAR", "deliberative safety", "horizontal reasoning", "vertical reasoning"]
+  summary: "HIAR takes hidden states from four stages of a written safety rationale and uses them to train low-rank adapters in a model’s feed-forward layers. The model learns to assess the request as it passes through the layers and respond directly."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["internalized"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise"]
+  training: ["distillation", "supervised"]
+  questions: ["controllability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "yang2026loopcoder"
   title: "LoopCoder: Scaling Code Intelligence via Looped Language Models"
   authors: "Jian Yang, Wei Zhang, Shawn Guo, Yizhi Li, Lin Jing, Zhengmao Ye, Shark Liu, Yuyang Song, Jiajun Wu, Che Liu, Tunny Zheng, Leo L, Xi Lin, Chuan Hao, Ran Tao, Yan Xing, Jianzhou Wang, Mingjie Tang, Aishan Liu, Zhoujun Li, Xianglong Liu, Weifeng Lv, Bryan Dai"
@@ -11551,6 +11768,27 @@
   modality: [language, symbolic]
   summary: "Tests whether fixed filler tokens improve reasoning without exposing intermediate steps in text. Finds task- and model-dependent effects, studies their internal mechanisms, and reports limits of training models to exploit them."
   provenance: "Primary-source literature review, 2026-10-22"
+
+- id: "2607.25915"
+  title: "Penelope: Localized Latent Recurrence for Efficient Structured Reasoning"
+  authors: "Yutong Chen, Shouqian Shi, Xinran Liu, Haochen Wang, Jiaying Wang, Tianxing Xu, Yuanxi Wang, Zirui Ding"
+  author_names: ["Yutong Chen", "Shouqian Shi", "Xinran Liu", "Haochen Wang", "Jiaying Wang", "Tianxing Xu", "Yuanxi Wang", "Zirui Ding"]
+  first_public: "2026-07-28"
+  added_at: "2026-12-20"
+  venue: "arXiv"
+  arxiv: "2607.25915"
+  paper_url: "https://arxiv.org/abs/2607.25915"
+  html_url: "https://arxiv.org/html/2607.25915v1"
+  related_terms: ["Penelope", "stepwise internalization", "localized recurrence", "horizontal reasoning", "vertical reasoning"]
+  summary: "Penelope removes one written reasoning step at each stage of training and adds one pass through a selected group of decoder layers. It reuses the outputs of the lower layers and eventually generates the answer directly."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["internalized", "recurrent"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise", "recurrent"]
+  training: ["curriculum", "supervised"]
+  questions: ["efficiency", "generalization"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
 
 - id: "2607.26504"
   title: "From Interface to Inference: Eliciting Any-Order Inference from Any-Order Models"
@@ -14031,6 +14269,27 @@
   summary: "Uses a shared transformer block to refine a reinforcement-learning policy's internal state before choosing an action. Learns to vary the number of loops with the current state, and studies adaptive computation in puzzles and robotic-control tasks."
   provenance: "Primary-source literature search, 2026-10-18"
 
+- id: "2609.37818"
+  title: "Thinking in Depth, Speaking Directly: Recurrent Latent Reasoning for Paralinguistically Grounded Spoken Dialogue"
+  authors: "Shengbo Cai, Yuxiang Wang, Jingran Xie, Zhisheng Zhang, Shun Lei, Di Cao, Teddy Sun, Zhiyong Wu"
+  author_names: ["Shengbo Cai", "Yuxiang Wang", "Jingran Xie", "Zhisheng Zhang", "Shun Lei", "Di Cao", "Teddy Sun", "Zhiyong Wu"]
+  first_public: "2026-09-29"
+  added_at: "2026-12-20"
+  venue: "arXiv"
+  arxiv: "2609.37818"
+  paper_url: "https://arxiv.org/abs/2609.37818"
+  html_url: "https://arxiv.org/html/2609.37818v1"
+  related_terms: ["LoopSLM", "spoken dialogue", "paralinguistic reasoning"]
+  summary: "LoopSLM revisits acoustic cues on each pass through a shared block of decoder layers. Training starts with written explanations of how the speaker sounds and ends with direct responses that take both the words and the tone into account."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["recurrent", "internalized"]
+  representation: ["multimodal-latent", "hidden-state"]
+  computation: ["depth-wise", "recurrent"]
+  training: ["supervised", "curriculum"]
+  questions: ["capability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["multimodal"]
+
 - id: "2609.38107"
   title: "Correct Answers, Invalid Traces: What Verifiable Grade-School Math Reveals About Chain-of-Thought Traces"
   authors: "Ratish Puduppully, Pranabendu Misra, Paarth Iyer, Durgesh Kalwar, Vardhan Palod, Subbarao Kambhampati"
@@ -16102,6 +16361,27 @@
   modality: [language, symbolic]
   summary: "Changes resampling in diffusion-model search to preserve more distinct candidate histories, combining unequal-weight resampling with a floor on low weights. Tests the effect on candidate coverage and final-answer accuracy under several answer-selection rules."
   provenance: "Primary-source literature review, 2026-10-22"
+
+- id: "2610.25998"
+  title: "Internalizing Chain-of-thought into Looped Transformers"
+  authors: "Kehang Zhou, Pinyan Lu"
+  author_names: ["Kehang Zhou", "Pinyan Lu"]
+  first_public: "2026-10-19"
+  added_at: "2026-12-20"
+  venue: "arXiv"
+  arxiv: "2610.25998"
+  paper_url: "https://arxiv.org/abs/2610.25998"
+  html_url: "https://arxiv.org/html/2610.25998v2"
+  related_terms: ["looped transformers", "Turing machine simulation", "horizontal reasoning", "vertical reasoning"]
+  summary: "Zhou and Lu show how a looped transformer can simulate several transitions of a Turing machine at each generated position. Their construction trades extra passes through a shared block for a shorter chain of thought."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state", "discrete-token"]
+  computation: ["recurrent", "depth-wise", "token-wise"]
+  training: ["analysis-only"]
+  questions: ["theory", "capability"]
+  evidence: ["formal"]
+  modality: ["symbolic"]
 
 - id: "2610.26030"
   title: "Truncate or Not? A Scaling Study of Looped Transformers with Truncated Backpropagation"
@@ -20372,6 +20652,28 @@
   modality: ["language", "vision", "multimodal"]
   summary: "Iterates self-attention within each transformer layer while holding values fixed and recomputing queries and keys from the evolving state. Stops converged coordinates and trains the fixed-point computation with implicit differentiation, leaving the surrounding residual and feed-forward operations outside the loop."
   provenance: "Primary-source literature review, 2026-12-07"
+
+- id: "2611.40542"
+  title: "Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video"
+  authors: "Joungbin An, Mi Luo, Kristen Grauman"
+  author_names: ["Joungbin An", "Mi Luo", "Kristen Grauman"]
+  first_public: "2026-11-30"
+  added_at: "2026-12-20"
+  venue: "arXiv"
+  arxiv: "2611.40542"
+  paper_url: "https://arxiv.org/abs/2611.40542"
+  html_url: "https://arxiv.org/html/2611.40542v1"
+  code_url: "https://github.com/jbistanbul/vloop"
+  related_terms: ["VLoop", "video reasoning", "adaptive computation"]
+  summary: "VLoop processes a video once and caches its features. Each pass updates the question and eight latent slots while reusing those features. A reward for accurate answers and a cost for extra passes teach the model when to stop."
+  provenance: "Primary-source literature review, 2026-12-20"
+  lens: ["recurrent"]
+  representation: ["multimodal-latent", "cache-memory"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised", "reinforcement-learning"]
+  questions: ["efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["multimodal", "vision"]
 
 - id: "2611.40679"
   title: "Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning"

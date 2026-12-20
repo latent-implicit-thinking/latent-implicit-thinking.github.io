@@ -1,3 +1,11 @@
+- version: "0.31.0"
+  date: "2026-12-20"
+  title: "From written steps to repeated layers"
+  changes: ["Added 14 papers on implicit reasoning, including work on speech, video and structured data.", "The English and Chinese guides use the 2023 Implicit CoT distinction between horizontal and vertical reasoning to compare Chen’s vertical CoT, JEPA-Reasoner, HIAR, Penelope and Zhou and Lu’s looped transformer."]
+  search_refreshed_at: "2026-12-14"
+  added_papers: ["2502.12134", "2505.12514", "2505.17746", "2510.14095", "2512.19171", "2602.08220", "2603.20219", "2603.21676", "2605.11262", "wang2026hiar", "2607.25915", "2609.37818", "2610.25998", "2611.40542"]
+  updated_papers: [{"id": "2311.01460", "fields": ["method_comparisons"]}, {"id": "2405.14838", "fields": ["method_comparisons"]}]
+
 - version: "0.30.0"
   date: "2026-12-20"
   title: "Horizontal reasoning in continuous space"

@@ -63,6 +63,26 @@ internalized:
       - "https://arxiv.org/html/2605.29089v2#S3.SS2"
       - "https://arxiv.org/html/2612.07682v1#S3.SS2"
     source_labels: ["Deng et al. (2023), §1", "Hidden-state distillation, §3", "PonderLM-2, §3.1", "OISD, §3.1", "OISD, §3.2", "Loop2Vec, §3.2"]
+  - title: "Moving written steps into layers"
+    text: >-
+      In the 2023 Implicit CoT paper, Deng et al. trained successive
+      emulator layers to predict a teacher’s hidden states at different
+      points in a written solution. This maps horizontal steps in the
+      solution to vertical steps through the network. Wang et al.’s HIAR
+      uses the hidden states at the ends of four stages of a safety
+      rationale as targets at increasing depths. It interpolates targets
+      for the layers in between. Penelope combines vertical computation
+      with the stepwise internalization that Deng, Choi and Shieber
+      introduced in 2024. At each training stage, Yutong Chen et al.
+      remove one written step and add one pass through a selected group
+      of decoder layers.
+    source_ids: ["2311.01460", "2405.14838", "wang2026hiar", "2607.25915"]
+    source_urls:
+      - "https://arxiv.org/html/2311.01460v1#S3.SS2"
+      - "https://aclanthology.org/2026.acl-long.1572.pdf#page=6"
+      - "https://arxiv.org/html/2405.14838v1#S3"
+      - "https://arxiv.org/html/2607.25915v1#S3.SS4"
+    source_labels: ["Deng et al. (2023), §3.2", "HIAR, p. 6", "Stepwise internalization (2024), §3", "Penelope, §3.4"]
   - title: "Hidden-state distillation: the 2023 method and CODI"
     text: >-
       The 2023 implicit CoT paper proposes reasoning through hidden states and
@@ -155,6 +175,26 @@ continuous:
     source_labels: ["Coconut, §3", "CODI, §3"]
 
 recurrent:
+  - title: "Where does the next reasoning step go?"
+    text: >-
+      Deng et al. (2023) distinguished horizontal reasoning along the sequence
+      from vertical reasoning through the layers. Hung-Hsuan Chen
+      classifies Coconut as horizontal because each continuous thought
+      occupies a new position. His vertical CoT repeats a shared block
+      at the existing positions. In JEPA-Reasoner, Liu et al. use Coconut
+      and Geiping et al.’s recurrent model to illustrate the same two
+      directions. JEPA-Reasoner itself predicts a sequence of latent states
+      and decodes them into words separately. Zhou and Lu show how to
+      combine the two directions. In Figure 1, six machine transitions
+      fit into two generated positions, with three passes at each position.
+    source_ids: ["2311.01460", "2603.21676", "2512.19171", "2610.25998"]
+    source_urls:
+      - "https://arxiv.org/html/2311.01460v1#S1"
+      - "https://arxiv.org/html/2603.21676v3#S1"
+      - "https://arxiv.org/html/2603.21676v3#S2.SS2"
+      - "https://arxiv.org/html/2512.19171v3#S2"
+      - "https://arxiv.org/html/2610.25998v2#S1.F1"
+    source_labels: ["Deng et al. (2023), §1", "Chen, §1", "Coconut and vertical CoT, §2.2", "JEPA-Reasoner, §2", "Zhou and Lu, Figure 1"]
   - title: "Recurrent depth and fixed points"
     text: >-
       Recurrent depth and fixed-point models repeat computation in different

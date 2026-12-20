@@ -51,6 +51,14 @@ reasoning_axes:
       [OISD](https://arxiv.org/html/2605.29089v2#S3.SS1) 在同一个词元位置上比较不同层的计算结果。训练时，最后一层指导浅层预测下一个词元，并学习该关注哪些位置。
     - >-
       [Loop2Vec](https://arxiv.org/html/2612.07682v1#S3.SS2) 把推理过程蒸馏到文档检索模型中。模型反复运行同一组网络层，每轮都读取查询末尾的隐藏状态。训练时，第一轮对应书面推理过程中选出的第一个位置，第二轮对应第二个位置，依此类推。
+    - >-
+      [Hung-Hsuan Chen](https://arxiv.org/html/2603.21676v3#S2.SS2) 把 Coconut 归为横向推理，因为每个连续向量都要占用序列中的一个新位置。他提出的纵向 CoT 则反复运行同一组网络层，更新原有位置上的隐藏状态。Liu 等人在 [JEPA-Reasoner](https://arxiv.org/html/2512.19171v3#S2) 中也用 Coconut 和 Geiping 等人的循环深度模型分别说明横向推理和纵向推理。JEPA-Reasoner 先预测一系列隐藏状态，再由独立的解码器生成文字。
+    - >-
+      和 [2023 年的 Implicit CoT](https://arxiv.org/html/2311.01460v1#S3.SS2) 一样，[Wang 等人的 HIAR](https://aclanthology.org/2026.acl-long.1572.pdf#page=6) 也把文字步骤对应到不同深度的网络层。HIAR 把安全判断过程分为四个阶段，用各阶段结束时的隐藏状态分别指导由浅到深的四层，再通过插值为中间各层设定训练目标。
+    - >-
+      Yutong Chen 等人的 [Penelope](https://arxiv.org/html/2607.25915v1#S3.SS4) 把纵向推理和 Deng、Choi、Shieber 在 2024 年提出的[逐步内化](https://arxiv.org/html/2405.14838v1#S3)结合起来。训练每推进一个阶段，模型就少写一步推理，让选定的几个解码器层多计算一轮。
+    - >-
+      横向和纵向推理也可以同时进行。[Zhou 和 Lu 的图 1](https://arxiv.org/html/2610.25998v2#S1.F1) 展示了如何用两个词元位置模拟图灵机的六次状态转移。模型在每个位置循环计算三次，再生成下一个词元。
 
 system_transition:
   title: "从 System 2 到 System 1：把推理过程学进模型"

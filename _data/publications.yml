@@ -1042,3 +1042,56 @@
   url: "https://proceedings.mlr.press/v306/zeng26l.html"
   source_url: "https://proceedings.mlr.press/v306/zeng26l.html"
   verified_at: "2026-12-20"
+
+"wang2026hiar":
+  title: "More Thinking, Less Talking: Internalizing Deliberative Safety into LLM Parameters"
+  author_names: ["Guan Wang", "Xuehai Tang", "Biyu Zhou", "Jizhong Han", "Songlin Hu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  pages: "34079-34094"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2026.acl-long.1572"
+  url: "https://aclanthology.org/2026.acl-long.1572/"
+  source_url: "https://aclanthology.org/2026.acl-long.1572/"
+  verified_at: "2026-12-20"
+
+"2502.12134":
+  title: "SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs"
+  author_names: ["Yige Xu", "Xu Guo", "Zhiwei Zeng", "Chunyan Miao"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  pages: "23336-23351"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2025.acl-long.1137"
+  url: "https://aclanthology.org/2025.acl-long.1137/"
+  source_url: "https://aclanthology.org/2025.acl-long.1137/"
+  verified_at: "2026-12-20"
+
+"2505.12514":
+  title: "Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought"
+  author_names: ["Hanlin Zhu", "Shibo Hao", "Zhiting Hu", "Jiantao Jiao", "Stuart J Russell", "Yuandong Tian"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Advances in Neural Information Processing Systems"
+  pages: "79931-79963"
+  volume: "38"
+  publisher: "Curran Associates, Inc."
+  doi: "10.52202/085713-2670"
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/72c363c2a573ca2128bd176d3317696b-Abstract-Conference.html"
+  source_url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/72c363c2a573ca2128bd176d3317696b-Abstract-Conference.html"
+  verified_at: "2026-12-20"
+
+"2505.17746":
+  title: "Fast Quiet-STaR: Thinking Without Thought Tokens"
+  author_names: ["Wei Huang", "Yizhe Xiong", "Xin Ye", "Zhijie Deng", "Hui Chen", "Zijia Lin", "Guiguang Ding"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2025"
+  pages: "18771-18781"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2025.findings-emnlp.1020"
+  url: "https://aclanthology.org/2025.findings-emnlp.1020/"
+  source_url: "https://aclanthology.org/2025.findings-emnlp.1020/"
+  verified_at: "2026-12-20"
