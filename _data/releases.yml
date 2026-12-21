@@ -1,3 +1,11 @@
+- version: "0.31.1"
+  date: "2026-12-20"
+  title: "Code for recursive latent space reasoning"
+  changes: ["Linked Altabaa et al.’s implementation for evaluating arithmetic circuits with recurrent transformers."]
+  search_refreshed_at: "2026-12-14"
+  added_papers: []
+  updated_papers: [{"id": "2510.14095", "fields": ["code_url"]}]
+
 - version: "0.31.0"
   date: "2026-12-20"
   title: "From written steps to repeated layers"

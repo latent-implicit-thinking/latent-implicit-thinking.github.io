@@ -4391,6 +4391,7 @@
   arxiv: "2510.14095"
   paper_url: "https://arxiv.org/abs/2510.14095"
   html_url: "https://arxiv.org/html/2510.14095v2"
+  code_url: "https://github.com/Awni00/algorithmic-generalization-transformer-architectures"
   related_terms: ["recursive latent space reasoning", "arithmetic circuits"]
   summary: "A recurrent transformer learns to evaluate arithmetic circuits with intermediate targets at each iteration. It can compute nodes at the same depth in parallel. The authors compare how the number of iterations and the length of a written solution grow as circuits get larger."
   provenance: "Primary-source literature review, 2026-12-20"
