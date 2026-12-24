@@ -23800,6 +23800,26 @@
   evidence: ["empirical", "mechanistic"]
   modality: ["language"]
 
+- id: "isaac2026monitorability"
+  title: "Chain-of-Thought Reasoning in Large Language Models: A Survey of Faithfulness and Monitorability"
+  authors: "Clement Pakkam Isaac, Srinivas Venkatanarayanan"
+  author_names: ["Clement Pakkam Isaac", "Srinivas Venkatanarayanan"]
+  first_public: "2026-12-03"
+  added_at: "2026-12-24"
+  venue: "IEEE Access 2026"
+  doi: "10.1109/ACCESS.2026.3760046"
+  link_doi: false
+  paper_url: "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11825314.pdf"
+  summary: "Compares what an observer can learn from a model’s written steps, hidden states and actions. In stepwise internalization, the steps that guide training disappear at inference. The survey contrasts this with models that still generate reasoning tokens but keep them private."
+  provenance: "Primary-source literature review, 2026-12-24"
+  lens: ["analysis"]
+  representation: ["survey"]
+  computation: ["survey"]
+  training: ["analysis-only"]
+  questions: ["interpretability", "evaluation"]
+  evidence: ["survey"]
+  modality: ["language"]
+
 - id: "larkin2026forgetting"
   title: "Do Looped Transformers Forget More? Weight Sharing and Catastrophic Forgetting in Continual Pretraining"
   authors: "Vincent Larkin"

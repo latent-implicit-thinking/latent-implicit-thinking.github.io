@@ -1889,3 +1889,17 @@
   url: "https://aclanthology.org/2026.aap-1.4/"
   source_url: "https://aclanthology.org/2026.aap-1.4.pdf"
   verified_at: "2026-12-24"
+
+"isaac2026monitorability":
+  title: "Chain-of-Thought Reasoning in Large Language Models: A Survey of Faithfulness and Monitorability"
+  author_names: ["Clement Pakkam Isaac", "Srinivas Venkatanarayanan"]
+  year: 2026
+  container_title: "IEEE Access"
+  type: "article-journal"
+  volume: "14"
+  pages: "194757-194793"
+  publisher: "IEEE"
+  doi: "10.1109/ACCESS.2026.3760046"
+  url: "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11825314.pdf"
+  source_url: "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11825314.pdf"
+  verified_at: "2026-12-24"
