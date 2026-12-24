@@ -1587,3 +1587,305 @@
   verified_at: "2026-12-21"
   pages: "2186-2206"
   doi: "10.18653/v1/2025.emnlp-main.111"
+
+"2410.16235":
+  title: "ToW: Thoughts of Words Improve Reasoning in Large Language Models"
+  author_names: ["Zhikun Xu", "Ming Shen", "Jacob Dineen", "Zhaonan Li", "Xiao Ye", "Shijie Lu", "Aswin RRV", "Chitta Baral", "Ben Zhou"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2025.naacl-long.157"
+  pages: "3057-3075"
+  url: "https://aclanthology.org/2025.naacl-long.157/"
+  source_url: "https://aclanthology.org/2025.naacl-long.157.pdf"
+  verified_at: "2026-12-24"
+
+"2502.08482":
+  title: "Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning"
+  author_names: ["Qifan Yu", "Zhenyu He", "Sijie Li", "Xun Zhou", "Jun Zhang", "Jingjing Xu", "Di He"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  url: "https://aclanthology.org/2026.eacl-long.97/"
+  source_url: "https://aclanthology.org/2026.eacl-long.97/"
+  verified_at: "2026-12-24"
+  pages: "2206-2222"
+  doi: "10.18653/v1/2026.eacl-long.97"
+  publisher: "Association for Computational Linguistics"
+
+"2505.16552":
+  title: "Think Silently, Think Fast: Dynamic Latent Compression of LLM Reasoning Chains"
+  author_names: ["Wenhui Tan", "Jiaze Li", "Jianzhong Ju", "Zhenbo Luo", "Ruihua Song", "Jian Luan"]
+  year: 2025
+  type: "paper-conference"
+  pages: "4646-4668"
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0706261aedab63814a2b73c32564b4c4-Abstract-Conference.html"
+  source_url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0706261aedab63814a2b73c32564b4c4-Abstract-Conference.html"
+  verified_at: "2026-12-24"
+  doi: "10.52202/085713-0164"
+  container_title: "Advances in Neural Information Processing Systems"
+  volume: "38"
+  publisher: "Curran Associates, Inc."
+
+"2505.18454":
+  title: "Hybrid Latent Reasoning via Reinforcement Learning"
+  author_names: ["Zhenrui Yue", "Bowen Jin", "Huimin Zeng", "Honglei Zhuang", "Zhen Qin", "Jinsung Yoon", "Lanyu Shang", "Jiawei Han", "Dong Wang"]
+  year: 2025
+  type: "paper-conference"
+  pages: "5501-5530"
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/087f7678af2abbe0c37ecc30bd7d1adf-Abstract-Conference.html"
+  source_url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/087f7678af2abbe0c37ecc30bd7d1adf-Abstract-Conference.html"
+  verified_at: "2026-12-24"
+  doi: "10.52202/085713-0195"
+  container_title: "Advances in Neural Information Processing Systems"
+  volume: "38"
+  publisher: "Curran Associates, Inc."
+
+"2505.18962":
+  title: "System-1.5 Reasoning: Traversal in Language and Latent Spaces with Dynamic Shortcuts"
+  author_names: ["Xiaoqiang Wang", "Suyuchen Wang", "Yun Zhu", "Bang Liu"]
+  year: 2025
+  type: "paper-conference"
+  pages: "65328-65351"
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5e66b9f710a8e38351da690f3806cba9-Abstract-Conference.html"
+  source_url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5e66b9f710a8e38351da690f3806cba9-Abstract-Conference.html"
+  verified_at: "2026-12-24"
+  doi: "10.52202/085713-2191"
+  container_title: "Advances in Neural Information Processing Systems"
+  volume: "38"
+  publisher: "Curran Associates, Inc."
+
+"2506.03616":
+  title: "Learning to Insert [PAUSE] Tokens for Better Reasoning"
+  author_names: ["Eunki Kim", "Sangryul Kim", "James Thorne"]
+  year: 2025
+  type: "paper-conference"
+  pages: "23760-23777"
+  url: "https://aclanthology.org/2025.findings-acl.1217/"
+  source_url: "https://aclanthology.org/2025.findings-acl.1217/"
+  verified_at: "2026-12-24"
+  doi: "10.18653/v1/2025.findings-acl.1217"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2025"
+  publisher: "Association for Computational Linguistics"
+
+"2506.11752":
+  title: "DART: Distilling Autoregressive Reasoning to Silent Thought"
+  author_names: ["Nan Jiang", "Ziming Wu", "De-Chuan Zhan", "Fuming Lai", "Shaobing Lian"]
+  year: 2025
+  type: "paper-conference"
+  pages: "5100-5108"
+  url: "https://aclanthology.org/2025.emnlp-main.256/"
+  source_url: "https://aclanthology.org/2025.emnlp-main.256/"
+  verified_at: "2026-12-24"
+  doi: "10.18653/v1/2025.emnlp-main.256"
+  container_title: "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+  publisher: "Association for Computational Linguistics"
+
+"2510.03206":
+  title: "Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner"
+  author_names: ["Cai Zhou", "Chenxiao Yang", "Yi Hu", "Chenyu Wang", "Chubin Zhang", "Muhan Zhang", "Lester Mackey", "Tommi Jaakkola", "Stephen Bates", "Dinghuai Zhang"]
+  year: 2026
+  type: "paper-conference"
+  pages: "166143-166171"
+  url: "https://proceedings.mlr.press/v306/zhou26bd.html"
+  source_url: "https://proceedings.mlr.press/v306/zhou26bd.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2511.08577":
+  title: "Think-at-Hard: Dynamic Looped Transformers for Improved Reasoning"
+  author_names: ["Tianyu Fu", "Yichen You", "Zekai Chen", "Guohao Dai", "Huazhong Yang", "Yu Wang"]
+  year: 2026
+  type: "paper-conference"
+  pages: "32129-32154"
+  url: "https://proceedings.mlr.press/v306/fu26t.html"
+  source_url: "https://proceedings.mlr.press/v306/fu26t.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2511.16886":
+  title: "Latent Reasoning in TRMs is Secretly a Policy Improvement Operator"
+  author_names: ["Arip Asadulaev", "Rayan Banerjee", "Fakhri Karray", "Martin Takac"]
+  year: 2026
+  type: "paper-conference"
+  pages: "4035-4047"
+  url: "https://proceedings.mlr.press/v306/asadulaev26a.html"
+  source_url: "https://proceedings.mlr.press/v306/asadulaev26a.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2601.05248":
+  title: "LaST0: Latent Spatio-Temporal Chain-of-Thought for Robotic Vision-Language-Action Model"
+  author_names: ["Zhuoyang Liu", "Jiaming Liu", "Hao Chen", "Jiale Yu", "Ziyu Guo", "Chengkai Hou", "Chenyang Gu", "Xiangju Mi", "Renrui Zhang", "Kun Wu", "Zhengping Che", "Jian Tang", "Pheng-Ann Heng", "Shanghang Zhang"]
+  year: 2026
+  type: "paper-conference"
+  pages: "77458-77480"
+  url: "https://proceedings.mlr.press/v306/liu26ch.html"
+  source_url: "https://proceedings.mlr.press/v306/liu26ch.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2601.14750":
+  title: "Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning"
+  author_names: ["Yifan Wang", "Shiyu Li", "Peiming Li", "Xiaochen Yang", "Zheng Wei", "Yang Tang"]
+  year: 2026
+  type: "paper-conference"
+  pages: "45236-45253"
+  url: "https://aclanthology.org/2026.acl-long.2097/"
+  source_url: "https://aclanthology.org/2026.acl-long.2097/"
+  verified_at: "2026-12-24"
+  doi: "10.18653/v1/2026.acl-long.2097"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  publisher: "Association for Computational Linguistics"
+
+"2602.02227":
+  title: "Show, Don’t Tell: Morphing Latent Reasoning into Image Generation"
+  author_names: ["Harold Haodong Chen", "Xinxiang Yin", "Wen-Jie Shu", "Hongfei Zhang", "Zixin Zhang", "Chenfei Liao", "Litao Guo", "Qifeng Chen", "Ying-Cong Chen"]
+  year: 2026
+  type: "paper-conference"
+  pages: "17940-17959"
+  url: "https://proceedings.mlr.press/v306/chen26fv.html"
+  source_url: "https://proceedings.mlr.press/v306/chen26fv.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2602.10097":
+  title: "Step-Resolved Data Attribution for Looped Transformers"
+  author_names: ["Georgios Kaissis", "David Mildenberger", "Juan Felipe Gomez", "Martin J. Menten", "Eleni Triantafillou"]
+  year: 2026
+  type: "paper-conference"
+  pages: "55202-55235"
+  url: "https://proceedings.mlr.press/v306/kaissis26a.html"
+  source_url: "https://proceedings.mlr.press/v306/kaissis26a.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2602.10229":
+  title: "Latent Thoughts Tuning: Bridging Context and Reasoning with Fused Information in Latent Tokens"
+  author_names: ["Weihao Liu", "Dehai Min", "Lu Cheng"]
+  year: 2026
+  type: "paper-conference"
+  pages: "77807-77827"
+  url: "https://proceedings.mlr.press/v306/liu26cv.html"
+  source_url: "https://proceedings.mlr.press/v306/liu26cv.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2604.06374":
+  title: "The Illusion of Superposition? A Principled Analysis of Latent Thinking in Language Models"
+  author_names: ["Michael Rizvi-Martel", "Guillaume Rabusseau", "Marius Mosbach"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Conference On Language Modeling"
+  url: "https://proceedings.colm.cc/paper_files/paper/2026/hash/e91fb65c6324a984ea9ef39a5b84af04-Abstract-Conference.html"
+  source_url: "https://proceedings.colm.cc/paper_files/paper/2026/hash/e91fb65c6324a984ea9ef39a5b84af04-Abstract-Conference.html"
+  verified_at: "2026-12-24"
+  pages: "23177-23208"
+  doi: "10.52202/087202-0779"
+  publisher: "Curran"
+  volume: "3"
+
+"2605.06510":
+  title: "Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models"
+  author_names: ["Amir Rezaei Balef", "Mykhailo Koshil", "Katharina Eggensperger"]
+  year: 2026
+  type: "paper-conference"
+  pages: "5864-5910"
+  url: "https://proceedings.mlr.press/v306/balef26a.html"
+  source_url: "https://proceedings.mlr.press/v306/balef26a.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2605.26733":
+  title: "Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models"
+  author_names: ["Xiao-Wen Yang", "Zi-Yu Han", "Xi-Hua Zhang", "Wen-Da Wei", "Jie-Jing Shao", "Lan-Zhe Guo", "Yu-Feng Li"]
+  year: 2026
+  type: "paper-conference"
+  pages: "144670-144682"
+  url: "https://proceedings.mlr.press/v306/yang26t.html"
+  source_url: "https://proceedings.mlr.press/v306/yang26t.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2606.05014":
+  title: "Depth-Attention: Cross-Layer Value Mixing for Language Models"
+  author_names: ["Boyi Zeng", "Yiqin Hao", "Zitong Wang", "Shixiang Song", "He Li", "Feichen Song", "Yifan Liu", "Ziwei He", "Xinbing Wang", "Zhouhan Lin"]
+  year: 2026
+  type: "paper-conference"
+  pages: "47493-47514"
+  url: "https://aclanthology.org/2026.emnlp-main.2085/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.2085/"
+  verified_at: "2026-12-24"
+  doi: "10.18653/2026.emnlp-main.2085"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  publisher: "Association for Computational Linguistics"
+
+"2606.20075":
+  title: "What Makes Effective Supervision in Latent Chain-of-Thought: An Information-Theoretic Analysis"
+  author_names: ["Xinghao Chen", "Chak Tou Leong", "Wenjin Guo", "Jian Wang", "Wenjie Li", "Xiaoyu Shen"]
+  year: 2026
+  type: "paper-conference"
+  pages: "15023-15042"
+  url: "https://proceedings.mlr.press/v306/chen26bi.html"
+  source_url: "https://proceedings.mlr.press/v306/chen26bi.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2608.13570":
+  title: "Think in Latent, Explain in Language: Self-Explainable Latent Reasoning"
+  author_names: ["Dayuan Zhao", "Shengcao Cao", "Yu-Xiong Wang", "Liang-Yan Gui"]
+  year: 2026
+  type: "paper-conference"
+  pages: "161136-161155"
+  url: "https://proceedings.mlr.press/v306/zhao26a.html"
+  source_url: "https://proceedings.mlr.press/v306/zhao26a.html"
+  verified_at: "2026-12-24"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  publisher: "PMLR"
+  volume: "306"
+
+"2609.09691":
+  title: "Looped GPT-BERT: Trading Parameters for Computation in Small Language Modeling"
+  author_names: ["Tingshuo Fan", "Hongtao Mu", "Tianyu Zhou", "Hansen Liu", "Tao Ji"]
+  year: 2026
+  type: "paper-conference"
+  pages: "912-921"
+  url: "https://aclanthology.org/2026.babylm-main.70/"
+  source_url: "https://aclanthology.org/2026.babylm-main.70/"
+  verified_at: "2026-12-24"
+  doi: "10.18653/2026.babylm-main.70"
+  container_title: "Proceedings of the Second BabyLM Workshop"
+  publisher: "Association for Computational Linguistics"
+
+"yu2026scan":
+  title: "Scan Order Is a Reasoning Prior: Geometry-Aware Multi-Directional Mamba-2 for Tiny Recursive Reasoning"
+  author_names: ["Zhenxuan Yu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the First Workshop on Alternative Architectures and Paradigms for NLG"
+  publisher: "Association for Computational Linguistics"
+  pages: "33-41"
+  url: "https://aclanthology.org/2026.aap-1.4/"
+  source_url: "https://aclanthology.org/2026.aap-1.4.pdf"
+  verified_at: "2026-12-24"

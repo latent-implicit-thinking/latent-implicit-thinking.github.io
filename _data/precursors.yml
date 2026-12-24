@@ -40,6 +40,13 @@
   paper_url: "https://arxiv.org/abs/2006.06609"
   connection: "Trains a language model to combine a fact stored in its parameters with a rule stated in the input, then tests whether it can infer the answer without being given the missing fact."
 
+- id: "2009.00145"
+  title: "Cross-modal Knowledge Reasoning for Knowledge-based Visual Question Answering"
+  authors: "Jing Yu, Zihao Zhu, Yujing Wang, Weifeng Zhang, Yue Hu, Jianlong Tan"
+  first_public: "2020-08-31"
+  paper_url: "https://arxiv.org/abs/2009.00145"
+  connection: "At each step, the model reads visual and semantic graphs in parallel and updates a shared memory. It uses that memory to rank answers to questions about an image."
+
 - id: "2011.00669"
   title: "Reasoning Over History: Context Aware Visual Dialog"
   authors: "Muhammad A. Shah, Shikib Mehri, Tejas Srinivasan"
