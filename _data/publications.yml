@@ -2280,3 +2280,32 @@
   url: "https://books.google.ca/books?id=1HWYEQAAQBAJ&pg=PA16"
   source_url: "https://api.crossref.org/works/10.1007/978-981-95-3349-7_2"
   verified_at: "2026-12-25"
+
+"shindo2025virtual":
+  title: "Virtual Simulated Patients for Medical Interviews Using Large Language Models with a Self-refinement Mechanism to Suppress Excessive Responses"
+  author_names: ["Naoki Shindo", "Masaki Uto"]
+  year: 2025
+  container_title: "Artificial Intelligence in Education. Posters and Late Breaking Results, Workshops and Tutorials, Industry and Innovation Tracks, Practitioners, Doctoral Consortium, Blue Sky, and WideAIED"
+  type: "chapter"
+  volume: "2592"
+  pages: "52-59"
+  publisher: "Springer Nature Switzerland"
+  doi: "10.1007/978-3-031-99267-4_7"
+  url: "https://books.google.ca/books?id=22xzEQAAQBAJ&pg=PA52"
+  source_url: "https://api.crossref.org/works/10.1007/978-3-031-99267-4_7"
+  verified_at: "2026-12-25"
+
+"ozmen2026sycophancy":
+  title: "Effectiveness of Chain of Thought Strategies to Mitigate Sycophancy in Quantized Small Language Models"
+  author_names: ["Hayri Baytan Ozmen", "Fatih Ahmet Senel"]
+  year: 2026
+  container_title: "International Journal on Artificial Intelligence Tools"
+  type: "article-journal"
+  volume: "35"
+  issue: "6"
+  article_number: "2650017"
+  publisher: "World Scientific Pub Co Pte Ltd"
+  doi: "10.1142/S021821302650017X"
+  url: "https://avesis.sdu.edu.tr/yayin/2a389a4e-9bcf-4b91-a8c1-a2b25bcf2ac3/effectiveness-of-chain-of-thought-strategies-to-mitigate-sycophancy-in-quantized-small-language-models"
+  source_url: "https://api.crossref.org/works/10.1142/s021821302650017x"
+  verified_at: "2026-12-25"

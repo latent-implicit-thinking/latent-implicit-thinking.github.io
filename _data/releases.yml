@@ -1,3 +1,10 @@
+- version: "0.40.0"
+  date: "2026-12-25"
+  title: "Silent reasoning and simulated patients"
+  changes: ["Added a study of how silent and written reasoning affect agreement with misleading suggestions, and a study of how simulated patients tailor their answers to a doctor’s questions."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["shindo2025virtual", "ozmen2026sycophancy"]
+
 - version: "0.39.0"
   date: "2026-12-25"
   title: "Learning from explanations and keywords"

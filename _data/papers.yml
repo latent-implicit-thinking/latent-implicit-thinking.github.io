@@ -3735,6 +3735,29 @@
   modality: ["language"]
   arxiv: "2507.13569"
 
+- id: "shindo2025virtual"
+  title: "Virtual Simulated Patients for Medical Interviews Using Large Language Models with a Self-refinement Mechanism to Suppress Excessive Responses"
+  authors: "Naoki Shindo, Masaki Uto"
+  author_names: ["Naoki Shindo", "Masaki Uto"]
+  first_public: "2025-07-21"
+  first_public_source: "https://api.crossref.org/works/10.1007/978-3-031-99267-4_7"
+  first_public_note: "Springer published the chapter online on July 21, 2025."
+  added_at: "2026-12-25"
+  venue: "AIED 2025"
+  doi: "10.1007/978-3-031-99267-4_7"
+  link_doi: false
+  paper_url: "https://books.google.ca/books?id=22xzEQAAQBAJ&pg=PA52"
+  code_url: "https://github.com/AI-Behaviormetrics/LLM-VSPs"
+  summary: "A simulated patient infers whether the doctor asked an open or closed question and answers without stating the category. A second prompt checks the reply for unnecessary details and gives feedback so the model can revise it."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["analysis"]
+  representation: ["discrete-token"]
+  computation: ["token-wise"]
+  training: ["inference-only"]
+  questions: ["controllability", "evaluation"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "2507.16473"
   title: "Learning Temporal Abstractions via Variational Homomorphisms in Option-Induced Abstract MDPs"
   authors: "Chang Li, Yaren Zhang, Haoran Lv, Qiong Cao, Chao Xue, Xiaodong He"
@@ -13314,6 +13337,28 @@
   computation: ["recurrent"]
   training: ["analysis-only"]
   questions: ["interpretability", "evaluation"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
+- id: "ozmen2026sycophancy"
+  title: "Effectiveness of Chain of Thought Strategies to Mitigate Sycophancy in Quantized Small Language Models"
+  authors: "Hayri Baytan Ozmen, Fatih Ahmet Senel"
+  author_names: ["Hayri Baytan Ozmen", "Fatih Ahmet Senel"]
+  first_public: "2026-07-21"
+  first_public_source: "https://api.crossref.org/works/10.1142/s021821302650017x"
+  first_public_note: "World Scientific published the article online on July 21, 2026."
+  added_at: "2026-12-25"
+  venue: "International Journal on Artificial Intelligence Tools"
+  doi: "10.1142/S021821302650017X"
+  link_doi: false
+  paper_url: "https://avesis.sdu.edu.tr/yayin/2a389a4e-9bcf-4b91-a8c1-a2b25bcf2ac3/effectiveness-of-chain-of-thought-strategies-to-mitigate-sycophancy-in-quantized-small-language-models"
+  summary: "On Turkish questions, misleading suggestions from the user cut the accuracy of 4-bit Gemma 3 12B from 49.8% to 17.4%. Silent reasoning did not counter the bias. Writing out the reasoning raised accuracy to 32.8%."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["analysis"]
+  representation: ["discrete-token"]
+  computation: ["token-wise"]
+  training: ["analysis-only"]
+  questions: ["evaluation", "limitations", "efficiency"]
   evidence: ["empirical"]
   modality: ["language"]
 
