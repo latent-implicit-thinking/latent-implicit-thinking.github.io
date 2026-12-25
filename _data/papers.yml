@@ -5651,6 +5651,28 @@
   evidence: ["empirical"]
   modality: ["multimodal"]
 
+- id: "li2026gkcot"
+  title: "Knowledge Distillation for Large Language Models Based on Global Keywords and Chain of Thought"
+  authors: "Xuening Li, Peng Tang, Fangjiong Chen, Xiaojun Liang"
+  author_names: ["Xuening Li", "Peng Tang", "Fangjiong Chen", "Xiaojun Liang"]
+  first_public: "2025-11-16"
+  first_public_source: "https://api.crossref.org/works/10.1007/978-981-95-3349-7_2"
+  first_public_note: "Springer published the chapter online on November 16, 2025. The NLPCC 2025 proceedings carry a 2026 publication date."
+  added_at: "2026-12-25"
+  venue: "NLPCC 2025"
+  doi: "10.1007/978-981-95-3349-7_2"
+  link_doi: false
+  paper_url: "https://books.google.ca/books?id=1HWYEQAAQBAJ&pg=PA16"
+  summary: "GKCoT uses explanations and keywords from GPT-3.5 Turbo to train T5. Separate prompts let T5 answer a question directly, explain the answer or list the keywords. On all four datasets, T5-Base answered more accurately when trained with both explanations and keywords than with either alone."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["internalized"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise"]
+  training: ["distillation", "supervised"]
+  questions: ["capability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "2511.16886"
   title: "Latent Reasoning in TRMs is Secretly a Policy Improvement Operator"
   authors: "Arip Asadulaev, Rayan Banerjee, Fakhri Karray, Martin Takac"

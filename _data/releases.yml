@@ -1,3 +1,10 @@
+- version: "0.39.0"
+  date: "2026-12-25"
+  title: "Learning from explanations and keywords"
+  changes: ["Added GKCoT, which trains a model to predict answers, explain them and identify keywords in separate tasks."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["li2026gkcot"]
+
 - version: "0.38.0"
   date: "2026-12-25"
   title: "Training and using implicit reasoning"

@@ -254,7 +254,8 @@ module Literature
       container = {"article" => "journal", "phdthesis" => "school"}.fetch(kind, "booktitle")
       fields = {"title" => " {#{tex(publication.fetch('title'))}} ", "author" => bib_authors(publication.fetch("author_names"), paper),
                 "year" => publication.fetch("year"), container => tex(publication.fetch("container_title"))}
-      %w[publisher volume pages doi].each { |field| fields[field] = tex(publication[field]) if publication[field] }
+      %w[publisher volume pages].each { |field| fields[field] = tex(publication[field]) if publication[field] }
+      fields["doi"] = publication["doi"] if publication["doi"]
       fields.delete("publisher") if kind == "phdthesis"
       fields["number"] = tex(publication["issue"]) if publication["issue"]
       fields["pages"] = tex(publication["article_number"]) if publication["article_number"] && !publication["pages"]

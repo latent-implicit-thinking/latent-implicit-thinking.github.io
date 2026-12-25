@@ -240,7 +240,7 @@ all_records.each_with_index do |paper, index|
     doi_matches = paper["doi"] ? bib_entry.include?("doi = {#{paper['doi']}}") : !bib_entry.match?(/^\s*doi\s*=/i)
     errors << "#{key}: BibTeX source identity differs" unless doi_matches && bib_entry.include?("url = {#{paper['paper_url']}}") && !bib_entry.include?("eprint =") && !bib_entry.include?("arXiv")
   end
-  errors << "#{key}: BibTeX year differs from citation version" unless bib_entry.match?(/year\s*=\s*\{\s*#{date_parts.first}\s*\}/)
+  errors << "#{key}: BibTeX year differs from citation version" unless bib_entry.match?(/year\s*=\s*\{\s*#{expected_issued.first.first}\s*\}/)
   expected_bib_authors = authors.map { |name| Array(paper["organization_authors"]).include?(name) ? "{#{name}}" : name }.join(" and ")
   errors << "#{key}: BibTeX authors differ" unless bib_entry.include?("author = {#{expected_bib_authors}}")
   escaped_title = paper.fetch("title").gsub(/[&%_#$]/) { |char| "\\#{char}" }
@@ -307,7 +307,7 @@ recent_ids = recent_html.scan(/data-paper-id="([^"]+)"/).flatten
 expected_recent_ids = tracked_papers.sort_by { |paper| [paper["added_at"], paper["first_public"], paper["id"]] }.reverse.map { |paper| paper["id"] }
 errors << "Recent additions are missing, duplicated, or out of order" unless recent_ids == expected_recent_ids
 tracked_papers.each do |paper|
-  errors << "#{paper['id']}: recent addition omits title, summary or source" unless [CGI.escapeHTML(paper["title"]), CGI.escapeHTML(paper["summary"]), paper["paper_url"]].all? { |value| recent_html.include?(value) }
+  errors << "#{paper['id']}: recent addition omits title, summary or source" unless [CGI.escapeHTML(paper["title"]), CGI.escapeHTML(paper["summary"]), CGI.escapeHTML(paper["paper_url"])].all? { |value| recent_html.include?(value) }
 end
 errors << "Recent additions view is not linked from homepage" unless home_html.include?('href="/recent/"')
 errors << "Recent additions sorting is missing" unless paper_html.include?('value="added-desc"')

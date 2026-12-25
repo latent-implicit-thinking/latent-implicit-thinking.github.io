@@ -669,7 +669,12 @@ module AgentExports
     end
     assert(paper["paper_url"] == publication["url"], "#{id}: publication entry must link to its verified publication", errors)
     assert(paper["title"] == publication["title"] && paper["authors"].to_s.split(", ") == publication["author_names"], "#{id}: publication title and authors must match the publication", errors)
-    assert(paper.fetch("citation_date", paper["first_public"]).to_s[0, 4].to_i == publication["year"], "#{id}: publication citation date must match publication year", errors)
+    citation_year = paper.fetch("citation_date", paper["first_public"]).to_s[0, 4].to_i
+    # An online-first chapter can predate its volume without an exact print date.
+    online_first = publication["type"] == "chapter" && !paper.key?("citation_date") &&
+      publication["year"].is_a?(Integer) && citation_year < publication["year"] &&
+      %w[first_public_source first_public_note].all? { |field| !paper[field].to_s.strip.empty? }
+    assert(online_first || citation_year == publication["year"], "#{id}: publication citation date must match publication year", errors)
   end
 
   def validate_citation_source_regressions(errors)
@@ -699,10 +704,19 @@ module AgentExports
   def validate_chapter_citation_regressions(errors)
     require "jekyll"
     require_relative "../_plugins/paper_pages"
-    paper = {"id" => "chapter2026example", "title" => "A Chapter", "authors" => "A. Author, B. Author", "first_public" => "2025-01-05", "citation_date" => "2026-09-29", "doi" => "10.1234/chapter", "paper_url" => "https://example.org/manuscript"}
-    publication = {"title" => paper["title"], "author_names" => ["A. Author", "B. Author"], "year" => 2026, "type" => "chapter", "container_title" => "An Edited Book", "pages" => "349-383", "doi" => paper["doi"], "url" => paper["paper_url"], "source_url" => "https://doi.org/10.1234/chapter", "verified_at" => "2026-09-29"}
+    paper = {"id" => "chapter2026example", "title" => "A Chapter", "authors" => "A. Author, B. Author", "first_public" => "2025-01-05", "citation_date" => "2026-09-29", "doi" => "10.1234/book_2", "paper_url" => "https://example.org/manuscript"}
+    publication = {"title" => paper["title"], "author_names" => ["A. Author", "B. Author"], "year" => 2026, "type" => "chapter", "container_title" => "An Edited Book", "pages" => "349-383", "doi" => paper["doi"], "url" => paper["paper_url"], "source_url" => "https://doi.org/10.1234/book_2", "verified_at" => "2026-09-29"}
     site = Struct.new(:config, :data).new({"url" => "https://example.org"}, {"precursors" => [], "methods" => [], "publications" => {paper["id"] => publication}})
     validate_canonical_source(paper, publication, errors)
+    online = paper.reject { |field, _| field == "citation_date" }.merge(
+      "first_public_source" => publication["source_url"], "first_public_note" => "Published online in 2025."
+    )
+    validate_canonical_source(online, publication, errors)
+    [online.reject { |field, _| field == "first_public_source" }, online.merge("citation_date" => "2024-01-05")].each do |invalid|
+      observed = []
+      validate_canonical_source(invalid, publication, observed)
+      assert(!observed.empty?, "chapter accepted an undocumented or inconsistent date", errors)
+    end
     citation = Literature.csl(site, paper)
     bib = Literature.bib(site, paper)
     validate_publication_format(paper["id"], publication, citation, bib, errors)

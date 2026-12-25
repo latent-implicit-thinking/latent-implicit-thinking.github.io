@@ -2266,3 +2266,17 @@
   url: "https://dl.acm.org/doi/10.1145/3799682.3840822"
   source_url: "https://dl.acm.org/doi/10.1145/3799682.3840822"
   verified_at: "2026-12-25"
+
+"li2026gkcot":
+  title: "Knowledge Distillation for Large Language Models Based on Global Keywords and Chain of Thought"
+  author_names: ["Xuening Li", "Peng Tang", "Fangjiong Chen", "Xiaojun Liang"]
+  year: 2026
+  type: "chapter"
+  container_title: "Natural Language Processing and Chinese Computing"
+  volume: "16104"
+  pages: "16-28"
+  publisher: "Springer Nature Singapore"
+  doi: "10.1007/978-981-95-3349-7_2"
+  url: "https://books.google.ca/books?id=1HWYEQAAQBAJ&pg=PA16"
+  source_url: "https://api.crossref.org/works/10.1007/978-981-95-3349-7_2"
+  verified_at: "2026-12-25"
