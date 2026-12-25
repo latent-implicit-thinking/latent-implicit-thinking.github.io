@@ -2240,3 +2240,29 @@
   url: "https://openreview.net/pdf?id=lBRcoVJDrO"
   source_url: "https://openreview.net/pdf?id=lBRcoVJDrO"
   verified_at: "2026-12-25"
+
+"shakil2026multihop":
+  title: "Exploiting Latent and Implicit Chain of Thought for Efficient Multi-Hop Question Answering"
+  author_names: ["Hassan Shakil", "Vijay Srinivasan", "Haris Jeelani", "Kalpa Gunaratna", "Srinivas Chappidi"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+  pages: "17117-17121"
+  publisher: "IEEE"
+  doi: "10.1109/ICASSP55912.2026.11461764"
+  url: "https://ieeexplore.ieee.org/document/11461764"
+  source_url: "https://ieeexplore.ieee.org/document/11461764"
+  verified_at: "2026-12-25"
+
+"shan2026calr":
+  title: "CaLR: Context-Aware Latent Reasoning for Sequential Recommendation"
+  author_names: ["Minxuan Shan", "Shuxian Bi", "Ziye Zhang", "Sunhao Dai", "Chuyuan Wang", "Yu Li", "Xiaoshuang Chen", "Yongqi Liu", "Kaiqiao Zhan", "Wenjie Wang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 35th ACM International Conference on Information and Knowledge Management"
+  pages: "4258-4269"
+  publisher: "ACM"
+  doi: "10.1145/3799682.3840822"
+  url: "https://dl.acm.org/doi/10.1145/3799682.3840822"
+  source_url: "https://dl.acm.org/doi/10.1145/3799682.3840822"
+  verified_at: "2026-12-25"

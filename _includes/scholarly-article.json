@@ -5,7 +5,8 @@
   "name": {{ include.paper.title | jsonify }},
   "url": {{ include.paper.paper_url | jsonify }},
   "identifier": {"@type": "PropertyValue", "propertyID": {% if scholarly_arxiv_id %}"arXiv", "value": {{ scholarly_arxiv_id | jsonify }}{% elsif include.paper.doi %}"DOI", "value": {{ include.paper.doi | jsonify }}{% else %}"URL", "value": {{ include.paper.paper_url | jsonify }}{% endif %}},
-  {% if include.paper.source_type == 'web-publication' %}"datePublished": {{ include.paper.citation_date | default: include.paper.first_public | jsonify }},
+  {% assign is_submission = include.paper | lit_openreview_submission %}{% if is_submission %}"creativeWorkStatus": {{ include.paper.venue | jsonify }},
+  {% elsif include.paper.source_type == 'web-publication' %}"datePublished": {{ include.paper.citation_date | default: include.paper.first_public | jsonify }},
   "isPartOf": {"@type": "CreativeWork", "name": {{ include.paper.venue | jsonify }}},
   {% endif %}
   "author": {{ include.paper | lit_scholarly_authors | jsonify }},

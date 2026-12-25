@@ -471,8 +471,14 @@ module AgentExports
     assert((%w[DOI archive number genre] & citation.keys).empty? && !record.key?("doi") && !record.key?("arxiv"), "#{id}: web publication invents an identifier or preprint", errors)
     assert(bib.start_with?("@misc{") && bib.include?("howpublished = {#{paper['venue']}}") && bib.include?("url = {#{paper['paper_url']}}"), "#{id}: BibTeX loses web publication source", errors)
     assert(!bib.match?(/\b(?:doi|eprint|archivePrefix)\s*=/), "#{id}: web publication BibTeX invents a persistent identifier", errors)
-    assert(visible.include?(paper["venue"]) && visible.include?("Published: #{date}"), "#{id}: web publication source and date must be visible", errors)
-    assert(markdown.include?("Published in #{paper['venue']}: #{date}.") && markdown.include?("[BibTeX]"), "#{id}: Markdown loses web publication source or citation", errors)
+    if Literature.openreview_submission?(paper)
+      assert(visible.include?(paper["venue"]) && visible.include?("Posted on OpenReview: #{date}"), "#{id}: submission venue or posting date missing", errors)
+      assert(markdown.include?("#{paper['venue']}. Posted on OpenReview: #{date}.") && markdown.include?("[BibTeX]"), "#{id}: Markdown loses submission venue, posting date or citation", errors)
+      assert(!(visible + markdown).match?(/Published in |Published: |Published version/), "#{id}: submission labeled as published", errors)
+    else
+      assert(visible.include?(paper["venue"]) && visible.include?("Published: #{date}"), "#{id}: web publication source and date must be visible", errors)
+      assert(markdown.include?("Published in #{paper['venue']}: #{date}.") && markdown.include?("[BibTeX]"), "#{id}: Markdown loses web publication source or citation", errors)
+    end
   end
 
   def validate_preprint_source(paper, errors)
@@ -1106,7 +1112,9 @@ module AgentExports
         validate_scholarly_authors(paper, article["author"], errors, author_profiles)
         identifier = source_identifier(paper)
         assert(article["identifier"] == identifier, "#{id}: structured article identifier differs", errors)
-        if web_publication?(paper)
+        if Literature.openreview_submission?(paper)
+          assert(article["creativeWorkStatus"] == paper["venue"] && !article.key?("datePublished") && !article.key?("isPartOf"), "#{id}: structured submission status differs", errors)
+        elsif web_publication?(paper)
           assert(article["datePublished"] == paper.fetch("citation_date", paper["first_public"]) && article.dig("isPartOf", "name") == paper["venue"], "#{id}: structured web publication loses date or source", errors)
         end
         assert([paper["paper_url"], url].include?(article["url"]), "#{id}: structured article URL points at another work", errors)

@@ -183,6 +183,11 @@ module Literature
     paper["source_type"] == "web-publication"
   end
 
+  def openreview_submission?(paper)
+    web_publication?(paper) && paper["paper_url"].to_s.start_with?("https://openreview.net/pdf?id=") &&
+      ["ACL ARR 2026 January Submission", "ICLR 2027 Conference Submission"].include?(paper["venue"])
+  end
+
   def csl(site, paper, publication = nil)
     canonical = publication.nil?
     publication ||= canonical_publication(site, paper)
@@ -283,13 +288,18 @@ module Literature
   def markdown(site, paper)
     entry = record(site, paper)
     preprint = preprint?(paper)
+    web_source = if openreview_submission?(paper)
+                   "#{paper.fetch('venue')}. Posted on OpenReview: #{entry.fetch('citation_date')}."
+                 elsif web_publication?(paper)
+                   "Published in #{paper.fetch('venue')}: #{entry.fetch('citation_date')}."
+                 end
     source_links = ["[Original paper](#{paper.fetch('paper_url')})"]
     source_links << "[PDF](#{entry.fetch('pdf_url')})" if entry["pdf_url"]
     source_links << "[HTML](#{entry.fetch('html_url')})" if entry["html_url"]
     source_links << "[Reading-list entry](#{entry.fetch('record_url')})"
     lines = ["# #{paper.fetch('title')}", "", "Authors: #{authors_markdown(site, paper.fetch('authors'))}.", "",
              paper["summary"] || paper.fetch("connection"), "", "First public: #{paper.fetch('first_public')}.",
-             *(web_publication?(paper) ? ["Published in #{paper.fetch('venue')}: #{entry.fetch('citation_date')}."] : []),
+             *Array(web_source),
              *(arxiv_id(paper) ? ["ArXiv initial submission: #{entry.fetch('citation_date')}."] : []),
              *(paper["preprint"] ? ["#{paper['preprint'].fetch('repository')} preprint#{paper['preprint']['version'] ? ', version ' + paper['preprint']['version'] : ''}: #{entry.fetch('citation_date')}.", "DOI: #{paper.fetch('doi')}."] : []), "",
              source_links.join(" · "),
@@ -344,6 +354,10 @@ module Literature
 
     def lit_last_additions_at(releases)
       Literature.last_additions_at(releases)
+    end
+
+    def lit_openreview_submission(paper)
+      Literature.openreview_submission?(paper)
     end
 
     def lit_arxiv_id(paper)

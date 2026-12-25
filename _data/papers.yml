@@ -8554,6 +8554,25 @@
   modality: ["language"]
   arxiv: "2603.20406"
 
+- id: "anonymous2026summarization"
+  title: "Implicit Chain-of-Thought for Abstractive Text Summarization: A Fast, Accurate Alternative to Explicit CoT"
+  authors: "Anonymous"
+  author_names: ["Anonymous"]
+  first_public: "2026-03-20"
+  added_at: "2026-12-25"
+  venue: "ACL ARR 2026 January Submission"
+  paper_url: "https://openreview.net/pdf?id=aHLw7zarDV"
+  summary: "Gradually removes written planning steps while fine-tuning GPT-Neo 1.3B to summarize SAMSum dialogues. The model reaches a ROUGE-1 score of 0.1929 after 3.1 hours of training. Training with explicit plans takes 11.4 hours and scores 0.1960."
+  provenance: "Primary-source literature review, 2026-12-25"
+  source_type: "web-publication"
+  lens: ["internalized"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise"]
+  training: ["curriculum", "supervised"]
+  questions: ["capability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "2603.21676"
   title: "Thinking Deeper, Not Longer: Memory-Efficient Latent Chain-of-Thought with Depth-Recurrent Transformers for Compositional Generalization"
   previous_titles: ["Thinking Deeper, Not Longer: Depth-Recurrent Transformers for Compositional Generalization", "Thinking Deeper, Not Longer: Memory-Efficient Test-Time Reasoning with Depth-Recurrent Transformers for Compositional Generalization"]
@@ -9299,6 +9318,28 @@
   questions: ["architecture", "capability"]
   evidence: ["empirical"]
   modality: ["language"]
+
+- id: "shakil2026multihop"
+  title: "Exploiting Latent and Implicit Chain of Thought for Efficient Multi-Hop Question Answering"
+  authors: "Hassan Shakil, Vijay Srinivasan, Haris Jeelani, Kalpa Gunaratna, Srinivas Chappidi"
+  author_names: ["Hassan Shakil", "Vijay Srinivasan", "Haris Jeelani", "Kalpa Gunaratna", "Srinivas Chappidi"]
+  first_public: "2026-04-21"
+  added_at: "2026-12-25"
+  venue: "ICASSP 2026"
+  doi: "10.1109/ICASSP55912.2026.11461764"
+  link_doi: false
+  paper_url: "https://ieeexplore.ieee.org/document/11461764"
+  summary: "Compares stepwise internalization and Coconut on multi-hop questions. On StrategyQA, GPT-2 and Qwen3-1.7B answer more accurately with stepwise internalization than with written reasoning or direct answers. On MuSiQue, Qwen3-1.7B does best with direct answers."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["internalized", "continuous"]
+  representation: ["hidden-state", "continuous-state"]
+  computation: ["depth-wise", "token-wise"]
+  training: ["curriculum", "supervised"]
+  questions: ["capability", "efficiency", "evaluation"]
+  evidence: ["empirical"]
+  modality: ["language"]
+  first_public_source: "https://ieeexplore.ieee.org/document/11461764"
+  first_public_note: "Date added to IEEE Xplore."
 
 - id: "2604.21106"
   title: "How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models"
@@ -13971,6 +14012,29 @@
   evidence: ["empirical", "formal"]
   modality: ["symbolic"]
 
+- id: "jin2026interweave"
+  title: "InterWeave Reasoning: Adaptive Alternation between Latent Exploration and Symbolic Grounding in Large Language Models"
+  authors: "Weiqiang Jin, Jing Gao, Shixiang Tang, Yang Liu, Jinhu Qi, Wentao Zhang, Junli Wang, Biao Zhao, Guang Yang"
+  author_names: ["Weiqiang Jin", "Jing Gao", "Shixiang Tang", "Yang Liu", "Jinhu Qi", "Wentao Zhang", "Junli Wang", "Biao Zhao", "Guang Yang"]
+  first_public: "2026-08-12"
+  citation_date: "2026-08-12"
+  added_at: "2026-12-25"
+  venue: "SSRN"
+  doi: "10.2139/ssrn.7273395"
+  link_doi: false
+  preprint: {"repository": "SSRN", "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7273395", "verified_at": "2026-12-25"}
+  paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7273395"
+  code_url: "https://github.com/albert-jin/InterWeave-Reasoning"
+  summary: "InterWeave trains a small controller with reinforcement learning while keeping the language model frozen. At each step, the controller decides whether to carry a continuous representation forward or commit to a single token."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["continuous"]
+  representation: ["text-latent-hybrid"]
+  computation: ["token-wise"]
+  training: ["reinforcement-learning"]
+  questions: ["capability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "son2026readout"
   title: "When Does a Readout Reflect Computation? Dose-Response Interventions in Continuous Thought Models"
   authors: "ChaeWoo Son"
@@ -16748,6 +16812,44 @@
   summary: "Adds a shared recurrent block between an audio encoder and language model. A question-conditioned halting mechanism chooses how many refinement passes to apply, with deeper computation learned for tasks requiring finer acoustic distinctions."
   provenance: "Primary-source literature search, 2026-10-18"
   added_at: "2026-10-18"
+
+- id: "anonymous2026supervision"
+  title: "Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space"
+  authors: "Anonymous"
+  author_names: ["Anonymous"]
+  first_public: "2026-10-03"
+  added_at: "2026-12-25"
+  venue: "ICLR 2027 Conference Submission"
+  paper_url: "https://openreview.net/pdf?id=2MDH0Mrp8r"
+  summary: "ALUS trains a student to match how a teacher’s hidden state changes at each reasoning step. It compares these changes along directions defined by the output weights for answer tokens. On GSM8K, this works better than matching all dimensions or a random subspace of the same size."
+  provenance: "Primary-source literature review, 2026-12-25"
+  source_type: "web-publication"
+  lens: ["internalized", "continuous"]
+  representation: ["continuous-state", "hidden-state"]
+  computation: ["recurrent"]
+  training: ["distillation", "supervised"]
+  questions: ["capability", "evaluation"]
+  evidence: ["empirical", "formal"]
+  modality: ["language", "symbolic"]
+
+- id: "zhao2026internalization"
+  title: "How Does Reasoning Become Implicit? Uncovering the Dynamics of Chain-of-Thought Internalization"
+  authors: "Tianyi Zhao, Yinhan He, Wendy Zheng, Chen Chen"
+  author_names: ["Tianyi Zhao", "Yinhan He", "Wendy Zheng", "Chen Chen"]
+  first_public: "2026-10-03"
+  added_at: "2026-12-25"
+  venue: "ICLR 2027 Conference Submission"
+  paper_url: "https://openreview.net/pdf?id=XfzzOoqm9W"
+  summary: "Tracks how CODI and Coconut learn to solve math problems with continuous states. Even and odd steps play different roles, and their relative importance can reverse during training. The accuracy gap between latent and written reasoning widens as problems require more steps."
+  provenance: "Primary-source literature review, 2026-12-25"
+  source_type: "web-publication"
+  lens: ["analysis", "continuous"]
+  representation: ["continuous-state", "hidden-state"]
+  computation: ["token-wise"]
+  training: ["analysis-only"]
+  questions: ["interpretability", "evaluation", "limitations"]
+  evidence: ["empirical", "mechanistic"]
+  modality: ["language", "symbolic"]
 
 - id: "2610.04864"
   title: "Enhancing Long-Video VLM Embeddings with Query-Aware Streaming Latent Reasoning"
@@ -20834,6 +20936,27 @@
   modality: ["language"]
   summary: "Adds learned thought tokens between a user’s item history and the next-item prediction. Trains their hidden states to represent keywords from past items, then processes all thought tokens in one prompt pass without generating a written reasoning trace."
   provenance: "Primary-source literature review, 2026-11-09"
+
+- id: "shan2026calr"
+  title: "CaLR: Context-Aware Latent Reasoning for Sequential Recommendation"
+  authors: "Minxuan Shan, Shuxian Bi, Ziye Zhang, Sunhao Dai, Chuyuan Wang, Yu Li, Xiaoshuang Chen, Yongqi Liu, Kaiqiao Zhan, Wenjie Wang"
+  author_names: ["Minxuan Shan", "Shuxian Bi", "Ziye Zhang", "Sunhao Dai", "Chuyuan Wang", "Yu Li", "Xiaoshuang Chen", "Yongqi Liu", "Kaiqiao Zhan", "Wenjie Wang"]
+  first_public: "2026-11-06"
+  added_at: "2026-12-25"
+  venue: "CIKM 2026"
+  doi: "10.1145/3799682.3840822"
+  link_doi: false
+  paper_url: "https://dl.acm.org/doi/10.1145/3799682.3840822"
+  summary: "CaLR uses feedback from recent sessions to update a model’s estimate of a user’s preferences. At each reasoning step, the model attends to items with positive and negative feedback and learns to distinguish between them."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["continuous"]
+  representation: ["continuous-state"]
+  computation: ["recurrent"]
+  training: ["supervised"]
+  questions: ["architecture", "capability"]
+  evidence: ["empirical"]
+  modality: ["symbolic"]
+  code_url: "https://github.com/Ak4ne-windsky/CaLR"
 
 - id: "2611.10486"
   title: "Test-Time Scaling for Diffusion Language Models with Frequency-Aware Remasking"

@@ -1,3 +1,10 @@
+- version: "0.38.0"
+  date: "2026-12-25"
+  title: "Training and using implicit reasoning"
+  changes: ["Added three studies of how models learn to reason without writing out each step, including one on dialogue summarization.", "Added work on multi-hop question answering, switching between vectors and words, and using recent feedback to predict a user’s next choice."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["anonymous2026summarization", "shakil2026multihop", "jin2026interweave", "anonymous2026supervision", "zhao2026internalization", "shan2026calr"]
+
 - version: "0.37.0"
   date: "2026-12-25"
   title: "Hybrid reasoning and explanations from hidden states"
