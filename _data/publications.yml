@@ -2170,3 +2170,73 @@
   url: "https://aclanthology.org/2026.inlg-long.46/"
   source_url: "https://aclanthology.org/2026.inlg-long.46.pdf"
   verified_at: "2026-12-25"
+
+"goyal2025scratchpad":
+  title: "Scratchpad Thinking: Alternation Between Storage and Computation in Latent Reasoning Models"
+  author_names: ["Sayam Goyal", "Brad Peters", "María E. Granda", "Akshath V. Narmadha", "Dharunish Yugeswardeenoo", "Cole Blondin", "Callum S. McDougall", "Sean O’Brien", "Ashwinee Panda", "Kevin Zhu"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Mechanistic Interpretability Workshop at NeurIPS 2025"
+  url: "https://openreview.net/pdf?id=EV30qkZXrR"
+  source_url: "https://openreview.net/pdf?id=EV30qkZXrR"
+  verified_at: "2026-12-25"
+
+"klunder2026intermediate":
+  title: "When Intermediate Supervision Doesn’t Help: Evidence from Recurrent CNNs"
+  author_names: ["Elisa Klunder", "Steven Abreu", "Guillaume Pourcel"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Latent & Implicit Thinking Workshop at ICLR 2026"
+  url: "https://openreview.net/pdf?id=Wd7AwBR2AK"
+  source_url: "https://openreview.net/pdf?id=Wd7AwBR2AK"
+  verified_at: "2026-12-25"
+
+"lamba2026diffusion":
+  title: "Diffusion Reasoning for Formal Logic: Closing the Gap Between Mathematical and Deductive Consistency in LLMs"
+  author_names: ["Ritika Lamba"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "LLM Reasoning Workshop at ICLR 2026"
+  url: "https://openreview.net/pdf?id=nOThfUG7eS"
+  source_url: "https://openreview.net/pdf?id=nOThfUG7eS"
+  verified_at: "2026-12-25"
+
+"tang2026anchoring":
+  title: "Anchoring the Bridge Across Hops: Unlocking Latent Multi-Hop Reasoning under Knowledge Injection"
+  author_names: ["Zichen Tang", "Zhenheng Tang", "Yifan Hou", "Hanwen Xing", "Xinda Qi", "Xiaowen Chu", "Bo Li"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "CL4FMAgents Workshop at NeurIPS 2026"
+  url: "https://openreview.net/pdf?id=dPo7MFIbmu"
+  source_url: "https://openreview.net/pdf?id=dPo7MFIbmu"
+  verified_at: "2026-12-25"
+
+"chen2026pyramid":
+  title: "Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling"
+  author_names: ["Sijia Chen", "Ningxin Su"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  url: "https://openreview.net/pdf?id=Iv6yJZqzWG"
+  source_url: "https://openreview.net/pdf?id=Iv6yJZqzWG"
+  verified_at: "2026-12-25"
+
+"jin2026interleaved":
+  title: "Interleaved Latent Thinking and Adaptive Termination for Efficient Reasoning LLMs"
+  author_names: ["Zhao Jin", "Rong-Cheng Tu", "Wenhao Sun", "Qi Guo", "Mingyang Yu", "Hao Guan", "Dacheng Tao"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  url: "https://openreview.net/pdf?id=Co9TkIuLP9"
+  source_url: "https://openreview.net/pdf?id=Co9TkIuLP9"
+  verified_at: "2026-12-25"
+
+"zeng2026diffusion":
+  title: "Diffusion Thinking for Fast Long-Form Spatial Reasoning in Vision–Language Models"
+  author_names: ["Zhitao Zeng", "Weitao Du", "Yueming Jin"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  url: "https://openreview.net/pdf?id=lBRcoVJDrO"
+  source_url: "https://openreview.net/pdf?id=lBRcoVJDrO"
+  verified_at: "2026-12-25"

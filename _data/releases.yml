@@ -1,3 +1,10 @@
+- version: "0.36.0"
+  date: "2026-12-25"
+  title: "How latent steps store and use numbers"
+  changes: ["Added seven papers on latent arithmetic, switching between vectors and words, predicting solutions at several scales, multi-hop reasoning, maze solving and diffusion.", "Added code for Scratchpad Thinking."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["goyal2025scratchpad", "klunder2026intermediate", "lamba2026diffusion", "tang2026anchoring", "chen2026pyramid", "jin2026interleaved", "zeng2026diffusion"]
+
 - version: "0.35.0"
   date: "2026-12-25"
   title: "Learning to make decisions in one pass"

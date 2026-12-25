@@ -4023,6 +4023,25 @@
   evidence: ["empirical"]
   modality: ["language"]
 
+- id: "goyal2025scratchpad"
+  title: "Scratchpad Thinking: Alternation Between Storage and Computation in Latent Reasoning Models"
+  authors: "Sayam Goyal, Brad Peters, María E. Granda, Akshath V. Narmadha, Dharunish Yugeswardeenoo, Cole Blondin, Callum S. McDougall, Sean O’Brien, Ashwinee Panda, Kevin Zhu"
+  author_names: ["Sayam Goyal", "Brad Peters", "María E. Granda", "Akshath V. Narmadha", "Dharunish Yugeswardeenoo", "Cole Blondin", "Callum S. McDougall", "Sean O’Brien", "Ashwinee Panda", "Kevin Zhu"]
+  first_public: "2025-09-23"
+  added_at: "2026-12-25"
+  venue: "NeurIPS 2025 MechInterp Workshop"
+  paper_url: "https://openreview.net/pdf?id=EV30qkZXrR"
+  code_url: "https://github.com/sayam-goyal/Scratchpad-Thinking"
+  summary: "On GSM8K arithmetic problems, GPT-2 trained with CODI alternates between storing numbers on even steps and computing with them on odd steps. Perturbing number features has the largest effect on even steps. When the authors force the model to answer early, accuracy jumps after odd steps."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["analysis", "continuous"]
+  representation: ["continuous-state"]
+  computation: ["recurrent"]
+  training: ["analysis-only"]
+  questions: ["interpretability", "evaluation"]
+  evidence: ["empirical", "mechanistic", "probing"]
+  modality: ["language"]
+
 - id: "2509.20317"
   title: "SIM-CoT: Supervised Implicit Chain-of-Thought"
   authors: "Xilin Wei, Xiaoran Liu, Yuhang Zang, Xiaoyi Dong, Yuhang Cao, Jiaqi Wang, Xipeng Qiu, Dahua Lin"
@@ -8058,6 +8077,24 @@
   modality: ["symbolic", "vision"]
   arxiv: "2603.02193"
 
+- id: "klunder2026intermediate"
+  title: "When Intermediate Supervision Doesn’t Help: Evidence from Recurrent CNNs"
+  authors: "Elisa Klunder, Steven Abreu, Guillaume Pourcel"
+  author_names: ["Elisa Klunder", "Steven Abreu", "Guillaume Pourcel"]
+  first_public: "2026-03-02"
+  added_at: "2026-12-25"
+  venue: "ICLR 2026 LIT Workshop"
+  paper_url: "https://openreview.net/pdf?id=Wd7AwBR2AK"
+  summary: "Recurrent convolutional networks learn to imitate search algorithms on mazes. Networks trained on the final path alone generalize better than networks supervised at every step. Both struggle when the maze topology changes."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent"]
+  training: ["supervised"]
+  questions: ["generalization", "limitations"]
+  evidence: ["empirical"]
+  modality: ["symbolic"]
+
 - id: "2603.02547"
   title: "CoDAR: Continuous Diffusion Language Models are More Powerful Than You Think"
   authors: "Junzhe Shen, Jieru Zhao, Ziwei He, Zhouhan Lin"
@@ -8211,6 +8248,24 @@
   questions: ["interpretability", "evaluation"]
   evidence: ["empirical", "probing"]
   modality: ["language"]
+
+- id: "lamba2026diffusion"
+  title: "Diffusion Reasoning for Formal Logic: Closing the Gap Between Mathematical and Deductive Consistency in LLMs"
+  authors: "Ritika Lamba"
+  author_names: ["Ritika Lamba"]
+  first_public: "2026-03-05"
+  added_at: "2026-12-25"
+  venue: "ICLR 2026 LLM Reasoning Workshop"
+  paper_url: "https://openreview.net/pdf?id=nOThfUG7eS"
+  summary: "Lamba proposes checking a proof against earlier answers as a diffusion model revises it. In simulations on ProntoQA and LogiQA, the model receives the Z3 solver’s feedback as a text prefix and gives more consistent answers across related questions."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["beyond-sequential"]
+  representation: ["text-latent-hybrid"]
+  computation: ["diffusion", "parallel"]
+  training: ["inference-only"]
+  questions: ["evaluation", "controllability"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
 
 - id: "2603.06123"
   title: "Diffusion Language Models Are Natively Length-Aware"
@@ -16712,6 +16767,24 @@
   provenance: "Primary-source literature search, 2026-10-18"
   added_at: "2026-10-18"
 
+- id: "tang2026anchoring"
+  title: "Anchoring the Bridge Across Hops: Unlocking Latent Multi-Hop Reasoning under Knowledge Injection"
+  authors: "Zichen Tang, Zhenheng Tang, Yifan Hou, Hanwen Xing, Xinda Qi, Xiaowen Chu, Bo Li"
+  author_names: ["Zichen Tang", "Zhenheng Tang", "Yifan Hou", "Hanwen Xing", "Xinda Qi", "Xiaowen Chu", "Bo Li"]
+  first_public: "2026-10-04"
+  added_at: "2026-12-25"
+  venue: "NeurIPS 2026 CL4FMAgents Workshop"
+  paper_url: "https://openreview.net/pdf?id=dPo7MFIbmu"
+  summary: "Tests whether a model can combine two facts in one forward pass after learning each fact separately. BRACE describes the entity shared by the two facts with the same set of phrases in both training examples, helping the model connect them at test time."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["analysis"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise"]
+  training: ["supervised", "test-time-optimization"]
+  questions: ["generalization", "capability"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
 - id: "2610.05815"
   title: "Plan Canvas: Fixed Reasoning Regions for Continuous Language Flows"
   authors: "Miaohe Niu, Pengxiang Li, Jingbo Zhu, Tong Xiao"
@@ -21518,6 +21591,60 @@
   summary: "Carries layer key–value states between groups of video frames and trains the recurrent vision-language model with intermediate state supervision. Tests persistent object tracking in a shell game and analyzes how the recurrent state supports the final answer."
   provenance: "Primary-source literature review, 2026-11-30"
   html_url: "https://arxiv.org/html/2611.25210v1"
+
+- id: "chen2026pyramid"
+  title: "Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling"
+  authors: "Sijia Chen, Ningxin Su"
+  author_names: ["Sijia Chen", "Ningxin Su"]
+  first_public: "2026-11-18"
+  added_at: "2026-12-25"
+  venue: "NeurIPS 2026"
+  paper_url: "https://openreview.net/pdf?id=Iv6yJZqzWG"
+  summary: "The model represents a solution as a pyramid of vectors. It starts with one vector for the whole solution and predicts each finer level in one pass, with separate vectors for shorter parts of the reasoning trace. The authors test this on math and coding problems."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["continuous", "beyond-sequential"]
+  representation: ["continuous-state"]
+  computation: ["hierarchical", "parallel"]
+  training: ["supervised"]
+  questions: ["efficiency", "architecture"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
+- id: "jin2026interleaved"
+  title: "Interleaved Latent Thinking and Adaptive Termination for Efficient Reasoning LLMs"
+  authors: "Zhao Jin, Rong-Cheng Tu, Wenhao Sun, Qi Guo, Mingyang Yu, Hao Guan, Dacheng Tao"
+  author_names: ["Zhao Jin", "Rong-Cheng Tu", "Wenhao Sun", "Qi Guo", "Mingyang Yu", "Hao Guan", "Dacheng Tao"]
+  first_public: "2026-11-18"
+  added_at: "2026-12-25"
+  venue: "NeurIPS 2026"
+  paper_url: "https://openreview.net/pdf?id=Co9TkIuLP9"
+  summary: "Two gates trained with reinforcement learning control a frozen language model. One chooses between a continuous embedding and a written token at each step. The other accumulates the probability of stopping so the model can answer early."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["continuous"]
+  representation: ["text-latent-hybrid"]
+  computation: ["token-wise", "recurrent"]
+  training: ["reinforcement-learning"]
+  questions: ["efficiency", "controllability"]
+  evidence: ["empirical"]
+  modality: ["language"]
+
+- id: "zeng2026diffusion"
+  title: "Diffusion Thinking for Fast Long-Form Spatial Reasoning in Vision–Language Models"
+  authors: "Zhitao Zeng, Weitao Du, Yueming Jin"
+  author_names: ["Zhitao Zeng", "Weitao Du", "Yueming Jin"]
+  first_public: "2026-11-18"
+  added_at: "2026-12-25"
+  venue: "NeurIPS 2026"
+  paper_url: "https://openreview.net/pdf?id=lBRcoVJDrO"
+  summary: "A vision–language model writes a spatial reasoning trace one block at a time. It denoises the tokens within a block in parallel and reuses earlier blocks when revising the answer."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["beyond-sequential"]
+  representation: ["discrete-token"]
+  computation: ["diffusion", "parallel"]
+  training: ["supervised"]
+  questions: ["efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["multimodal"]
 
 - id: "2611.25314"
   title: "Enhancing Understanding of Language Models with Varied Explanations"
