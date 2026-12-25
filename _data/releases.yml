@@ -1,3 +1,10 @@
+- version: "0.37.0"
+  date: "2026-12-25"
+  title: "Hybrid reasoning and explanations from hidden states"
+  changes: ["Added two doctoral dissertations. Zhenrui Yue studies how models combine words and vectors during reasoning. Shengcao Cao studies how models reconstruct written explanations from hidden states."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["yue2026scaling", "cao2026visual"]
+
 - version: "0.36.0"
   date: "2026-12-25"
   title: "How latent steps store and use numbers"

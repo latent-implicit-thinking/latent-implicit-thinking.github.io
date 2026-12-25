@@ -26412,6 +26412,29 @@
   evidence: ["empirical", "boundary"]
   modality: ["language"]
 
+- id: "yue2026scaling"
+  title: "Scaling Language Models for Knowledge- and Reasoning-Intensive Tasks: From Training to Inference"
+  authors: "Zhenrui Yue"
+  author_names: ["Zhenrui Yue"]
+  first_public: "2026-12-17"
+  added_at: "2026-12-25"
+  venue: "University of Illinois Urbana-Champaign, PhD dissertation"
+  paper_url: "https://hdl.handle.net/2142/134016"
+  summary: "Chapter 10 covers Hybrid Reasoning Policy Optimization (HRPO) from Yue et al. (NeurIPS 2025). At each reasoning step, a learned gate mixes the sampled token’s embedding with a normalized weighted sum of vocabulary embeddings. The model switches to ordinary token sampling to write the answer."
+  provenance: "Primary-source literature review, 2026-12-25"
+  pdf_url: "https://www.ideals.illinois.edu/items/140979/bitstreams/453535/data.pdf"
+  source_type: "web-publication"
+  citation_date: "2026-12-17"
+  first_public_source: "https://www.ideals.illinois.edu/oai-pmh?verb=GetRecord&metadataPrefix=native&identifier=oai:www.ideals.illinois.edu:2142/134016"
+  first_public_note: "Date the University of Illinois made the dissertation public in IDEALS."
+  lens: ["continuous", "internalized"]
+  representation: ["text-latent-hybrid", "continuous-state"]
+  computation: ["token-wise"]
+  training: ["reinforcement-learning"]
+  questions: ["capability", "efficiency", "controllability"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+
 - id: "2612.30129"
   title: "Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models"
   authors: "Mingchen Li, Xufeng Yang, Zifan Peng"
@@ -26951,6 +26974,29 @@
   questions: ["scaling", "architecture", "efficiency"]
   evidence: ["empirical", "scaling"]
   modality: ["language"]
+
+- id: "cao2026visual"
+  title: "Visual Comprehension and Reasoning with Less Human Supervision"
+  authors: "Shengcao Cao"
+  author_names: ["Shengcao Cao"]
+  first_public: "2026-12-21"
+  added_at: "2026-12-25"
+  venue: "University of Illinois Urbana-Champaign, PhD dissertation"
+  paper_url: "https://hdl.handle.net/2142/134849"
+  summary: "Chapter 10 covers Self-Explainable Latent Reasoning (SELR) from Zhao, Cao, Wang and Gui (ICML 2026). The model learns to answer from a sequence of hidden states. It also learns to reconstruct one written step or the full explanation from those states without seeing the question or image again."
+  provenance: "Primary-source literature review, 2026-12-25"
+  pdf_url: "https://www.ideals.illinois.edu/items/141812/bitstreams/455764/data.pdf"
+  source_type: "web-publication"
+  citation_date: "2026-12-21"
+  first_public_source: "https://www.ideals.illinois.edu/oai-pmh?verb=GetRecord&metadataPrefix=native&identifier=oai:www.ideals.illinois.edu:2142/134849"
+  first_public_note: "Date the University of Illinois made the dissertation public in IDEALS."
+  lens: ["continuous", "analysis"]
+  representation: ["continuous-state", "text-latent-hybrid"]
+  computation: ["token-wise"]
+  training: ["supervised"]
+  questions: ["capability", "efficiency", "interpretability"]
+  evidence: ["empirical"]
+  modality: ["language", "multimodal", "vision"]
 
 - id: "2612.36453"
   title: "When Does Looping Help? Adaptive Depth and Risk Reversal in Neural Networks"
