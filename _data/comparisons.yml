@@ -25,20 +25,22 @@ internalized:
     source_labels: ["2023 System 2 / System 1 motivation, §1", "Implicit CoT proposal, §2.3", "Hidden-state distillation, §3", "Stepwise internalization, §3", "Meta's related work, §2.3", "Meta's output distillation, §3.2"]
   - title: "System One decision models"
     text: >-
-      System 1, also written System One, describes direct responses in this
-      line of work. Implicit CoT studies how to train models to do the reasoning
-      internally before producing an answer. Current decision models apply
-      the direct-response idea to software: TypeSafe describes Jev as a System
-      One model that takes state and typed questions and returns structured
-      values and probabilities. The implicit CoT papers study training methods
-      for internalizing reasoning; Jev's documentation describes a decision
-      interface that software consumes directly.
-    source_ids: ["2311.01460", "2405.14838"]
+      TypeSafe’s Jev takes a state and a typed question and returns a
+      decision and its probabilities in one pass. In Self Decision Distillation,
+      Fu et al. train a language model to make Jev-like decisions. The model
+      learns to score the options and predict its own written explanations.
+      At inference it scores the options directly. Fu et al. cite Deng et al.
+      (2023) for distilling System 2 reasoning into System 1 weights and
+      Deng et al. (2024) for progressively removing written reasoning steps
+      during training.
+    source_ids: ["2311.01460", "2405.14838", "2612.41022"]
     source_urls:
       - "https://arxiv.org/html/2311.01460v1#S1"
       - "https://arxiv.org/html/2405.14838v1#S3"
       - "https://docs.typesafe.ai/introduction"
-    source_labels: ["Implicit CoT, §1", "Stepwise internalization, §3", "Jev documentation"]
+      - "https://arxiv.org/html/2612.41022v1#S3.SS2"
+      - "https://arxiv.org/html/2612.41022v1#S5"
+    source_labels: ["Implicit CoT, §1", "Stepwise internalization, §3", "Jev documentation", "Self Decision Distillation, §3.2", "Fu et al., related work, §5"]
   - title: "Horizontal and vertical reasoning"
     text: >-
       In the 2023 Implicit CoT paper, Deng et al. distinguished horizontal

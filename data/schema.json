@@ -117,6 +117,9 @@ permalink: /data/schema.json
         {"type": "object", "required": ["arxiv"]},
         {"type": "object", "required": ["doi", "publication"], "properties": {"publication": {"type": "object", "required": ["doi"]}}},
         {"type": "object", "required": ["publication"], "properties": {"publication": {"type": "object", "properties": {"type": {"enum": ["paper-conference"]}}}}},
+        {"type": "object", "required": ["publication"], "not": {"required": ["doi"]},
+         "properties": {"publication": {"type": "object", "required": ["type", "issue", "pages", "url", "source_url"],
+           "not": {"required": ["doi"]}, "properties": {"type": {"enum": ["article-journal"]}}}}},
         {"type": "object", "required": ["doi", "preprint"]},
         {"type": "object", "required": ["source_type"], "properties": {"source_type": {"enum": ["web-publication"]}}}
       ]

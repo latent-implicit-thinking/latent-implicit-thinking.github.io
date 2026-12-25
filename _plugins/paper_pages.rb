@@ -152,14 +152,22 @@ module Literature
     paper["id"] if paper["id"].to_s.match?(/\A\d{4}\.\d{4,5}\z/) && paper["paper_url"] == "https://arxiv.org/abs/#{paper['id']}"
   end
 
+  def url_based_publication?(paper, publication)
+    return false if publication.key?("doi") || paper.key?("doi")
+    return true if publication["type"] == "paper-conference"
+
+    publication["type"] == "article-journal" && publication["source_url"] == publication["url"] &&
+      %w[issue pages].all? { |field| !publication[field].to_s.strip.empty? }
+  end
+
   def canonical_publication(site, paper)
     return nil if preprint?(paper) || web_publication?(paper)
 
     publication = site.data.fetch("publications", {})[paper.fetch("id")]
     raise "#{paper['id']}: missing verified publication" unless publication && publication["url"] == paper.fetch("paper_url")
 
-    if publication["type"] == "paper-conference" && !publication.key?("doi") && !paper.key?("doi")
-      raise "#{paper['id']}: missing proceedings URL" unless publication["url"].to_s.start_with?("https://")
+    if url_based_publication?(paper, publication)
+      raise "#{paper['id']}: missing publication URL" unless publication["url"].to_s.start_with?("https://")
     elsif !publication["doi"].to_s.match?(%r{\A10\.\d{4,9}/\S+\z}) || publication["doi"] != paper["doi"]
       raise "#{paper['id']}: missing or mismatched publication DOI"
     end

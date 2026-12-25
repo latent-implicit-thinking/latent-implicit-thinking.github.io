@@ -1,3 +1,11 @@
+- version: "0.35.0"
+  date: "2026-12-25"
+  title: "Learning to make decisions in one pass"
+  changes: ["Added ten papers on decision making, looped transformers, communication between agents and arithmetic errors.", "Compared Self Decision Distillation with hidden-state distillation and stepwise internalization.", "Added publication records for 16 existing papers and code links for Vision Wormhole, Cola DLM and 2DSD."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["2410.01405", "2601.01754", "iskandarova2026collaboration", "2605.19491", "sivakumar2026decoding", "2612.09976", "chen2026tinyloop", "2612.41022", "2612.41143", "2612.41432"]
+  updated_papers: [{"id": "2311.01460", "fields": ["method_comparisons"]}, {"id": "2405.14838", "fields": ["method_comparisons"]}, {"id": "2505.05522", "fields": ["publication", "venue"]}, {"id": "2505.16782", "fields": ["publication", "venue"]}, {"id": "2506.02678", "fields": ["publication", "venue"]}, {"id": "2509.04475", "fields": ["publication", "venue"]}, {"id": "2601.02996", "fields": ["publication"]}, {"id": "2601.05593", "fields": ["publication", "venue"]}, {"id": "2602.02156", "fields": ["publication", "venue"]}, {"id": "2602.11698", "fields": ["publication", "venue"]}, {"id": "2602.15382", "fields": ["code_url", "summary", "training", "venue"]}, {"id": "2603.01331", "fields": ["link_doi", "publication", "venue"]}, {"id": "2604.18839", "fields": ["publication", "venue"]}, {"id": "2604.27998", "fields": ["publication", "venue"]}, {"id": "2605.06548", "fields": ["code_url", "publication", "venue"]}, {"id": "2606.00605", "fields": ["publication", "venue"]}, {"id": "2606.12689", "fields": ["publication", "venue"]}, {"id": "2606.13106", "fields": ["publication", "venue"]}, {"id": "2611.06206", "fields": ["publication", "venue"]}, {"id": "2612.35772", "fields": ["code_url"]}]
+
 - version: "0.34.0"
   date: "2026-12-24"
   title: "Monitoring implicit reasoning"

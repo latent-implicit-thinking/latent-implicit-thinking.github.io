@@ -637,6 +637,8 @@ module AgentExports
   end
 
   def validate_canonical_source(paper, publication, errors)
+    require "jekyll"
+    require_relative "../_plugins/paper_pages"
     id = paper.fetch("id")
     assert(PublicFiles.safe_paper_id?(id), "#{id}: unsafe record identifier", errors)
     if paper.key?("source_type")
@@ -656,7 +658,7 @@ module AgentExports
     validate_publication_source(id, publication, paper, errors)
     return unless publication.is_a?(Hash)
 
-    unless publication["type"] == "paper-conference" && !publication.key?("doi") && !paper.key?("doi")
+    unless Literature.url_based_publication?(paper, publication)
       assert(paper["doi"].to_s.match?(%r{\A10\.\d{4,9}/\S+\z}) && paper["doi"] == publication["doi"], "#{id}: missing or mismatched publication DOI", errors)
     end
     assert(paper["paper_url"] == publication["url"], "#{id}: publication entry must link to its verified publication", errors)
@@ -733,6 +735,20 @@ module AgentExports
       validate_canonical_source(paper, bad, observed)
       assert(!observed.empty?, "accepted unverified publication identity", errors)
     end
+
+    journal = publication.merge("type" => "article-journal", "container_title" => "Example Journal", "issue" => "3")
+    site.data["publications"][paper["id"]] = journal
+    validate_canonical_source(paper, journal, errors)
+    citation, bib = Literature.csl(site, paper), Literature.bib(site, paper)
+    validate_publication_format(paper["id"], journal, citation, bib, errors)
+    assert(citation["issue"] == "3" && citation["page"] == "17-28" && citation["URL"] == paper["paper_url"] &&
+           bib.include?("number = {3}") && bib.include?("url = {#{paper['paper_url']}}"), "journal issue, pages or URL lost", errors)
+    [journal.merge("pages" => ""), journal.merge("source_url" => "https://example.org/other")].each do |bad|
+      observed = []
+      validate_canonical_source(paper, bad, observed)
+      assert(!observed.empty?, "accepted incomplete journal source", errors)
+    end
+    site.data["publications"][paper["id"]] = publication
 
     paper["doi"] = "10.1234/thesis"
     publication.merge!("type" => "thesis", "container_title" => "Example University", "doi" => paper["doi"])

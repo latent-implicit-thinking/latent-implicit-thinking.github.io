@@ -70,7 +70,9 @@ system_transition:
     - >-
       Meta FAIR 在 2024 年 7 月发表的 [Distilling System 2 into System 1](https://arxiv.org/html/2407.06023v1) 在[相关工作中引用了这两篇论文](https://arxiv.org/html/2407.06023v1#S2.SS3)。它的[训练目标是筛选后的最终回答](https://arxiv.org/html/2407.06023v1#S3.SS2)：先运行 System 2 方法生成并筛选答案，再训练同一个模型直接作答。
     - >-
-      Jev 的[官方文档](https://docs.typesafe.ai/introduction)称它为 System One 模型：输入状态和带类型的问题，直接返回结构化结果和概率分布。Implicit CoT 与逐步内化研究如何训练内部推理；Jev 提供软件直接使用的决策接口。
+      TypeSafe 的 [Jev](https://docs.typesafe.ai/introduction) 是一个 System One 模型。给定当前状态和指定返回类型的问题，模型只需一次前向计算就能给出决策和概率分布。
+    - >-
+      Fu 等人在 [Self Decision Distillation](https://arxiv.org/html/2612.41022v1#S3.SS2) 中训练语言模型，让它像 Jev 一样直接做决策。训练时，模型既要给各个选项打分，也要预测自己先前写下的选择理由。推理时，模型只需给选项打分。他们在[相关工作](https://arxiv.org/html/2612.41022v1#S5)中引用了 Deng 等人的两篇论文。2023 年的工作将 System 2 的推理过程蒸馏到 System 1 模型的权重中，2024 年的工作则在训练中逐步移除文字形式的推理步骤。
 
 methods:
   internalized:
