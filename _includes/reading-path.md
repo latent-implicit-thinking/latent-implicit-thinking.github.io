@@ -10,6 +10,10 @@
 
 {% assign layers = site.data.comparisons.internalized | where: "title", "Moving written steps into layers" | first %}{{ layers | lit_comparison_markdown }}
 
+{% assign mard = site.data.comparisons.internalized | where: "title", "What does each layer learn from the teacher?" | first %}{{ mard | lit_comparison_markdown }}
+
+{% assign lvtr = site.data.comparisons.continuous | where: "title", "How does LVTR recover a visual clue?" | first %}{{ lvtr | lit_comparison_markdown }}
+
 ## A short reading path
 
 Five papers, in date order: the implicit-CoT proposal, stepwise internalization, recurrent continuous states, self-distillation, and a survey of the wider field. [Read the guide]({{ '/topics/#reading-path' | absolute_url }}) or [browse all papers]({{ '/papers/' | absolute_url }}).

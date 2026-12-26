@@ -7,7 +7,7 @@ language: zh-Hans
 permalink: /zh/
 show-avatar: false
 nav-short: true
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 <main class="lit-home">
   <section class="lit-hero" aria-labelledby="lit-title">
@@ -22,6 +22,7 @@ last_modified_at: 2026-12-20
       </div>
       <p class="lit-demo-shortcuts">试用逐步内化模型：{% for demo in site.data.demos %}<a href="{{ demo.url }}">{{ site.data.zh.demos[demo.id] }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
       <p>Deng 等人（2023）区分了<a href="{{ '/zh/topics/#horizontal-and-vertical-reasoning' | relative_url }}">沿序列展开的横向推理和沿网络层展开的纵向推理</a>。<a href="{{ '/papers/2509.23184/' | relative_url }}">PonderLM-2</a> 在文本词元之间插入隐藏状态，沿序列进行横向推理。<a href="{{ '/papers/2607.25915/' | relative_url }}">Penelope</a> 把横向推理转为纵向推理。每少写一步，选定的几个解码器层就多计算一轮。</p>
+      <p><a href="{{ '/papers/yang2026mard/' | relative_url }}">MARD</a> 让学生模型沿序列学习教师的预测，并在选定的层上学习教师的内部计算。<a href="{{ '/papers/anonymous2026lvtr/' | relative_url }}">LVTR</a> 追踪视觉线索怎样逐层减弱，再把这些线索补到序列的下一个位置。</p>
       <p><a href="{{ '/zh/topics/#system-2-to-system-1' | relative_url }}">从 System 2 到 System 1：把推理过程学进模型 →</a></p>
       <div class="lit-status">
         <span>最近收录：<time datetime="{{ site.data.releases | lit_last_additions_at }}">{{ site.data.releases | lit_last_additions_at | date: '%Y-%m-%d' }}</time></span>

@@ -12473,6 +12473,29 @@
   evidence: ["empirical"]
   modality: ["language"]
 
+- id: "yang2026mard"
+  title: "MARD: Module-Aware Reasoning Distillation for Language Models with Adaptive Supervision"
+  authors: "Wenqi Yang, Jianjun Li, Zhibo Zhang, Mingqiang Ding, Yushen Fang"
+  author_names: ["Wenqi Yang", "Jianjun Li", "Zhibo Zhang", "Mingqiang Ding", "Yushen Fang"]
+  first_public: "2026-06-23"
+  first_public_source: "https://github.com/acl-org/acl-anthology/commit/ba4f39e29e78167a188821ad9e5ce796a7f8b09a"
+  first_public_note: "ACL Anthology release date."
+  added_at: "2026-12-26"
+  venue: "ACL 2026"
+  doi: "10.18653/v1/2026.acl-long.1749"
+  paper_url: "https://aclanthology.org/2026.acl-long.1749/"
+  code_url: "https://github.com/wqyang24/MARD"
+  related_terms: ["MARD", "module-aware distillation", "horizontal reasoning", "vertical reasoning"]
+  summary: "MARD scores each teacher layer for its role in reasoning and uses those scores to choose where to insert adapters in a smaller model. The student learns to match the teacher’s next-token predictions and the outputs of attention and feed-forward modules at the paired layers."
+  provenance: "Primary-source literature review, 2026-12-26"
+  lens: ["internalized", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise", "token-wise"]
+  training: ["distillation", "supervised"]
+  questions: ["architecture", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+
 - id: "zhang2026knowledgeprobe"
   title: "Exploring Layer Activation Dynamic of CoT via Knowledge Probe"
   authors: "Chuanxin Zhang, Jiajun Liu, Yao He, Wenjun Ke, Peng Wang, Yankun Le, Sirui Liu, Zhaoyu Yang"
@@ -18120,6 +18143,26 @@
   evidence: ["formal","empirical","mechanistic"]
   modality: ["vision"]
   provenance: "Primary-source literature search, 2026-10-18"
+
+- id: "anonymous2026lvtr"
+  title: "LVTR: Recalling Visual Traces via Coupled Candidate Windows for Multimodal Latent Reasoning"
+  authors: "Anonymous"
+  author_names: ["Anonymous"]
+  first_public: "2026-10-13"
+  added_at: "2026-12-26"
+  venue: "ACL ARR 2026 October Submission"
+  source_type: "web-publication"
+  paper_url: "https://openreview.net/pdf?id=XFUumQ2bVv"
+  provenance: "Primary-source literature review, 2026-12-26"
+  summary: "LVTR compares predictions for a picture and a uniform image to find words supported by visual details. If removing those details changes the predictions enough, it blends the embeddings of those words into each new reasoning step."
+  lens: ["continuous", "analysis"]
+  representation: ["multimodal-latent", "continuous-state"]
+  computation: ["token-wise"]
+  training: ["inference-only"]
+  questions: ["capability", "interpretability"]
+  evidence: ["empirical", "probing"]
+  modality: ["multimodal"]
+  related_terms: ["LVTR", "visual traces", "horizontal reasoning", "vertical reasoning"]
 
 - id: "anonymous2026morphlatent"
   title: "MorphLatent: Hybrid Latent Reasoning via Asymmetric Confidence Routing"

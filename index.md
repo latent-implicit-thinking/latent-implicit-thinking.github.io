@@ -6,7 +6,7 @@ share-title: "Implicit Chain-of-Thought — Reading List and Research Guide"
 share-description: "A reading guide and bibliography for implicit chain-of-thought and latent reasoning: papers by approach, method comparisons, examples, and downloadable citations."
 show-avatar: false
 nav-short: true
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 <main class="lit-home">
@@ -35,6 +35,7 @@ last_modified_at: 2026-12-20
         <h2 id="map-title">How do these methods work?</h2>
         <p>Some learn to skip written steps. Others add computation between words or reuse model layers. The list also covers related generation methods and studies of when these approaches work or fail.</p>
         <p>Deng et al. (2023) distinguished <a href="{{ '/topics/#horizontal-and-vertical-reasoning' | relative_url }}">horizontal reasoning along a sequence from vertical reasoning through layers</a>. <a href="{{ '/papers/2509.23184/' | relative_url }}">PonderLM-2</a> takes horizontal steps by inserting hidden states between text tokens. <a href="{{ '/papers/2607.25915/' | relative_url }}">Penelope</a> moves steps into depth by replacing each written step with another pass through decoder layers.</p>
+        <p><a href="{{ '/papers/yang2026mard/' | relative_url }}">MARD</a> teaches a student to match its teacher’s predictions along the sequence and its internal computations at selected layers. <a href="{{ '/papers/anonymous2026lvtr/' | relative_url }}">LVTR</a> tracks how visual clues fade across layers and brings them back at the next sequence position.</p>
         <p><a href="{{ '/topics/internalized-reasoning/#method-comparisons' | relative_url }}">From System 2 reasoning to System 1 models</a>: distillation, stepwise internalization, and direct decisions.</p>
       </div>
       <div class="lit-route-grid">

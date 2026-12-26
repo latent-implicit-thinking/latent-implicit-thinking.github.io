@@ -10,6 +10,8 @@ A reading list about reasoning without writing every intermediate step, also dis
 
 [Horizontal and vertical reasoning](https://latent-implicit-thinking.github.io/topics/#horizontal-and-vertical-reasoning) explains the distinction Deng et al. drew in 2023 between reasoning along a sequence and reasoning through layers, with examples from PonderLM-2, OISD and Loop2Vec. Chen’s vertical CoT and JEPA-Reasoner compare adding positions with adding depth. HIAR maps four stages of a safety rationale to layers. Penelope replaces written steps with repeated passes through decoder layers. Zhou and Lu show how to fit several machine transitions into each generated position.
 
+[MARD](https://latent-implicit-thinking.github.io/papers/yang2026mard/) pairs teacher layers with student layers and matches next-token predictions along the sequence. [LVTR](https://latent-implicit-thinking.github.io/papers/anonymous2026lvtr/) traces how visual clues fade across layers and brings them back at the next sequence position.
+
 - New to the field? [Start with explanations and concrete examples](https://latent-implicit-thinking.github.io/topics/).
 - Looking for papers? [Browse the paper list](https://latent-implicit-thinking.github.io/papers/), search by author, title, method, or arXiv ID, and sort by publication date or when papers joined the list. Related background papers are listed separately.
 - Using a reference manager or research agent? [Download the list and citations](https://latent-implicit-thinking.github.io/data/) in BibTeX, CSL-JSON, Markdown, or JSON.

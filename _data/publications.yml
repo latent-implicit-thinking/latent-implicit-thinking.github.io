@@ -2452,3 +2452,16 @@
   source_url: "https://aclanthology.org/2026.emnlp-main.1367/"
   verified_at: "2026-12-26"
   doi: "10.18653/2026.emnlp-main.1367"
+
+"yang2026mard":
+  title: "MARD: Module-Aware Reasoning Distillation for Language Models with Adaptive Supervision"
+  author_names: ["Wenqi Yang", "Jianjun Li", "Zhibo Zhang", "Mingqiang Ding", "Yushen Fang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  pages: "37680-37695"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2026.acl-long.1749"
+  url: "https://aclanthology.org/2026.acl-long.1749/"
+  source_url: "https://aclanthology.org/2026.acl-long.1749.pdf"
+  verified_at: "2026-12-26"

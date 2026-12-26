@@ -85,6 +85,22 @@ internalized:
       - "https://arxiv.org/html/2405.14838v1#S3"
       - "https://arxiv.org/html/2607.25915v1#S3.SS4"
     source_labels: ["Deng et al. (2023), §3.2", "HIAR, p. 6", "Stepwise internalization (2024), §3", "Penelope, §3.4"]
+  - title: "What does each layer learn from the teacher?"
+    text: >-
+      In the 2023 Implicit CoT paper, Deng et al. mapped horizontal steps
+      in a written solution to vertical steps through an emulator. Deeper
+      layers learned to predict the teacher’s hidden states at later steps.
+      MARD pairs teacher layers with student layers. Yang et al. estimate
+      how much each teacher layer contributes to reasoning. If half the
+      total score has accumulated by a selected layer, they pair it with
+      a layer halfway through the student. The student learns to match
+      attention and feed-forward outputs at those pairs as well as the
+      teacher’s next-token predictions along the sequence.
+    source_ids: ["2311.01460", "yang2026mard"]
+    source_urls:
+      - "https://arxiv.org/html/2311.01460v1#S3.SS2"
+      - "https://aclanthology.org/2026.acl-long.1749.pdf#page=5"
+    source_labels: ["Deng et al. (2023), §3.2", "MARD, §§3.4–3.5"]
   - title: "Hidden-state distillation: the 2023 method and CODI"
     text: >-
       The 2023 implicit CoT paper proposes reasoning through hidden states and
@@ -149,6 +165,22 @@ continuous:
       - "https://arxiv.org/html/2509.23184v4#S2"
       - "https://arxiv.org/html/2509.23184v4#A8.T9"
     source_labels: ["Deng et al. (2023), §1", "PonderLM, §2", "PonderLM-2, §2", "PonderLM-2, Table 9"]
+  - title: "How does LVTR recover a visual clue?"
+    text: >-
+      In Figure 1 of LVTR, a model mistakes a flat shape puzzle for a
+      request to count cubes. Words supported by the image lose ground
+      to “cube” and “count” as the model moves from middle to later layers.
+      In the terms Deng et al. introduced in 2023, that change happens
+      vertically. LVTR intervenes horizontally. It compares predictions
+      with and without image detail to identify words the image supports.
+      It blends their embeddings with those of the model’s current top
+      candidates and feeds the resulting vector into the next sequence
+      position. Each such step extends the sequence without writing a word.
+    source_ids: ["2311.01460", "anonymous2026lvtr"]
+    source_urls:
+      - "https://arxiv.org/html/2311.01460v1#S1"
+      - "https://openreview.net/pdf?id=XFUumQ2bVv"
+    source_labels: ["Deng et al. (2023), §1", "LVTR, Figure 1 and Algorithm 1"]
   - title: "From stepwise internalization to Coconut"
     text: >-
       Coconut explicitly credits Deng et al. (2024) as the inspiration for its

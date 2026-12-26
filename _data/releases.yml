@@ -1,3 +1,11 @@
+- version: "0.44.0"
+  date: "2026-12-26"
+  title: "How do reasoning steps line up with layers?"
+  changes: ["Added MARD and LVTR to the reading list.", "Expanded the English and Chinese guides to horizontal and vertical reasoning. MARD pairs teacher layers with student layers. LVTR traces how visual clues fade across layers and brings them back at the next sequence position."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["yang2026mard", "anonymous2026lvtr"]
+  updated_papers: [{"id": "2311.01460", "fields": ["method_comparisons"]}]
+
 - version: "0.43.0"
   date: "2026-12-26"
   title: "What changes when a transformer repeats a layer?"
