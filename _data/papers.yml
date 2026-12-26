@@ -8599,6 +8599,25 @@
   modality: ["language"]
   arxiv: "2603.20406"
 
+- id: "anonymous2026clam"
+  title: "CLaM: Bridging Explicit and Implicit Chain-of-Thought via Controllable Latent Mediation"
+  authors: "Anonymous"
+  author_names: ["Anonymous"]
+  first_public: "2026-03-20"
+  added_at: "2026-12-26"
+  venue: "ACL ARR 2026 January Submission"
+  paper_url: "https://openreview.net/pdf?id=rZ26Fu92JX"
+  summary: "CLaM encodes intermediate facts as vectors that guide a second model’s answer. The authors change one fact while keeping the question fixed to test whether the answer follows the edit."
+  provenance: "Primary-source literature review, 2026-12-26"
+  source_type: "web-publication"
+  lens: ["internalized", "continuous", "analysis"]
+  representation: ["continuous-state", "hidden-state"]
+  computation: ["token-wise", "depth-wise"]
+  training: ["distillation", "supervised"]
+  questions: ["controllability", "interpretability"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+
 - id: "anonymous2026summarization"
   title: "Implicit Chain-of-Thought for Abstractive Text Summarization: A Fast, Accurate Alternative to Explicit CoT"
   authors: "Anonymous"
@@ -17939,6 +17958,25 @@
   evidence: ["formal","empirical","mechanistic"]
   modality: ["vision"]
   provenance: "Primary-source literature search, 2026-10-18"
+
+- id: "anonymous2026morphlatent"
+  title: "MorphLatent: Hybrid Latent Reasoning via Asymmetric Confidence Routing"
+  authors: "Anonymous"
+  author_names: ["Anonymous"]
+  first_public: "2026-10-13"
+  added_at: "2026-12-26"
+  venue: "ACL ARR 2026 October Submission"
+  paper_url: "https://openreview.net/pdf?id=LQhCoN80Cy"
+  summary: "MorphLatent emits a token at every step. At intermediate confidence, it feeds that token’s embedding into the next step. At high or low confidence, it blends several candidate embeddings. At low confidence, it also looks ahead to see how each choice affects later predictions."
+  provenance: "Primary-source literature review, 2026-12-26"
+  source_type: "web-publication"
+  lens: ["continuous"]
+  representation: ["continuous-state", "text-latent-hybrid"]
+  computation: ["token-wise"]
+  training: ["inference-only"]
+  questions: ["capability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
 
 - id: "2610.19408"
   title: "ForkGRPO: Efficient Exploration and Fine-Grained Credit Assignment for Diffusion Language Models"
@@ -27432,6 +27470,26 @@
   evidence: ["empirical"]
   modality: ["language"]
 
+- id: "2612.40869"
+  title: "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy"
+  authors: "Yuxiao Cheng, Xinxin Song, Zhao Yang, Kaidi Yang, Shiyu Zhang, Jingduo Pan, Yinan Shi, Yawei Jueluo"
+  author_names: ["Yuxiao Cheng", "Xinxin Song", "Zhao Yang", "Kaidi Yang", "Shiyu Zhang", "Jingduo Pan", "Yinan Shi", "Yawei Jueluo"]
+  first_public: "2026-12-24"
+  added_at: "2026-12-26"
+  venue: "arXiv"
+  paper_url: "https://arxiv.org/abs/2612.40869"
+  summary: "DuplexOne first learns to choose tool arguments and screen coordinates from examples with written reasoning. It then learns to decide once a second whether to listen, speak, delegate a task or act on the screen without writing out those steps."
+  provenance: "Primary-source literature review, 2026-12-26"
+  arxiv: "2612.40869"
+  html_url: "https://arxiv.org/html/2612.40869v1"
+  lens: ["internalized"]
+  representation: ["hidden-state"]
+  computation: ["depth-wise"]
+  training: ["supervised", "reinforcement-learning"]
+  questions: ["efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["multimodal"]
+
 - id: "2612.41022"
   title: "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making"
   authors: "Haobo Fu, Weiming Liu, Zhengcheng Wang, Hanlin Yang, Xinzhe Ni, Liang Zhu, Zhe Ni, Wentao Zhou, Baofeng Zhang, Liwen Zhu, Wenkai Fang, Yingsha Xie, Xiliang Zhang, Xianliang Wang, Jiahao Wu, Zihang Ma, Xincheng Yao, Haitong Ma, Stefano V. Albrecht, Shumin Deng, Li Shen, Shuai Li, Jialin Liu, Kai Li, Junliang Xing, Fangyun Zhou, Minwen Deng, Qiang Fu, Wei Yang"
@@ -27491,6 +27549,30 @@
   questions: ["architecture", "generalization"]
   evidence: ["empirical"]
   modality: ["symbolic"]
+
+- id: "huang2026thinking"
+  title: "Thinking Without Speaking: A Survey on Latent and Implicit Reasoning in Multimodal Foundation Models"
+  authors: "Zihan Huang, Cheng Yang, Jing Peng, Gagan Mundada, Sheldon Yu, Rohan Surana, Yan Liang, Taylor Berg-Kirkpatrick, Julian McAuley, Junda Wu, Lina Yao, Yong Jae Lee, Tong Yu"
+  author_names: ["Zihan Huang", "Cheng Yang", "Jing Peng", "Gagan Mundada", "Sheldon Yu", "Rohan Surana", "Yan Liang", "Taylor Berg-Kirkpatrick", "Julian McAuley", "Junda Wu", "Lina Yao", "Yong Jae Lee", "Tong Yu"]
+  first_public: "2026-12-24"
+  added_at: "2026-12-26"
+  venue: "Zenodo"
+  paper_url: "https://zenodo.org/records/25585320"
+  summary: "A multimodal model can add hidden states along a sequence or refine a state at the same position through more layers. This survey compares tests that recover visual information from a hidden state with tests that change the state to see whether the model uses that information."
+  provenance: "Primary-source literature review, 2026-12-26"
+  pdf_url: "https://zenodo.org/records/25585320/files/Thinking_Without_Speaking_preprint.pdf"
+  doi: "10.5281/zenodo.25585320"
+  first_public_source: "https://zenodo.org/api/records/25585320"
+  first_public_note: "Zenodo publication date for the first version."
+  citation_date: "2026-12-24"
+  preprint: {"repository": "Zenodo", "version": "1", "source_url": "https://zenodo.org/records/25585320", "verified_at": "2026-12-26"}
+  lens: ["analysis"]
+  representation: ["survey"]
+  computation: ["survey"]
+  training: ["analysis-only"]
+  questions: ["survey", "taxonomy", "evaluation"]
+  evidence: ["survey"]
+  modality: ["multimodal"]
 
 - id: "sironi2026communication"
   title: "Agent-to-agent Communication: A Survey"

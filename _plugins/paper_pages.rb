@@ -185,7 +185,7 @@ module Literature
 
   def openreview_submission?(paper)
     web_publication?(paper) && paper["paper_url"].to_s.start_with?("https://openreview.net/pdf?id=") &&
-      ["ACL ARR 2026 January Submission", "ICLR 2027 Conference Submission"].include?(paper["venue"])
+      paper["venue"].to_s.end_with?(" Submission")
   end
 
   def csl(site, paper, publication = nil)
