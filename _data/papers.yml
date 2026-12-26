@@ -13240,6 +13240,31 @@
   summary: "C-MTP averages token embeddings within each span of a reasoning trace and predicts the tokens in the next span. It trains faster than indirect supervision on short, structured traces. On MATH, both approaches fall well short of models trained on written reasoning steps."
   provenance: "Primary-source literature review, 2026-12-14"
 
+- id: "rajpoot2026adaptive"
+  title: "When Should a Small Transformer Stop? Leakage-Free Adaptive Depth and Natural-Language Transfer on CPU"
+  authors: "Bhuvan Rajpoot"
+  author_names: ["Bhuvan Rajpoot"]
+  first_public: "2026-07-19"
+  first_public_source: "https://zenodo.org/records/21441996"
+  first_public_note: "The July 19 release of Compute-Adaptive Transformer Routing includes the paper in paper/main.pdf."
+  citation_date: "2026-07-30"
+  added_at: "2026-12-25"
+  venue: "SSRN"
+  doi: "10.2139/ssrn.7143598"
+  link_doi: false
+  preprint: {"repository": "SSRN", "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7143598", "verified_at": "2026-12-25"}
+  paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7143598"
+  code_url: "https://github.com/bhuvan-01/Compute-Adaptive-Routing"
+  summary: "A small controller watches how a model’s hidden state changes as it follows a path through a graph. It learns when to stop, cutting the average from 12 steps to 5.5 on graphs drawn from the training distribution without losing accuracy. On yes-or-no questions, a fixed three-layer model runs faster on a CPU."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised"]
+  questions: ["efficiency", "evaluation", "generalization"]
+  evidence: ["empirical"]
+  modality: ["symbolic", "language"]
+
 - id: "2607.17674"
   title: "Uncovering Latent Reasoning Strategies in Language Models"
   authors: "Awni Altabaa, John Lafferty"
@@ -27466,3 +27491,25 @@
   questions: ["architecture", "generalization"]
   evidence: ["empirical"]
   modality: ["symbolic"]
+
+- id: "sironi2026communication"
+  title: "Agent-to-agent Communication: A Survey"
+  authors: "Giulia Sironi, Pietro Casavecchia"
+  author_names: ["Giulia Sironi", "Pietro Casavecchia"]
+  first_public: "2026-12-24"
+  citation_date: "2026-12-24"
+  added_at: "2026-12-25"
+  venue: "SSRN"
+  doi: "10.2139/ssrn.7818158"
+  link_doi: false
+  preprint: {"repository": "SSRN", "source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7818158", "verified_at": "2026-12-25"}
+  paper_url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7818158"
+  summary: "When should one language model send another its internal states instead of words? The survey compares 43 studies. Sharing internal states gave a positive median gain in 27 of 31 studies that compared them with messages written by the sender. When the text conveyed the same information, that figure fell to 4 of 9."
+  provenance: "Primary-source literature review, 2026-12-25"
+  lens: ["analysis"]
+  representation: ["survey"]
+  computation: ["survey"]
+  training: ["analysis-only"]
+  questions: ["survey", "taxonomy", "evaluation"]
+  evidence: ["survey"]
+  modality: ["language"]

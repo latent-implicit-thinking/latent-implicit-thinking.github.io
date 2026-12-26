@@ -1,3 +1,10 @@
+- version: "0.41.0"
+  date: "2026-12-25"
+  title: "When to stop computing and what to send another agent"
+  changes: ["Added a study of when a model can stop updating its hidden state and a survey comparing how agents share information through text and internal states."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["rajpoot2026adaptive", "sironi2026communication"]
+
 - version: "0.40.0"
   date: "2026-12-25"
   title: "Silent reasoning and simulated patients"
