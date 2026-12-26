@@ -202,6 +202,27 @@
   modality: ["language"]
   arxiv: "2401.05566"
 
+- id: "2402.00976"
+  title: "Investigating Recurrent Transformers with Dynamic Halt"
+  authors: "Jishnu Ray Chowdhury, Cornelia Caragea"
+  first_public: "2024-02-01"
+  added_at: "2026-12-26"
+  venue: "arXiv"
+  arxiv: "2402.00976"
+  paper_url: "https://arxiv.org/abs/2402.00976"
+  summary: "A transformer decides when to stop repeating a layer by comparing the average token state before and after each pass. The authors compare this approach with carrying memory across chunks of input on tasks such as evaluating nested expressions and recalling the last value written to a register."
+  provenance: "Primary-source literature review, 2026-12-26"
+  html_url: "https://arxiv.org/html/2402.00976v4"
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state", "cache-memory"]
+  computation: ["recurrent", "depth-wise", "stateful"]
+  training: ["supervised"]
+  questions: ["architecture", "generalization", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+  code_url: "https://github.com/JRC1995/InvestigatingRecurrentTransformers"
+  author_names: ["Jishnu Ray Chowdhury", "Cornelia Caragea"]
+
 - id: "2402.01107"
   title: "Simulation of Graph Algorithms with Looped Transformers"
   authors: "Artur Back de Luca, Kimon Fountoulakis"
@@ -1286,6 +1307,26 @@
   summary: "Intervenes on contextualized padding embeddings to test what they carry after text encoding and during image diffusion. Compares how text-to-image architectures use extra token positions and how removing their information changes generated images."
   provenance: "Primary-source literature review, 2026-11-25"
   author_names: ["Michael Toker", "Ido Galil", "Hadas Orgad", "Rinon Gal", "Yoad Tewel", "Gal Chechik", "Yonatan Belinkov"]
+
+- id: "2501.10688"
+  title: "Neural Algorithmic Reasoning for Hypergraphs with Looped Transformers"
+  authors: "Zekai Huang, Yingyu Liang, Zhenmei Shi, Zhao Song, Zhen Zhuang"
+  first_public: "2025-01-18"
+  added_at: "2026-12-26"
+  venue: "arXiv"
+  arxiv: "2501.10688"
+  paper_url: "https://arxiv.org/abs/2501.10688"
+  summary: "A hypergraph lets one edge connect several vertices. The authors show how a looped transformer can find the shortest edge connecting two vertices as needed during graph search. They also construct a transformer that checks whether every set of pairwise intersecting edges shares a vertex."
+  provenance: "Primary-source literature review, 2026-12-26"
+  html_url: "https://arxiv.org/html/2501.10688v3"
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "stateful"]
+  training: ["analysis-only"]
+  questions: ["theory", "capability"]
+  evidence: ["formal"]
+  modality: ["symbolic"]
+  author_names: ["Zekai Huang", "Yingyu Liang", "Zhenmei Shi", "Zhao Song", "Zhen Zhuang"]
 
 - id: "2501.14082"
   title: "Communicating Activations Between Language Model Agents"
@@ -2925,7 +2966,7 @@
   paper_url: "https://arxiv.org/abs/2505.18948"
   author_names: ["William Merrill", "Ashish Sabharwal"]
   added_at: "2026-12-21"
-  venue: "arXiv"
+  venue: "NeurIPS 2025"
   summary: "Characterizes the problems a transformer can solve when it has extra blank positions for intermediate computation. The authors also derive how the result changes when the model can repeat its layers."
   provenance: "Primary-source literature review, 2026-12-21"
   arxiv: "2505.18948"
@@ -4981,6 +5022,26 @@
   evidence: ["empirical"]
   modality: ["language"]
 
+- id: "2510.12164"
+  title: "A Survey on Parallel Reasoning"
+  authors: "Ziqi Wang, Boye Niu, Zipeng Gao, Zhi Zheng, Tong Xu, Linghui Meng, Zhongli Li, Jing Liu, Yilong Chen, Chen Zhu, Hua Wu, Haifeng Wang, Enhong Chen"
+  author_names: ["Ziqi Wang", "Boye Niu", "Zipeng Gao", "Zhi Zheng", "Tong Xu", "Linghui Meng", "Zhongli Li", "Jing Liu", "Yilong Chen", "Chen Zhu", "Hua Wu", "Haifeng Wang", "Enhong Chen"]
+  first_public: "2025-10-14"
+  added_at: "2026-12-26"
+  venue: "National Science Review 2026"
+  arxiv: "2510.12164"
+  paper_url: "https://arxiv.org/abs/2510.12164"
+  html_url: "https://arxiv.org/html/2510.12164v1"
+  provenance: "Primary-source literature review, 2026-12-26"
+  representation: ["survey"]
+  training: ["analysis-only"]
+  evidence: ["survey"]
+  summary: "Parallel reasoning paths can run independently, exchange summaries at checkpoints or share each new token as they generate it. This survey compares how these choices affect the diversity of solutions and the time spent waiting for other paths."
+  lens: ["beyond-sequential", "analysis"]
+  computation: ["survey", "parallel"]
+  questions: ["survey", "taxonomy", "efficiency"]
+  modality: ["language"]
+
 - id: "2510.12167"
   title: "Towards Inference-time Scaling for Continuous Space Reasoning"
   authors: "Minghan Wang, Thuy-Trang Vu, Ehsan Shareghi, Gholamreza Haffari"
@@ -5828,6 +5889,27 @@
   questions: ["capability", "efficiency"]
   evidence: ["empirical"]
   modality: ["language"]
+
+- id: "2511.22146"
+  title: "C²DLM: Causal Concept-Guided Diffusion Large Language Models"
+  authors: "Kairong Han, Nuanqiao Shan, Ziyu Zhao, Zijing Hu, Xinpeng Dong, Junjian Ye, Lujia Pan, Fei Wu, Kun Kuang"
+  first_public: "2025-11-27"
+  added_at: "2026-12-26"
+  venue: "Findings of ACL 2026"
+  arxiv: "2511.22146"
+  paper_url: "https://arxiv.org/abs/2511.22146"
+  summary: "A teacher model maps which concepts in a worked solution depend on one another. The authors train a masked diffusion model to direct attention along those links and test it on solutions that present effects before their causes."
+  provenance: "Primary-source literature review, 2026-12-26"
+  html_url: "https://arxiv.org/html/2511.22146v1"
+  lens: ["beyond-sequential"]
+  representation: ["discrete-token"]
+  computation: ["diffusion", "parallel"]
+  training: ["supervised"]
+  questions: ["architecture", "capability", "evaluation"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+  code_url: "https://github.com/Kairong-Han/C-2-DLM"
+  author_names: ["Kairong Han", "Nuanqiao Shan", "Ziyu Zhao", "Zijing Hu", "Xinpeng Dong", "Junjian Ye", "Lujia Pan", "Fei Wu", "Kun Kuang"]
 
 - id: "2512.01222"
   title: "Unsupervised decoding of encoded reasoning using language model interpretability"
@@ -7265,11 +7347,11 @@
 
 - id: "2602.07075"
   title: "LatentChem: From Textual CoT to Latent Thinking in Chemical Reasoning"
-  authors: "Xinwu Ye, Yicheng Mao, Yuxuan Liao, Jia Zhang, Yimeng Liu, Hao Li, Fang Wu, Zhiwei Li, Zehong Wang, Zhiyuan Liu, Zhenfei Yin, Li Yuan, Philip Torr, Huan Sun, xiangxiang Zeng, Mengdi Wang, Le Cong, Shenghua Gao, Xiangru Tang"
-  author_names: ["Xinwu Ye", "Yicheng Mao", "Yuxuan Liao", "Jia Zhang", "Yimeng Liu", "Hao Li", "Fang Wu", "Zhiwei Li", "Zehong Wang", "Zhiyuan Liu", "Zhenfei Yin", "Li Yuan", "Philip Torr", "Huan Sun", "xiangxiang Zeng", "Mengdi Wang", "Le Cong", "Shenghua Gao", "Xiangru Tang"]
+  authors: "Xinwu Ye, Yicheng Mao, Yuxuan Liao, Jia Zhang, Yimeng Liu, Hao Li, Fang Wu, Zhiwei Li, Zehong Wang, Zhiyuan Liu, Zhenfei Yin, Li Yuan, Philip Torr, Huan Sun, Xiangxiang Zeng, Mengdi Wang, Le Cong, Shenghua Gao, Xiangru Tang"
+  author_names: ["Xinwu Ye", "Yicheng Mao", "Yuxuan Liao", "Jia Zhang", "Yimeng Liu", "Hao Li", "Fang Wu", "Zhiwei Li", "Zehong Wang", "Zhiyuan Liu", "Zhenfei Yin", "Li Yuan", "Philip Torr", "Huan Sun", "Xiangxiang Zeng", "Mengdi Wang", "Le Cong", "Shenghua Gao", "Xiangru Tang"]
   first_public: "2026-02-06"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "ICML 2026"
   paper_url: "https://arxiv.org/abs/2602.07075"
   summary: "LatentChem lets a model choose between writing out a chemical derivation and taking continuous reasoning steps. Training on task outcomes shifts the model toward the continuous steps."
   provenance: "Primary-source literature review, 2026-12-14"
@@ -9855,7 +9937,7 @@
   author_names: ["Chenyang Zhang", "Yuan Cao"]
   first_public: "2026-05-07"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "ICML 2026"
   paper_url: "https://arxiv.org/abs/2605.06609"
   summary: "Constructs a Transformer layer that takes one step of normalized gradient descent for logistic regression. Repeated applications of the same layer fit a classifier to examples in the prompt."
   provenance: "Primary-source literature review, 2026-12-14"
@@ -10825,7 +10907,7 @@
   author_names: ["Kohsei Matsutani", "Gouki Minegishi", "Takeshi Kojima", "Yusuke Iwasawa", "Yutaka Matsuo"]
   first_public: "2026-05-27"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "Findings of EMNLP 2026"
   paper_url: "https://arxiv.org/abs/2605.28008"
   summary: "Compares training examples that spell out operations, combine them or omit them. Models trained on omitted steps tend to memorize examples, while reinforcement learning with verifiable rewards leads models to split compressed steps back into smaller operations."
   provenance: "Primary-source literature review, 2026-12-14"
@@ -10938,7 +11020,7 @@
   author_names: ["Siddharth Sai", "Xiaofei Wen", "Muhao Chen"]
   first_public: "2026-05-27"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "EMNLP 2026"
   paper_url: "https://arxiv.org/abs/2605.29068"
   summary: "COLAGUARD gradually replaces written safety checks with hidden states passed from one step to the next. It classifies prompts and responses without generating a safety rationale."
   provenance: "Primary-source literature review, 2026-12-14"
@@ -11145,6 +11227,27 @@
   questions: ["theory", "architecture"]
   evidence: ["formal"]
   modality: ["symbolic"]
+
+- id: "2606.00726"
+  title: "Latent Reward Steering: An Adaptive Inference-Time Framework that Implicitly Promotes Cognitive Behaviors in Reasoning LLMs"
+  authors: "Jiakang Li, Guanyu Zhu, Can Jin, Chenxi Huang, Dexu Yu, Ronghao Chen, Yang Zhou, Hongwu Peng, Xuanqi Lan, Dimitris N. Metaxas, Youhua Li"
+  author_names: ["Jiakang Li", "Guanyu Zhu", "Can Jin", "Chenxi Huang", "Dexu Yu", "Ronghao Chen", "Yang Zhou", "Hongwu Peng", "Xuanqi Lan", "Dimitris N. Metaxas", "Youhua Li"]
+  first_public: "2026-05-30"
+  added_at: "2026-12-26"
+  venue: "Findings of EMNLP 2026"
+  arxiv: "2606.00726"
+  paper_url: "https://arxiv.org/abs/2606.00726"
+  html_url: "https://arxiv.org/html/2606.00726v4"
+  code_url: "https://github.com/jiakanglee/Latent-Reward-Steering"
+  lens: ["analysis"]
+  representation: ["hidden-state", "text-latent-hybrid"]
+  computation: ["token-wise", "depth-wise"]
+  training: ["supervised", "test-time-optimization"]
+  questions: ["controllability", "interpretability", "capability"]
+  evidence: ["empirical", "mechanistic"]
+  modality: ["language"]
+  summary: "Latent Reward Steering uses the model’s hidden state to predict whether a solution will lead to a correct answer. If that score or the model’s confidence in the previous token is low, it adjusts the hidden state to raise the score before generating the next token."
+  provenance: "Primary-source literature review, 2026-12-26"
 
 - id: "2606.00739"
   title: "Score $\\times$ Decoder: A Unified View of Unsupervised Inference-Time Scaling for Hallucination Mitigation"
@@ -11362,7 +11465,7 @@
   author_names: ["Wenkai Chen", "Tianshu Li", "Wenyong Huang", "Yichun Yin", "Lifeng Shang", "Chengwei Qin"]
   first_public: "2026-06-03"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "EMNLP 2026"
   paper_url: "https://arxiv.org/abs/2606.04438"
   summary: "LoopMoE reuses a mixture of experts over several passes. Each token’s hidden state and the pass number control how the shared block processes it. Comparisons with standard mixtures of experts show larger gains at the larger model scale."
   provenance: "Primary-source literature review, 2026-12-14"
@@ -14702,6 +14805,26 @@
   evidence: ["empirical", "mechanistic"]
   modality: ["language", "symbolic"]
 
+- id: "2608.31067"
+  title: "Universal Transformers for Circuit Computations: Perfect Length Generalization in Tiny Transformers"
+  authors: "Takuya Ito, Ruchir Puri, Murray Campbell, Parikshit Ram"
+  author_names: ["Takuya Ito", "Ruchir Puri", "Murray Campbell", "Parikshit Ram"]
+  first_public: "2026-08-31"
+  added_at: "2026-12-26"
+  venue: "arXiv"
+  arxiv: "2608.31067"
+  paper_url: "https://arxiv.org/abs/2608.31067"
+  html_url: "https://arxiv.org/html/2608.31067v1"
+  provenance: "Primary-source literature review, 2026-12-26"
+  summary: "The transformer treats a nested expression as a circuit. A positional encoding tells it which operations are ready to evaluate. Each pass solves all the innermost expressions in parallel, reducing the circuit’s depth by one."
+  lens: ["recurrent"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "parallel"]
+  training: ["supervised"]
+  questions: ["theory", "generalization", "architecture"]
+  evidence: ["formal", "empirical"]
+  modality: ["symbolic"]
+
 - id: "2609.00474"
   title: "Exploring Collaboration between a language and a non-language agent"
   authors: "Harini S I, Somesh Singh, Yaman K Singla, Rajiv Ratn Shah, David Doermann, Balaji Krishnamurthy"
@@ -14720,6 +14843,26 @@
   questions: ["architecture", "efficiency"]
   evidence: ["empirical"]
   modality: ["symbolic", "language"]
+
+- id: "2609.01659"
+  title: "Beyond Textual Chain-of-Thought: A Survey on Action-Grounded Reasoning in Autonomous Driving"
+  authors: "Zhengxu Tang, Xiaozhou Zhang, Guofeng Cui, Ziyu Gong, Zi Wang, Yunfei Shi, Ruifeng Deng, Chengzhi Qi, Ke Chen, Sachin Patil, Tianjun Xiao, Langechuan Liu, Pichao Wang"
+  author_names: ["Zhengxu Tang", "Xiaozhou Zhang", "Guofeng Cui", "Ziyu Gong", "Zi Wang", "Yunfei Shi", "Ruifeng Deng", "Chengzhi Qi", "Ke Chen", "Sachin Patil", "Tianjun Xiao", "Langechuan Liu", "Pichao Wang"]
+  first_public: "2026-08-31"
+  added_at: "2026-12-26"
+  venue: "Findings of EMNLP 2026"
+  arxiv: "2609.01659"
+  paper_url: "https://arxiv.org/abs/2609.01659"
+  html_url: "https://arxiv.org/html/2609.01659v1"
+  provenance: "Primary-source literature review, 2026-12-26"
+  representation: ["survey"]
+  training: ["analysis-only"]
+  evidence: ["survey"]
+  summary: "A driving system can explain a turn in words, mark a path on an image or simulate what happens next in a learned world model. This survey compares how 130 methods represent intermediate decisions and how those decisions shape the car’s actions."
+  lens: ["analysis"]
+  computation: ["survey"]
+  questions: ["survey", "taxonomy", "evaluation"]
+  modality: ["multimodal"]
 
 - id: "2609.00874"
   title: "A Score Is Not a Policy: Measuring the Value of Adaptive Revision"
@@ -15584,7 +15727,7 @@
   authors: "Byeongho Yu, Junhyuk So, Eunhyeok Park"
   first_public: "2026-09-21"
   added_at: "2026-10-18"
-  venue: "arXiv"
+  venue: "EMNLP 2026"
   arxiv: "2609.24196"
   paper_url: "https://arxiv.org/abs/2609.24196"
   summary: "Uses differences between early- and late-loop predictions to adjust token sampling at inference time, without retraining the model."
@@ -16924,6 +17067,25 @@
   provenance: "Primary-source literature search, 2026-10-18"
   added_at: "2026-10-18"
 
+- id: "anonymous2026pooling"
+  title: "How Weight Tying Elicits Iterative Computation in Looped Transformers"
+  authors: "Anonymous"
+  author_names: ["Anonymous"]
+  first_public: "2026-10-03"
+  added_at: "2026-12-26"
+  venue: "ICLR 2027 Conference Submission"
+  source_type: "web-publication"
+  paper_url: "https://openreview.net/pdf?id=vJgG20sjea"
+  provenance: "Primary-source literature review, 2026-12-26"
+  summary: "A transformer learns to follow a path through a graph. When the authors pool gradients across repeated blocks, each pass learns to advance one hop. With separate updates, the intermediate nodes become readable near the output."
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised", "curriculum"]
+  questions: ["interpretability", "architecture"]
+  evidence: ["empirical", "probing", "mechanistic"]
+  modality: ["symbolic"]
+
 - id: "anonymous2026supervision"
   title: "Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space"
   authors: "Anonymous"
@@ -17977,6 +18139,25 @@
   questions: ["capability", "efficiency"]
   evidence: ["empirical"]
   modality: ["language", "symbolic"]
+
+- id: "anonymous2026sharedkv"
+  title: "When More Loops Stop Helping: Understanding Recurrent Reasoning under Shared KV"
+  authors: "Anonymous"
+  author_names: ["Anonymous"]
+  first_public: "2026-10-13"
+  added_at: "2026-12-26"
+  venue: "ACL ARR 2026 October Submission"
+  source_type: "web-publication"
+  paper_url: "https://openreview.net/pdf?id=jd9K3kF9Hh"
+  provenance: "Primary-source literature review, 2026-12-26"
+  summary: "The authors train Ouro-1.4B on chains of up to 64 variable assignments. In four passes, it follows 124 lines with a separate cache per pass and 71 with a shared cache. Sharing keys while recomputing values recovers most of the lost reach."
+  lens: ["recurrent", "analysis"]
+  representation: ["cache-memory", "hidden-state"]
+  computation: ["recurrent", "stateful"]
+  training: ["supervised"]
+  questions: ["architecture", "generalization", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["symbolic", "language"]
 
 - id: "2610.19408"
   title: "ForkGRPO: Efficient Exploration and Fine-Grained Credit Assignment for Diffusion Language Models"
@@ -23651,6 +23832,28 @@
   evidence: ["empirical"]
   modality: ["language", "symbolic"]
 
+- id: "lu2026reusable"
+  title: "Looped Transformers: Architectures, Reusable Computation, and Evidence"
+  authors: "Xiaoxuan Lu, Zhi Huang, Yulin Wang, Chengge Wen, Haoming Chen, Yao Yu, Jiayue Meng, Bangjie Deng, Rongwen Zhao, Hongshan Lin, Yuhong Kan, Wenjun Chen, Liying Liang, Qi Liu"
+  author_names: ["Xiaoxuan Lu", "Zhi Huang", "Yulin Wang", "Chengge Wen", "Haoming Chen", "Yao Yu", "Jiayue Meng", "Bangjie Deng", "Rongwen Zhao", "Hongshan Lin", "Yuhong Kan", "Wenjun Chen", "Liying Liang", "Qi Liu"]
+  first_public: "2026-11-30"
+  added_at: "2026-12-26"
+  venue: "Preprints.org"
+  provenance: "Primary-source literature review, 2026-12-26"
+  representation: ["survey"]
+  training: ["analysis-only"]
+  evidence: ["survey"]
+  summary: "A model trained to reuse a block can outperform a conventional model even when extra passes at inference give no further gain. The survey separates these effects and compares models matched for parameter count, computation or latency."
+  paper_url: "https://www.preprints.org/manuscript/202611.3082"
+  citation_date: "2026-11-30"
+  doi: "10.20944/preprints202611.3082.v1"
+  link_doi: false
+  preprint: {"repository": "Preprints.org", "version": "1", "source_url": "https://www.preprints.org/manuscript/202611.3082", "verified_at": "2026-12-26"}
+  lens: ["recurrent", "analysis"]
+  computation: ["survey", "recurrent"]
+  questions: ["survey", "taxonomy", "scaling", "efficiency"]
+  modality: ["language"]
+
 - id: "wang2026lifcot"
   title: "LIF-CoT: Layerwise Injection and Feedback for Continuous Latent Reasoning"
   authors: "Chenxi Wang"
@@ -27489,6 +27692,26 @@
   questions: ["efficiency", "capability"]
   evidence: ["empirical"]
   modality: ["multimodal"]
+
+- id: "2612.40991"
+  title: "EmoLoop: A Looped Vision-Language Model for Emotion Recognition and Understanding"
+  authors: "Zijia Song, Zhengyi Ma, Yelin Wang, Haomiao Qiu, Zitong Yu, Yan Li, Miao Zhang"
+  first_public: "2026-12-24"
+  added_at: "2026-12-26"
+  venue: "arXiv"
+  arxiv: "2612.40991"
+  paper_url: "https://arxiv.org/abs/2612.40991"
+  summary: "EmoLoop repeats layers in both the image encoder and the language decoder. A confidence score determines how many passes to spend on each output token. In the authors’ example, the model takes more passes to name an emotion than to format the answer."
+  provenance: "Primary-source literature review, 2026-12-26"
+  html_url: "https://arxiv.org/html/2612.40991v1"
+  lens: ["recurrent"]
+  representation: ["hidden-state", "multimodal-latent"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["pretraining", "supervised"]
+  questions: ["architecture", "efficiency", "capability"]
+  evidence: ["empirical"]
+  modality: ["multimodal"]
+  author_names: ["Zijia Song", "Zhengyi Ma", "Yelin Wang", "Haomiao Qiu", "Zitong Yu", "Yan Li", "Miao Zhang"]
 
 - id: "2612.41022"
   title: "Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making"

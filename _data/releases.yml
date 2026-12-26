@@ -1,3 +1,11 @@
+- version: "0.43.0"
+  date: "2026-12-26"
+  title: "What changes when a transformer repeats a layer?"
+  changes: ["Added studies of when to stop a loop, how repeated layers learn to follow a path and what happens when they share a key-value cache.", "Added surveys of looped transformers, parallel reasoning and autonomous driving, along with work on graph algorithms, nested expressions, diffusion, reward steering and emotion recognition.", "Updated seven publication records with proceedings citations from EMNLP, Findings of EMNLP, ICML and NeurIPS."]
+  search_refreshed_at: "2026-12-25"
+  added_papers: ["2402.00976", "2501.10688", "2510.12164", "2511.22146", "2606.00726", "2608.31067", "2609.01659", "anonymous2026pooling", "anonymous2026sharedkv", "lu2026reusable", "2612.40991"]
+  updated_papers: [{"id": "2505.18948", "fields": ["publication", "venue"]}, {"id": "2602.07075", "fields": ["publication", "venue", "authors", "author_names"]}, {"id": "2605.06609", "fields": ["publication", "venue"]}, {"id": "2605.28008", "fields": ["publication", "venue"]}, {"id": "2605.29068", "fields": ["publication", "venue"]}, {"id": "2606.04438", "fields": ["publication", "venue"]}, {"id": "2609.24196", "fields": ["publication", "venue"]}]
+
 - version: "0.42.0"
   date: "2026-12-26"
   title: "Editing intermediate facts, mixing tokens and acting in real time"

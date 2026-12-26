@@ -2309,3 +2309,146 @@
   url: "https://avesis.sdu.edu.tr/yayin/2a389a4e-9bcf-4b91-a8c1-a2b25bcf2ac3/effectiveness-of-chain-of-thought-strategies-to-mitigate-sycophancy-in-quantized-small-language-models"
   source_url: "https://api.crossref.org/works/10.1142/s021821302650017x"
   verified_at: "2026-12-25"
+
+"2505.18948":
+  title: "Exact Expressive Power of Transformers with Padding"
+  author_names: ["William Merrill", "Ashish Sabharwal"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Advances in Neural Information Processing Systems"
+  pages: "112497-112524"
+  volume: "38"
+  publisher: "Curran Associates, Inc."
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a3a31b941cb1f7c750a669bc54746ab3-Abstract-Conference.html"
+  source_url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a3a31b941cb1f7c750a669bc54746ab3-Abstract-Conference.html"
+  verified_at: "2026-12-26"
+  doi: "10.52202/085713-3758"
+
+"2510.12164":
+  title: "A Survey on Parallel Reasoning"
+  author_names: ["Ziqi Wang", "Boye Niu", "Zipeng Gao", "Zhi Zheng", "Tong Xu", "Linghui Meng", "Zhongli Li", "Jing Liu", "Yilong Chen", "Chen Zhu", "Hua Wu", "Haifeng Wang", "Enhong Chen"]
+  year: 2026
+  type: "article-journal"
+  container_title: "National Science Review"
+  article_number: "nwag599"
+  doi: "10.1093/nsr/nwag599"
+  url: "https://doi.org/10.1093/nsr/nwag599"
+  source_url: "https://academic.oup.com/nsr/advance-article/doi/10.1093/nsr/nwag599/8834022"
+  verified_at: "2026-12-26"
+
+"2511.22146":
+  title: "C²DLM: Causal Concept-Guided Diffusion Large Language Models"
+  author_names: ["Kairong Han", "Nuanqiao Shan", "Ziyu Zhao", "Zijing Hu", "Xinpeng Dong", "Junjian Ye", "Lujia Pan", "Fei Wu", "Kun Kuang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2026.findings-acl.40"
+  pages: "821-838"
+  url: "https://aclanthology.org/2026.findings-acl.40/"
+  source_url: "https://aclanthology.org/2026.findings-acl.40.pdf"
+  verified_at: "2026-12-26"
+
+"2602.07075":
+  title: "LatentChem: From Textual CoT to Latent Thinking in Chemical Reasoning"
+  author_names: ["Xinwu Ye", "Yicheng Mao", "Yuxuan Liao", "Jia Zhang", "Yimeng Liu", "Hao Li", "Fang Wu", "Zhiwei Li", "Zehong Wang", "Zhiyuan Liu", "Zhenfei Yin", "Li Yuan", "Philip Torr", "Huan Sun", "Xiangxiang Zeng", "Mengdi Wang", "Le Cong", "Shenghua Gao", "Xiangru Tang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  pages: "148486-148522"
+  volume: "306"
+  publisher: "PMLR"
+  url: "https://proceedings.mlr.press/v306/ye26m.html"
+  source_url: "https://proceedings.mlr.press/v306/ye26m.html"
+  verified_at: "2026-12-26"
+
+"2605.06609":
+  title: "Transformers Efficiently Perform In-Context Logistic Regression via Normalized Gradient Descent"
+  author_names: ["Chenyang Zhang", "Yuan Cao"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  pages: "154279-154350"
+  volume: "306"
+  publisher: "PMLR"
+  url: "https://proceedings.mlr.press/v306/zhang26i.html"
+  source_url: "https://proceedings.mlr.press/v306/zhang26i.html"
+  verified_at: "2026-12-26"
+
+"2605.28008":
+  title: "Zipping the Thought: When and How Compressed Reasoning Data Works in LLM Post-Training"
+  author_names: ["Kohsei Matsutani", "Gouki Minegishi", "Takeshi Kojima", "Yusuke Iwasawa", "Yutaka Matsuo"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  pages: "20797-20822"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.findings-emnlp.984/"
+  source_url: "https://aclanthology.org/2026.findings-emnlp.984/"
+  verified_at: "2026-12-26"
+  doi: "10.18653/2026.findings-emnlp.984"
+
+"2605.29068":
+  title: "Robust and Efficient Guardrails with Latent Reasoning"
+  author_names: ["Siddharth Sai", "Xiaofei Wen", "Muhao Chen"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "57256-57268"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.emnlp-main.2518/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.2518/"
+  verified_at: "2026-12-26"
+  doi: "10.18653/2026.emnlp-main.2518"
+
+"2606.00726":
+  title: "Latent Reward Steering: An Adaptive Inference-Time Framework that Implicitly Promotes Cognitive Behaviors in Reasoning LLMs"
+  author_names: ["Jiakang Li", "Guanyu Zhu", "Can Jin", "Chenxi Huang", "Dexu Yu", "Ronghao Chen", "Yang Zhou", "Hongwu Peng", "Xuanqi Lan", "Dimitris N. Metaxas", "Youhua Li"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  pages: "13748-13767"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.findings-emnlp.655/"
+  source_url: "https://aclanthology.org/2026.findings-emnlp.655/"
+  verified_at: "2026-12-26"
+  doi: "10.18653/2026.findings-emnlp.655"
+
+"2606.04438":
+  title: "LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling"
+  author_names: ["Wenkai Chen", "Tianshu Li", "Wenyong Huang", "Yichun Yin", "Lifeng Shang", "Chengwei Qin"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "49144-49159"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.emnlp-main.2160/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.2160/"
+  verified_at: "2026-12-26"
+  doi: "10.18653/2026.emnlp-main.2160"
+
+"2609.01659":
+  title: "Beyond Textual Chain-of-Thought: A Survey on Action-Grounded Reasoning in Autonomous Driving"
+  author_names: ["Zhengxu Tang", "Xiaozhou Zhang", "Guofeng Cui", "Ziyu Gong", "Zi Wang", "Yunfei Shi", "Ruifeng Deng", "Chengzhi Qi", "Ke Chen", "Sachin Patil", "Tianjun Xiao", "Langechuan Liu", "Pichao Wang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  pages: "11519-11561"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/2026.findings-emnlp.547"
+  url: "https://aclanthology.org/2026.findings-emnlp.547/"
+  source_url: "https://aclanthology.org/2026.findings-emnlp.547.pdf"
+  verified_at: "2026-12-26"
+
+"2609.24196":
+  title: "LoopCD: Loop-wise Contrastive Decoding for Improving Reasoning in Looped Language Models"
+  author_names: ["Byeongho Yu", "Junhyuk So", "Eunhyeok Park"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "31185-31199"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.emnlp-main.1367/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.1367/"
+  verified_at: "2026-12-26"
+  doi: "10.18653/2026.emnlp-main.1367"
