@@ -3394,9 +3394,10 @@
   first_public: "2025-06-12"
   authors: "Liran Ringel, Elad Tolochinsky, Yaniv Romano"
   added_at: "2026-11-25"
-  venue: "arXiv"
+  venue: "IJCNLP-AACL 2025"
   arxiv: "2506.11274"
   paper_url: "https://arxiv.org/abs/2506.11274"
+  code_url: "https://github.com/liranringel/learning-continue-thinking-token"
   lens: ["learned-tokens"]
   representation: ["discrete-token"]
   computation: ["token-wise"]
@@ -4888,6 +4889,28 @@
   evidence: ["empirical"]
   modality: ["language"]
 
+- id: "2510.09340"
+  title: "Deductive Logic in Language Models: Horizontal vs Vertical Reasoning"
+  previous_titles: ["Toward Mechanistic Explanation of Deductive Reasoning in Language Models"]
+  authors: "Davide Maltoni, Matteo Ferrara"
+  author_names: ["Davide Maltoni", "Matteo Ferrara"]
+  first_public: "2025-10-10"
+  added_at: "2026-12-28"
+  venue: "Machine Learning and Knowledge Extraction"
+  arxiv: "2510.09340"
+  paper_url: "https://arxiv.org/abs/2510.09340"
+  html_url: "https://arxiv.org/html/2510.09340v2"
+  code_url: "https://github.com/MatteoFerrara/Deductive-Logic-in-Language-Models---Horizontal-vs-Vertical-Reasoning"
+  summary: "Maltoni and Ferrara trace two ways a transformer solves logic puzzles. It chains rules horizontally by writing one deduction at a time. In a binary tree, it reasons vertically. Successive layers trace the path from the target leaf back to the root before the model writes the first step."
+  provenance: "Primary-source literature review, 2026-12-28"
+  lens: ["analysis", "internalized"]
+  representation: ["hidden-state", "discrete-token"]
+  computation: ["depth-wise", "token-wise"]
+  training: ["supervised"]
+  questions: ["interpretability", "generalization"]
+  evidence: ["empirical", "probing"]
+  modality: ["symbolic"]
+
 - id: "2510.09544"
   title: "Beyond Surface Reasoning: Unveiling the True Long Chain-of-Thought Capacity of Diffusion Large Language Models"
   authors: "Qiguang Chen, Hanjing Li, Libo Qin, Dengyun Peng, Jinhao Liu, Jiangyi Wang, Chengyue Wu, Xie Chen, Yantao Du, Wanxiang Che"
@@ -6188,7 +6211,7 @@
   authors: "Yuyi Zhang, Boyu Tang, Tianjie Ju, Sufeng Duan, Gongshen Liu"
   first_public: "2025-12-25"
   added_at: "2026-10-18"
-  venue: "arXiv"
+  venue: "EMNLP 2026"
   arxiv: "2512.21711"
   paper_url: "https://arxiv.org/abs/2512.21711"
   lens: ["analysis","continuous"]
@@ -7104,7 +7127,7 @@
   author_names: ["Yadong Wang", "Haodong Chen", "Yu Tian", "Chuanxing Geng", "Dong Liang", "Xiang Chen"]
   first_public: "2026-02-02"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "EMNLP 2026"
   paper_url: "https://arxiv.org/abs/2602.01695"
   summary: "LSTR splits each latent step into a linear update and a small set of active features. Removing the strongest features tests which ones the model needs for arithmetic."
   provenance: "Primary-source literature review, 2026-12-14"
@@ -7502,9 +7525,10 @@
   authors: "Zirui Li, Xuefeng Bai, Kehai Chen, Yizhi Li, Jian Yang, Chenghua Lin, Min Zhang"
   first_public: "2026-02-09"
   added_at: "2026-11-02"
-  venue: "arXiv"
+  venue: "ICML 2026"
   arxiv: "2602.08783"
   paper_url: "https://arxiv.org/abs/2602.08783"
+  code_url: "https://github.com/J1mL1/causal-latent-cot"
   html_url: "https://arxiv.org/html/2602.08783v3"
   lens: [analysis, continuous]
   representation: [continuous-state, hidden-state]
@@ -8221,6 +8245,25 @@
   questions: ["generalization", "limitations"]
   evidence: ["empirical"]
   modality: ["symbolic"]
+
+- id: "li2026splr"
+  title: "Learning Multi-step Reasoning via Persistent Latent State Propagation"
+  authors: "Yinxi Li, Jiaao Chen, Fang Wu, Jiakai Yu, Heli Qi, Weihao Xuan, Haokai Zhao, Pengyu Nie, Di Jin, Xiangru Tang"
+  author_names: ["Yinxi Li", "Jiaao Chen", "Fang Wu", "Jiakai Yu", "Heli Qi", "Weihao Xuan", "Haokai Zhao", "Pengyu Nie", "Di Jin", "Xiangru Tang"]
+  first_public: "2026-03-02"
+  added_at: "2026-12-28"
+  venue: "ICLR 2026 LIT Workshop"
+  paper_url: "https://openreview.net/pdf/97588f103b2b0ae73e9f209270a2b50663ce2a68.pdf#page=1"
+  code_url: "https://github.com/larryinx/splr"
+  summary: "SPLR carries two hidden states from one arithmetic step to the next. At each step it generates an arithmetic expression and either predicts the result or gets it from a calculator. On MultiArith, resetting both states at inference lowers accuracy with the calculator from 79.4% to 72.8%."
+  provenance: "Primary-source literature review, 2026-12-28"
+  lens: ["recurrent", "continuous"]
+  representation: ["continuous-state", "hidden-state"]
+  computation: ["recurrent"]
+  training: ["supervised"]
+  questions: ["architecture", "generalization"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
 
 - id: "2603.02547"
   title: "CoDAR: Continuous Diffusion Language Models are More Powerful Than You Think"
@@ -9129,8 +9172,9 @@
   author_names: ["Zhichen Liu", "Yongyuan Li", "Yang Xu"]
   first_public: "2026-04-11"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "ACL 2026"
   paper_url: "https://arxiv.org/abs/2604.10135"
+  code_url: "https://github.com/CLCS-SUSTech/think-in-sentence"
   summary: "Inserts a delimiter at each sentence boundary to give the model a position to collect information from the sentence. The authors test the delimiters in prompts and during fine-tuning on math and reading tasks."
   provenance: "Primary-source literature review, 2026-12-14"
   arxiv: "2604.10135"
@@ -9681,7 +9725,7 @@
   title: "Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate"
   authors: "John Seon Keun Yi, Aaron Mueller, Dokyun Lee"
   first_public: "2026-04-27"
-  venue: "arXiv"
+  venue: "ACL 2026"
   arxiv: "2604.24881"
   paper_url: "https://arxiv.org/abs/2604.24881"
   code_url: "https://github.com/johnsk95/latent_agents"
@@ -11540,7 +11584,7 @@
   authors: "Ryan Solgi, Jiayi Tian, Zheng Zhang"
   first_public: "2026-06-03"
   added_at: "2026-11-02"
-  venue: "arXiv"
+  venue: "Findings of EMNLP 2026"
   arxiv: "2606.05315"
   paper_url: "https://arxiv.org/abs/2606.05315"
   html_url: "https://arxiv.org/html/2606.05315v2"
@@ -11995,6 +12039,27 @@
   evidence: ["empirical"]
   modality: ["language"]
   arxiv: "2606.16825"
+
+- id: "2606.16847"
+  title: "Follow the Latent Roadmap: Navigating Revocable Decoding for Diffusion LLMs with Anchor Tokens"
+  authors: "Yizhen Yao, Qinglin Zhu, Runcong Zhao, Xiangxiang Dai, Yanzheng Xiang, Yulan He, Lin Gui"
+  author_names: ["Yizhen Yao", "Qinglin Zhu", "Runcong Zhao", "Xiangxiang Dai", "Yanzheng Xiang", "Yulan He", "Lin Gui"]
+  first_public: "2026-06-15"
+  added_at: "2026-12-28"
+  venue: "EMNLP 2026"
+  arxiv: "2606.16847"
+  paper_url: "https://arxiv.org/abs/2606.16847"
+  html_url: "https://arxiv.org/html/2606.16847v5"
+  code_url: "https://github.com/preordinary/ASRD"
+  summary: "ASRD keeps tokens that a diffusion model predicts consistently across rounds. Their embeddings guide predictions at masked positions. The model perturbs uncertain guesses and masks them again if the predictions change. The authors test the method on math and coding problems."
+  provenance: "Primary-source literature review, 2026-12-28"
+  lens: ["beyond-sequential"]
+  representation: ["discrete-token", "hidden-state"]
+  computation: ["diffusion", "parallel"]
+  training: ["inference-only"]
+  questions: ["efficiency", "evaluation"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
 
 - id: "2606.17803"
   title: "Continual Self-Improvement with Lightweight Experiential Latent Memories"
@@ -19315,6 +19380,7 @@
   authors: "Zhanshuo Cao, Jiakai Tang, Yuqi Zhou, Sunhao Dai, Jun Xu"
   first_public: "2026-10-21"
   paper_url: "https://arxiv.org/abs/2610.30128"
+  code_url: "https://github.com/Elpmis117/LoopRec"
   author_names: ["Zhanshuo Cao", "Jiakai Tang", "Yuqi Zhou", "Sunhao Dai", "Jun Xu"]
   added_at: "2026-12-21"
   venue: "arXiv"
@@ -27693,21 +27759,22 @@
   modality: ["language"]
 
 - id: "chen2026tinyloop"
-  title: "Conditional Ranking Reversal at Matched Compute in SmolLM2-360M. Shared Learning-Rate Schedules under a Fixed Corpus Order"
+  title: "Does the Ranking Reversal Between Single- and Dual-Pass LoRA Replicate Across Training Data Orders? A Matched-Compute Study of SmolLM2-360M"
+  previous_titles: ["Conditional Ranking Reversal at Matched Compute in SmolLM2-360M. Shared Learning-Rate Schedules under a Fixed Corpus Order"]
   authors: "Yihan Chen"
   author_names: ["Yihan Chen"]
   first_public: "2026-12-23"
   added_at: "2026-12-25"
   venue: "Zenodo"
-  paper_url: "https://zenodo.org/records/25532719"
-  summary: "Chen trains SmolLM2-360M with one or two passes at the same compute budget. Two passes give lower test loss at a constant learning rate. One pass gives lower loss when both schedules end with cosine decay."
-  provenance: "Primary-source literature review, 2026-12-25"
-  pdf_url: "https://zenodo.org/records/25532719/files/TinyLoop_LM_preprint_v1_en.pdf"
-  doi: "10.5281/zenodo.25532719"
+  paper_url: "https://zenodo.org/records/25664938"
+  summary: "Chen compares one and two passes through the same layers of SmolLM2-360M at matched training compute. In the original experiment, changing the learning rate schedule reversed which model had lower loss. On two new data orders, two passes gave lower loss per token under both schedules."
+  provenance: "Primary-source literature review, 2026-12-28"
+  pdf_url: "https://zenodo.org/records/25664938/files/TinyLoop-LM-v6.0-Preprint-en.pdf"
+  doi: "10.5281/zenodo.25664938"
   first_public_source: "https://zenodo.org/api/records/25532719"
   first_public_note: "Zenodo publication date for the first version."
-  citation_date: "2026-12-23"
-  preprint: {"repository": "Zenodo", "version": "1", "source_url": "https://zenodo.org/records/25532719", "verified_at": "2026-12-25"}
+  citation_date: "2026-12-26"
+  preprint: {"repository": "Zenodo", "version": "v6.0", "source_url": "https://zenodo.org/records/25664938", "verified_at": "2026-12-28"}
   lens: ["analysis", "recurrent"]
   representation: ["hidden-state"]
   computation: ["recurrent"]
@@ -27860,4 +27927,78 @@
   training: ["analysis-only"]
   questions: ["survey", "taxonomy", "evaluation"]
   evidence: ["survey"]
+  modality: ["language"]
+
+- id: "denktas2026certified"
+  title: "Certified Fixed-Point Dynamics, Anti-Flip Halting, and the Capacity–Stability Trade-Off in Looped Transformers"
+  authors: "Köksal Berkay Denktaş"
+  author_names: ["Köksal Berkay Denktaş"]
+  first_public: "2026-12-25"
+  added_at: "2026-12-28"
+  venue: "Zenodo"
+  paper_url: "https://zenodo.org/records/25635521"
+  summary: "Denktaş bounds how far a looped transformer’s hidden state can still move. The model can stop once that distance is too small to change its prediction. On a routing task, the test matched the accuracy of 128 updates in 31.17 updates on average, but took longer on the GPU."
+  provenance: "Primary-source literature review, 2026-12-28"
+  pdf_url: "https://zenodo.org/records/25635521/files/Denktas%20-%20Certified%20Fixed-Point%20Dynamics%2C%20Anti-Flip%20Halting%2C%20and%20the%20Capacity-Stability%20Trade-Off%20in%20Looped%20Transformers.pdf"
+  doi: "10.5281/zenodo.25635521"
+  first_public_source: "https://zenodo.org/api/records/25635521"
+  first_public_note: "Zenodo publication date for the first version."
+  citation_date: "2026-12-25"
+  preprint: {"repository": "Zenodo", "version": "1.0.0", "source_url": "https://zenodo.org/records/25635521", "verified_at": "2026-12-28"}
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent"]
+  training: ["supervised"]
+  questions: ["theory", "efficiency", "architecture"]
+  evidence: ["formal", "empirical"]
+  modality: ["symbolic"]
+
+- id: "lo2026expert"
+  title: "Why Post-Training Expert-Tied Depth Looping Works: Functional Half-Step Attenuation, Expert Re-Routing Dynamics, and Strictly-Causal Bandit Depth Routing in MoE LLMs"
+  previous_titles: ["Expert-Tied Depth Looping for Post-Training Expansion of Hybrid MoE Language Models on Stock Inference Engines"]
+  authors: "HsuChen Lo, Chen-Yang Cheng"
+  author_names: ["HsuChen Lo", "Chen-Yang Cheng"]
+  first_public: "2026-12-26"
+  added_at: "2026-12-28"
+  venue: "Zenodo"
+  paper_url: "https://zenodo.org/records/25677659"
+  summary: "Lo and Cheng run a mixture-of-experts model’s middle layers twice. The two passes share frozen experts but use separate attention and routing weights. A router chose a second pass on 58% of 150 math prompts. The model answered 134 correctly, compared with 132 when it always ran twice."
+  provenance: "Primary-source literature review, 2026-12-28"
+  pdf_url: "https://zenodo.org/records/25677659/files/LoopMiMiMo_v8_preprint.pdf"
+  doi: "10.5281/zenodo.25677659"
+  first_public_source: "https://zenodo.org/api/records/25646609"
+  first_public_note: "Zenodo publication date for the first version."
+  citation_date: "2026-12-27"
+  preprint: {"repository": "Zenodo", "version": "v8", "source_url": "https://zenodo.org/records/25677659", "verified_at": "2026-12-28"}
+  lens: ["recurrent", "analysis"]
+  representation: ["hidden-state"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["supervised", "distillation", "reinforcement-learning"]
+  questions: ["architecture", "efficiency", "interpretability"]
+  evidence: ["empirical", "mechanistic", "formal"]
+  modality: ["language"]
+
+- id: "xu2026thinkingdeeper"
+  title: "Thinking Longer or Thinking Deeper? The Opportunity Cost of Recurrent Depth in Looped Transformers"
+  previous_titles: ["Thinking Longer or Thinking Deeper? The Opportunity Cost of Recurrent Depth During Reasoning"]
+  authors: "Yanxi Xu"
+  author_names: ["Yanxi Xu"]
+  first_public: "2026-12-26"
+  added_at: "2026-12-28"
+  venue: "Zenodo"
+  paper_url: "https://zenodo.org/records/25687084"
+  summary: "Xu pauses a looped language model mid-answer and compares two ways to spend the remaining compute. On 756 questions, Ouro-1.4B did better with two passes per token and room to write more tokens under a tight budget. With a larger budget, four passes per token worked better."
+  provenance: "Primary-source literature review, 2026-12-28"
+  pdf_url: "https://zenodo.org/records/25687084/files/thinking_longer_or_deeper_preprint.pdf"
+  doi: "10.5281/zenodo.25687084"
+  first_public_source: "https://zenodo.org/api/records/25654371"
+  first_public_note: "Zenodo publication date for the first version."
+  citation_date: "2026-12-27"
+  preprint: {"repository": "Zenodo", "version": "2", "source_url": "https://zenodo.org/records/25687084", "verified_at": "2026-12-28"}
+  lens: ["analysis", "recurrent"]
+  representation: ["hidden-state", "cache-memory"]
+  computation: ["recurrent", "depth-wise"]
+  training: ["analysis-only"]
+  questions: ["efficiency", "evaluation", "interpretability"]
+  evidence: ["empirical", "mechanistic", "probing"]
   modality: ["language"]

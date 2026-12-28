@@ -1,3 +1,11 @@
+- version: "0.45.0"
+  date: "2026-12-28"
+  title: "When does extra depth help?"
+  changes: ["Added six papers on deduction across layers, carrying state between arithmetic steps, revising tokens in parallel and choosing how often to repeat a layer.", "Updated TinyLoop-LM with two new experiments. The earlier reversal between one and two passes did not repeat.", "Added proceedings citations for eight existing papers and code links for four."]
+  search_refreshed_at: "2026-12-28"
+  added_papers: ["2510.09340", "li2026splr", "2606.16847", "denktas2026certified", "lo2026expert", "xu2026thinkingdeeper"]
+  updated_papers: [{"id": "2506.11274", "fields": ["publication", "venue", "code_url"]}, {"id": "2512.21711", "fields": ["publication", "venue"]}, {"id": "2602.01695", "fields": ["publication", "venue"]}, {"id": "2602.08783", "fields": ["publication", "venue", "code_url"]}, {"id": "2604.10135", "fields": ["publication", "venue", "code_url"]}, {"id": "2604.24881", "fields": ["publication", "venue"]}, {"id": "2606.01243", "fields": ["publication"]}, {"id": "2606.05315", "fields": ["publication", "venue"]}, {"id": "2610.30128", "fields": ["code_url"]}, {"id": "chen2026tinyloop", "fields": ["title", "previous_titles", "paper_url", "summary", "provenance", "pdf_url", "doi", "citation_date", "preprint"]}]
+
 - version: "0.44.0"
   date: "2026-12-26"
   title: "How do reasoning steps line up with layers?"

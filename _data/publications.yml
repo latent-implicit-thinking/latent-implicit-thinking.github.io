@@ -2465,3 +2465,144 @@
   url: "https://aclanthology.org/2026.acl-long.1749/"
   source_url: "https://aclanthology.org/2026.acl-long.1749.pdf"
   verified_at: "2026-12-26"
+
+"2506.11274":
+  title: "Learning a Continue-Thinking Token for Enhanced Test-Time Scaling"
+  author_names: ["Liran Ringel", "Elad Tolochinsky", "Yaniv Romano"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics"
+  pages: "3324-3345"
+  publisher: "The Asian Federation of Natural Language Processing and The Association for Computational Linguistics"
+  doi: "10.18653/v1/2025.ijcnlp-long.177"
+  url: "https://aclanthology.org/2025.ijcnlp-long.177/"
+  source_url: "https://aclanthology.org/2025.ijcnlp-long.177.pdf"
+  verified_at: "2026-12-28"
+
+"2510.09340":
+  title: "Deductive Logic in Language Models: Horizontal vs. Vertical Reasoning"
+  author_names: ["Davide Maltoni", "Matteo Ferrara"]
+  year: 2026
+  type: "article-journal"
+  container_title: "Machine Learning and Knowledge Extraction"
+  volume: "8"
+  issue: "7"
+  article_number: "214"
+  doi: "10.3390/make8070214"
+  url: "https://mdpi-res.com/d_attachment/make/make-08-00214/article_deploy/make-08-00214.pdf"
+  source_url: "https://mdpi-res.com/d_attachment/make/make-08-00214/article_deploy/make-08-00214.pdf"
+  verified_at: "2026-12-28"
+
+"2512.21711":
+  title: "Do Latent Tokens Think? A Causal and Adversarial Analysis of Chain-of-Continuous-Thought"
+  author_names: ["Yuyi Zhang", "Boyu Tang", "Tianjie Ju", "Sufeng Duan", "Gongshen Liu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "4268-4281"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/2026.emnlp-main.186"
+  url: "https://aclanthology.org/2026.emnlp-main.186/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.186.pdf"
+  verified_at: "2026-12-28"
+
+"2602.01695":
+  title: "Beyond Dense States: Sparse Transcoders as Causally Testable Operators for LLM Latent Reasoning"
+  author_names: ["Yadong Wang", "Haodong Chen", "Yu Tian", "Chuanxing Geng", "Dong Liang", "Xiang Chen"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "23616-23629"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/2026.emnlp-main.1027"
+  url: "https://aclanthology.org/2026.emnlp-main.1027/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.1027.pdf"
+  verified_at: "2026-12-28"
+
+"2602.08783":
+  title: "Dynamics Within Latent Chain-of-Thought: An Empirical Study of Causal Structure"
+  author_names: ["Zirui Li", "Xuefeng Bai", "Kehai Chen", "Yizhi Li", "Jian Yang", "Chenghua Lin", "Min Zhang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  pages: "65859-65883"
+  volume: "306"
+  publisher: "PMLR"
+  url: "https://proceedings.mlr.press/v306/li26c.html"
+  source_url: "https://proceedings.mlr.press/v306/li26c.html"
+  verified_at: "2026-12-28"
+
+"2604.10135":
+  title: "Think in Sentences: Explicit Sentence Boundaries Enhance Language Model’s Capabilities"
+  author_names: ["Zhichen Liu", "Yongyuan Li", "Yang Xu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  pages: "2275-2288"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2026.acl-long.104"
+  url: "https://aclanthology.org/2026.acl-long.104/"
+  source_url: "https://aclanthology.org/2026.acl-long.104.pdf"
+  verified_at: "2026-12-28"
+
+"2604.24881":
+  title: "Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate"
+  author_names: ["John Seon Keun Yi", "Aaron Mueller", "Dokyun Lee"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  pages: "15569-15602"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2026.acl-long.709"
+  url: "https://aclanthology.org/2026.acl-long.709/"
+  source_url: "https://aclanthology.org/2026.acl-long.709.pdf"
+  verified_at: "2026-12-28"
+
+"2606.01243":
+  title: "Unlocking the Black Box of Latent Reasoning: An Interpretability-Guided Approach to Intervention"
+  author_names: ["Shuochen Chang", "Tong Bai", "Xiaofeng Zhang", "Qianli Ma", "Qingyang Liu", "Zhaohe Liao", "Yibo Miao", "Li Niu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  pages: "34019-34032"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/v1/2026.acl-long.1568"
+  url: "https://aclanthology.org/2026.acl-long.1568/"
+  source_url: "https://aclanthology.org/2026.acl-long.1568.pdf"
+  verified_at: "2026-12-28"
+
+"2606.05315":
+  title: "LoRi: Low-Rank Distillation for Implicit Reasoning"
+  author_names: ["Ryan Solgi", "Jiayi Tian", "Zheng Zhang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  pages: "49860-49871"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/2026.findings-emnlp.2322"
+  url: "https://aclanthology.org/2026.findings-emnlp.2322/"
+  source_url: "https://aclanthology.org/2026.findings-emnlp.2322.pdf"
+  verified_at: "2026-12-28"
+
+"2606.16847":
+  title: "Follow the Latent Roadmap: Navigating Revocable Decoding for Diffusion LLMs with Anchor Tokens"
+  author_names: ["Yizhen Yao", "Qinglin Zhu", "Runcong Zhao", "Xiangxiang Dai", "Yanzheng Xiang", "Yulan He", "Lin Gui"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  pages: "28615-28634"
+  publisher: "Association for Computational Linguistics"
+  doi: "10.18653/2026.emnlp-main.1256"
+  url: "https://aclanthology.org/2026.emnlp-main.1256/"
+  source_url: "https://aclanthology.org/2026.emnlp-main.1256.pdf"
+  verified_at: "2026-12-28"
+
+"li2026splr":
+  title: "Learning Multi-step Reasoning via Persistent Latent State Propagation"
+  author_names: ["Yinxi Li", "Jiaao Chen", "Fang Wu", "Jiakai Yu", "Heli Qi", "Weihao Xuan", "Haokai Zhao", "Pengyu Nie", "Di Jin", "Xiangru Tang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Latent & Implicit Thinking Workshop at ICLR 2026"
+  url: "https://openreview.net/pdf/97588f103b2b0ae73e9f209270a2b50663ce2a68.pdf#page=1"
+  source_url: "https://openreview.net/pdf/97588f103b2b0ae73e9f209270a2b50663ce2a68.pdf#page=1"
+  verified_at: "2026-12-28"

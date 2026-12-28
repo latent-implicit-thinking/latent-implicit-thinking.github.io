@@ -299,7 +299,7 @@ errors.concat(ReleaseHistory.validate(release_entries, papers))
 ReleaseHistoryTests.run
 release_entries.each do |release|
   Array(release["updated_papers"]).each do |update|
-    errors << "Malformed updated-paper entry in #{release['version']}" unless update.is_a?(Hash) && update["id"].to_s.match?(/\A\d{4}\.\d{4,5}\z/) && update["fields"].is_a?(Array) && !update["fields"].empty? && update["fields"].all? { |field| field.is_a?(String) && !field.empty? }
+    errors << "Malformed updated-paper entry in #{release['version']}" unless update.is_a?(Hash) && PublicFiles.safe_paper_id?(update["id"]) && update["fields"].is_a?(Array) && !update["fields"].empty? && update["fields"].all? { |field| field.is_a?(String) && !field.empty? }
   end
 end
 recent_html = File.read(File.join(site_root, "recent/index.html"))
