@@ -2606,3 +2606,14 @@
   url: "https://openreview.net/pdf/97588f103b2b0ae73e9f209270a2b50663ce2a68.pdf#page=1"
   source_url: "https://openreview.net/pdf/97588f103b2b0ae73e9f209270a2b50663ce2a68.pdf#page=1"
   verified_at: "2026-12-28"
+
+"2510.00579":
+  title: "CoT Vectors: Transferring and Probing the Reasoning Mechanisms of LLMs"
+  author_names: ["Li Li", "Ziyi Wang", "Yongliang Wu", "Jianfei Cai", "Xu Yang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "108745-108767"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b0d4b9d3dc41b36cad1d36ddd27858ab-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b0d4b9d3dc41b36cad1d36ddd27858ab-Abstract-Conference.html"
+  verified_at: "2026-12-30"

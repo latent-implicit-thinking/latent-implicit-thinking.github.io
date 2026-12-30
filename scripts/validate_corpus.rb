@@ -226,8 +226,9 @@ all_records.each_with_index do |paper, index|
   errors << "#{key}: CSL collection or record URL differs" unless citation.dig("custom", "collection") == collection && citation.dig("custom", "record_url") == expected_url
   errors << "#{key}: CSL chronology differs from source" unless citation.dig("custom", "first_public") == paper["first_public"]
   if AgentExports.arxiv_source?(paper)
-    errors << "#{key}: citation source is not the declared arXiv version" unless paper["paper_url"] == "https://arxiv.org/abs/#{paper['id']}" && citation["number"] == "arXiv:#{paper['id']}" && citation["archive"] == "arXiv"
-    errors << "#{key}: BibTeX source identity differs" unless bib_entry.include?("eprint = {#{paper['id']}}") && bib_entry.include?("url = {#{paper['paper_url']}}") && bib_entry.include?("note = {arXiv preprint}")
+    arxiv = AgentExports.source_arxiv_id(paper)
+    errors << "#{key}: citation source is not the declared arXiv version" unless paper["paper_url"] == "https://arxiv.org/abs/#{arxiv}" && citation["number"] == "arXiv:#{arxiv}" && citation["archive"] == "arXiv"
+    errors << "#{key}: BibTeX source identity differs" unless bib_entry.include?("eprint = {#{arxiv}}") && bib_entry.include?("url = {#{paper['paper_url']}}") && bib_entry.include?("note = {arXiv preprint}")
   elsif AgentExports.web_publication?(paper)
     errors << "#{key}: canonical citation does not identify the web publication" unless citation["type"] == "webpage" && citation["container-title"] == paper["venue"] && !citation.key?("DOI") && !citation.key?("archive")
     errors << "#{key}: BibTeX source identity differs" unless bib_entry.include?("howpublished = {#{paper['venue']}}") && bib_entry.include?("url = {#{paper['paper_url']}}") && !bib_entry.match?(/\b(?:doi|eprint|archivePrefix)\s*=/)

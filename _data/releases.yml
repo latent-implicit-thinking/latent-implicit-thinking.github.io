@@ -1,3 +1,11 @@
+- version: "0.46.0"
+  date: "2026-12-30"
+  title: "What do hidden reasoning steps carry?"
+  changes: ["Added LoopIn on revising a latent plan, TELEX on encrypted reasoning, a study of how intermediate values transfer between problems and a survey of token-efficient reasoning.", "Updated ALUS with the authors and arXiv citation. Revised the LASAR byline and added the ICLR proceedings citation for CoT Vectors.", "Updated the venues for PLaT and ReGuLaR and the code links for four papers."]
+  search_refreshed_at: "2026-12-28"
+  added_papers: ["2612.42720", "2612.43682", "2612.46268", "2612.46372"]
+  updated_papers: [{"id": "2510.00579", "fields": ["publication", "summary", "venue", "code_url", "provenance"]}, {"id": "2601.21358", "fields": ["summary", "venue", "code_url", "provenance"]}, {"id": "2601.23184", "fields": ["venue", "code_url", "provenance"]}, {"id": "2602.01695", "fields": ["code_url", "provenance"]}, {"id": "2605.10207", "fields": ["summary", "authors", "author_names", "provenance"]}, {"id": "anonymous2026supervision", "fields": ["authors", "author_names", "first_public_source", "first_public_note", "citation_date", "venue", "paper_url", "source_type", "arxiv", "provenance"]}]
+
 - version: "0.45.0"
   date: "2026-12-28"
   title: "When does extra depth help?"

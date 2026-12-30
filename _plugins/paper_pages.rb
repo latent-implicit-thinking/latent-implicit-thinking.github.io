@@ -232,7 +232,7 @@ module Literature
       {"id" => key(site, paper), "type" => "article", "title" => paper.fetch("title"),
        "author" => entry.fetch("author_names").map { |name| {"literal" => name} },
        "issued" => {"date-parts" => [entry.fetch("citation_date").split("-").map(&:to_i)]},
-       "genre" => "Preprint", "archive" => "arXiv", "number" => "arXiv:#{paper['id']}", "URL" => paper.fetch("paper_url"),
+       "genre" => "Preprint", "archive" => "arXiv", "number" => "arXiv:#{arxiv_id(paper)}", "URL" => paper.fetch("paper_url"),
        "custom" => custom.merge("citation_basis" => "ArXiv preprint, using its initial submission date; source URL is not version-pinned.")}
     end
   end
@@ -280,7 +280,7 @@ module Literature
       kind = "misc"
       fields = {"title" => " {#{tex(paper.fetch('title'))}} ", "author" => bib_authors(paper.fetch("authors").split(", "), paper),
                 "year" => paper.fetch("citation_date", paper.fetch("first_public"))[0, 4], "note" => "arXiv preprint",
-                "eprint" => paper.fetch("id"), "archivePrefix" => "arXiv", "url" => paper.fetch("paper_url")}
+                "eprint" => arxiv_id(paper), "archivePrefix" => "arXiv", "url" => paper.fetch("paper_url")}
       citation_key = key(site, paper)
     end
     "@#{kind}{#{citation_key},\n" + fields.map { |name, value| "  #{name} = {#{value}}" }.join(",\n") + "\n}\n"

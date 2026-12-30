@@ -380,6 +380,10 @@ module AgentExports
     paper.key?("arxiv") || (paper.key?("connection") && paper["id"].to_s.match?(/\A\d{4}\.\d{4,5}\z/) && paper["paper_url"] == "https://arxiv.org/abs/#{paper['id']}")
   end
 
+  def source_arxiv_id(paper)
+    paper.fetch("arxiv", paper["id"])
+  end
+
   def preprint_source?(paper)
     arxiv_source?(paper) || paper.key?("preprint")
   end
@@ -390,7 +394,7 @@ module AgentExports
 
   def source_identifier(paper)
     kind, value = if arxiv_source?(paper)
-                    ["arXiv", paper.fetch("id")]
+                    ["arXiv", source_arxiv_id(paper)]
                   elsif paper["doi"]
                     ["DOI", paper["doi"]]
                   else
@@ -534,7 +538,7 @@ module AgentExports
   def full_text_links(paper)
     links = {}
     if arxiv_source?(paper)
-      links["PDF"] = "https://arxiv.org/pdf/#{paper.fetch('id')}"
+      links["PDF"] = "https://arxiv.org/pdf/#{source_arxiv_id(paper)}"
     elsif paper["pdf_url"]
       links["PDF"] = paper["pdf_url"]
     end
@@ -565,7 +569,7 @@ module AgentExports
       end
     end
     if paper["html_url"]
-      valid_html = web_publication?(paper) ? paper["html_url"] == paper["paper_url"] : arxiv_source?(paper) && paper["html_url"].match?(%r{\Ahttps://arxiv\.org/html/#{Regexp.escape(paper.fetch('id'))}(?:v[1-9]\d*)?\z})
+      valid_html = web_publication?(paper) ? paper["html_url"] == paper["paper_url"] : arxiv_source?(paper) && paper["html_url"].match?(%r{\Ahttps://arxiv\.org/html/#{Regexp.escape(source_arxiv_id(paper))}(?:v[1-9]\d*)?\z})
       assert(valid_html, "#{context}: HTML link must identify this paper's verified full text", errors)
     end
   end
@@ -653,7 +657,10 @@ module AgentExports
       return
     end
     if arxiv_source?(paper)
-      assert(paper["paper_url"] == "https://arxiv.org/abs/#{id}" && (!paper.key?("arxiv") || paper["arxiv"] == id), "#{id}: arXiv identifier and source URL must agree", errors)
+      arxiv = source_arxiv_id(paper)
+      # A paper first listed under a stable slug can later appear on arXiv.
+      same_record = id == arxiv || (!id.include?(".") && paper["first_public_source"] && paper["citation_date"])
+      assert(same_record && arxiv.to_s.match?(/\A\d{4}\.\d{4,5}\z/) && paper["paper_url"] == "https://arxiv.org/abs/#{arxiv}", "#{id}: arXiv identifier and source URL must agree", errors)
       assert(!paper.key?("preprint"), "#{id}: arXiv source cannot also declare non-arXiv preprint metadata", errors)
       return
     end
@@ -680,6 +687,8 @@ module AgentExports
   def validate_citation_source_regressions(errors)
     paper = {"id" => "journal2026example", "title" => "Journal example", "authors" => "A. Author", "first_public" => "2026-01-01", "doi" => "10.1234/example", "paper_url" => "https://doi.org/10.1234/example"}
     publication = {"title" => paper["title"], "author_names" => ["A. Author"], "year" => 2026, "type" => "article-journal", "container_title" => "Example Journal", "doi" => paper["doi"], "url" => paper["paper_url"], "source_url" => paper["paper_url"], "verified_at" => "2026-01-01"}
+    archived = {"id" => "smith2025example", "first_public_source" => "https://example.org/paper", "citation_date" => "2026-01-01",
+                "arxiv" => "2601.00001", "paper_url" => "https://arxiv.org/abs/2601.00001"}
     {
       "verified DOI source" => [paper, publication, true],
       "missing verified publication" => [paper, nil, false],
@@ -690,6 +699,9 @@ module AgentExports
       "invented arXiv ID" => [paper.merge("arxiv" => "2601.00001"), publication, false],
       "unsafe slug" => [paper.merge("id" => "../journal2026example"), publication, false],
       "arXiv source" => [{"id" => "2601.00001", "arxiv" => "2601.00001", "paper_url" => "https://arxiv.org/abs/2601.00001"}, nil, true],
+      "prior web record" => [archived, nil, true],
+      "wrong arXiv URL for prior web record" => [archived.merge("paper_url" => "https://arxiv.org/abs/2601.00002"), nil, false],
+      "conflicting arXiv IDs" => [archived.merge("id" => "2601.00002"), nil, false],
       "legacy arXiv precursor" => [{"id" => "2601.00001", "connection" => "Background", "paper_url" => "https://arxiv.org/abs/2601.00001"}, nil, true]
     }.each do |name, (record, pub, valid)|
       observed = []

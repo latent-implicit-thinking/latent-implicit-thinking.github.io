@@ -4476,11 +4476,12 @@
   author_names: ["Li Li", "Ziyi Wang", "Yongliang Wu", "Jianfei Cai", "Xu Yang"]
   first_public: "2025-10-01"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "ICLR 2026"
   paper_url: "https://arxiv.org/abs/2510.00579"
-  summary: "Learns vectors that transfer information from a teacher’s chain of thought to a student. Probes how these vectors guide reasoning across tasks."
-  provenance: "Primary-source literature review, 2026-12-14"
+  summary: "The authors compare two ways to capture a reasoning strategy in a vector. One measures how activations change when the model reads a worked solution. The other learns a vector from a teacher. They test where to insert each vector in the model on new problems."
+  provenance: "Primary-source literature review, 2026-12-30"
   arxiv: "2510.00579"
+  code_url: "https://github.com/SjokerLily/CoT-Vectors"
   lens: ["continuous"]
   representation: ["text-latent-hybrid"]
   computation: ["token-wise"]
@@ -6803,10 +6804,10 @@
   title: "Latent Chain-of-Thought as Planning: Decoupling Reasoning from Verbalization"
   authors: "Jiecong Wang, Hao Peng, Zhanyi Wang, Chunyang Liu, Guanlin Wu"
   first_public: "2026-01-29"
-  venue: "arXiv"
+  venue: "ICLR 2027"
   arxiv: "2601.21358"
   paper_url: "https://arxiv.org/abs/2601.21358"
-  code_url: "https://github.com/yunsaijc/PLaT"
+  code_url: "https://github.com/SELGroup/PLaT"
   lens: [continuous]
   representation: [continuous-state, text-latent-hybrid]
   computation: [recurrent, token-wise]
@@ -6814,8 +6815,8 @@
   questions: [capability, controllability, interpretability]
   evidence: [empirical]
   modality: [language]
-  summary: "Separates an internal planning process from verbalization and studies whether the latent plan supports effective downstream reasoning."
-  provenance: "Primary-source literature search, 2026-09-04"
+  summary: "PLaT builds a plan in hidden states. A separate decoder can turn each part of the plan into text. The model stops planning when the decoder predicts the start of an answer."
+  provenance: "Primary-source literature review, 2026-12-30"
 
 - id: "2601.21576"
   title: "Chain Of Thought Compression: A Theoretical Analysis"
@@ -6995,10 +6996,11 @@
   author_names: ["Fanmeng Wang", "Haotian Liu", "Guojiang Zhao", "Hongteng Xu", "Zhifeng Gao"]
   first_public: "2026-01-30"
   added_at: "2026-12-14"
-  venue: "arXiv"
+  venue: "AAAI 2027"
   paper_url: "https://arxiv.org/abs/2601.23184"
   summary: "ReGuLaR samples each reasoning state from a distribution conditioned on previous states. It uses visual features from images of written solutions to teach the model what to retain."
-  provenance: "Primary-source literature review, 2026-12-14"
+  provenance: "Primary-source literature review, 2026-12-30"
+  code_url: "https://github.com/FanmengWang/ReGuLaR"
   lens: ["continuous", "internalized"]
   representation: ["continuous-state"]
   computation: ["recurrent"]
@@ -7130,7 +7132,8 @@
   venue: "EMNLP 2026"
   paper_url: "https://arxiv.org/abs/2602.01695"
   summary: "LSTR splits each latent step into a linear update and a small set of active features. Removing the strongest features tests which ones the model needs for arithmetic."
-  provenance: "Primary-source literature review, 2026-12-14"
+  provenance: "Primary-source literature review, 2026-12-30"
+  code_url: "https://github.com/AdamWong03/LSTR"
   lens: ["continuous", "analysis"]
   representation: ["continuous-state"]
   computation: ["recurrent"]
@@ -10167,14 +10170,14 @@
 
 - id: "2605.10207"
   title: "LASAR: Latent Adaptive Semantic Aligned Reasoning for Generative Recommendation"
-  authors: "Yiwen Chen, Fuwei Zhang, Zehao Chen, Hehan Li, Peizhi Xu, Hanmeng Liu, Shuanglong Li, Xin Pei, Fuzhen Zhuang, Zhao Zhang"
-  author_names: ["Yiwen Chen", "Fuwei Zhang", "Zehao Chen", "Hehan Li", "Peizhi Xu", "Hanmeng Liu", "Shuanglong Li", "Xin Pei", "Fuzhen Zhuang", "Zhao Zhang"]
+  authors: "Yiwen Chen, Fuwei Zhang, Zehao Chen, Hehan Li, Jiqing Sun, Xiaohu Ren, Peizhi Xu, Hanmeng Liu, Deqing Wang, Fuzhen Zhuang, Zhao Zhang"
+  author_names: ["Yiwen Chen", "Fuwei Zhang", "Zehao Chen", "Hehan Li", "Jiqing Sun", "Xiaohu Ren", "Peizhi Xu", "Hanmeng Liu", "Deqing Wang", "Fuzhen Zhuang", "Zhao Zhang"]
   first_public: "2026-05-11"
   added_at: "2026-12-14"
   venue: "arXiv"
   paper_url: "https://arxiv.org/abs/2605.10207"
-  summary: "LASAR teaches a recommender what item identifiers mean before training it to reason in continuous states. A policy chooses the number of steps for each example and learns to shorten reasoning while improving recommendations."
-  provenance: "Primary-source literature review, 2026-12-14"
+  summary: "LASAR recommends items after a sequence of reasoning steps in hidden states. During supervised training, each state learns to match part of a written explanation. Reinforcement learning keeps the alignment at the last step and teaches the model how many steps to take for each user history."
+  provenance: "Primary-source literature review, 2026-12-30"
   arxiv: "2605.10207"
   lens: ["continuous"]
   representation: ["continuous-state"]
@@ -17176,15 +17179,18 @@
 
 - id: "anonymous2026supervision"
   title: "Supervision Mechanisms in Implicit Chain-of-Thought: Targets, Allocation, and Space"
-  authors: "Anonymous"
-  author_names: ["Anonymous"]
+  authors: "Zhenglin Cai, Ju Zhang"
+  author_names: ["Zhenglin Cai", "Ju Zhang"]
   first_public: "2026-10-03"
+  first_public_source: "https://api2.openreview.net/notes/search?term=Supervision%20Mechanisms%20in%20Implicit%20Chain-of-Thought%3A%20Targets%2C%20Allocation%2C%20and%20Space&content=title&limit=1"
+  first_public_note: "Public OpenReview posting date."
+  citation_date: "2026-12-25"
   added_at: "2026-12-25"
-  venue: "ICLR 2027 Conference Submission"
-  paper_url: "https://openreview.net/pdf?id=2MDH0Mrp8r"
+  venue: "arXiv"
+  paper_url: "https://arxiv.org/abs/2612.42266"
   summary: "ALUS trains a student to match how a teacher’s hidden state changes at each reasoning step. It compares these changes along directions defined by the output weights for answer tokens. On GSM8K, this works better than matching all dimensions or a random subspace of the same size."
-  provenance: "Primary-source literature review, 2026-12-25"
-  source_type: "web-publication"
+  provenance: "Primary-source literature review, 2026-12-30"
+  arxiv: "2612.42266"
   lens: ["internalized", "continuous"]
   representation: ["continuous-state", "hidden-state"]
   computation: ["recurrent"]
@@ -27953,6 +27959,25 @@
   evidence: ["formal", "empirical"]
   modality: ["symbolic"]
 
+- id: "2612.42720"
+  title: "LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models"
+  authors: "Qing-Yuan Shi, Zhi-Hui Zhan, Jun Zhang"
+  author_names: ["Qing-Yuan Shi", "Zhi-Hui Zhan", "Jun Zhang"]
+  first_public: "2026-12-26"
+  added_at: "2026-12-30"
+  venue: "arXiv"
+  paper_url: "https://arxiv.org/abs/2612.42720"
+  summary: "LoopIn trains a small network to draft a sequence of vectors for a frozen language model. The language model reads each draft against the original question and returns hidden states that the network uses to revise the draft. On the 8B model, removing feedback cut average first-try accuracy from 50.9% to 43.3%."
+  provenance: "Primary-source literature review, 2026-12-30"
+  arxiv: "2612.42720"
+  lens: ["continuous", "recurrent"]
+  representation: ["continuous-state", "hidden-state"]
+  computation: ["recurrent"]
+  training: ["supervised", "reinforcement-learning"]
+  questions: ["capability", "efficiency"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+
 - id: "lo2026expert"
   title: "Why Post-Training Expert-Tied Depth Looping Works: Functional Half-Step Attenuation, Expert Re-Routing Dynamics, and Strictly-Causal Bandit Depth Routing in MoE LLMs"
   previous_titles: ["Expert-Tied Depth Looping for Post-Training Expansion of Hybrid MoE Language Models on Stock Inference Engines"]
@@ -28002,3 +28027,62 @@
   questions: ["efficiency", "evaluation", "interpretability"]
   evidence: ["empirical", "mechanistic", "probing"]
   modality: ["language"]
+
+- id: "2612.43682"
+  title: "You Can't Read My Mind: Non-interactive Secure Autoregressive LLM Inference"
+  authors: "Jiahao Zhong, Xiangning Wang, Linru Zhang, Yongsen Zheng, Yujing Sun, Ziyao Liu, Huaxiong Wang, Kwok-Yan Lam"
+  author_names: ["Jiahao Zhong", "Xiangning Wang", "Linru Zhang", "Yongsen Zheng", "Yujing Sun", "Ziyao Liu", "Huaxiong Wang", "Kwok-Yan Lam"]
+  first_public: "2026-12-27"
+  added_at: "2026-12-30"
+  venue: "arXiv"
+  paper_url: "https://arxiv.org/abs/2612.43682"
+  code_url: "https://github.com/LWEpsilon-FHE/TELEX"
+  summary: "In TELEX, a server computes a short sequence of encrypted reasoning vectors. A smaller model on the user’s device reads the decrypted vectors and writes the answer. On GSM8K-Aug, the server used five decoding steps per problem, down from an average of 26.7 with token-by-token decoding."
+  provenance: "Primary-source literature review, 2026-12-30"
+  arxiv: "2612.43682"
+  lens: ["continuous"]
+  representation: ["continuous-state"]
+  computation: ["recurrent"]
+  training: ["supervised"]
+  questions: ["efficiency", "architecture"]
+  evidence: ["empirical"]
+  modality: ["language", "symbolic"]
+
+- id: "2612.46268"
+  title: "Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation"
+  authors: "Lihao Zhuang, Wei Chen, Delu Zeng"
+  author_names: ["Lihao Zhuang", "Wei Chen", "Delu Zeng"]
+  first_public: "2026-12-29"
+  added_at: "2026-12-30"
+  venue: "arXiv"
+  paper_url: "https://arxiv.org/abs/2612.46268"
+  summary: "The survey distinguishes taking fewer reasoning steps from representing each step more compactly. Section 7.1 traces implicit CoT from hidden-state distillation by Deng et al. (2023) to stepwise internalization by Deng et al. (2024). It explains why token counts miss the time spent on hidden steps."
+  provenance: "Primary-source literature review, 2026-12-30"
+  arxiv: "2612.46268"
+  lens: ["analysis", "internalized"]
+  representation: ["survey"]
+  computation: ["survey"]
+  training: ["analysis-only"]
+  questions: ["survey", "taxonomy", "efficiency", "evaluation"]
+  evidence: ["survey"]
+  modality: ["language", "multimodal"]
+
+- id: "2612.46372"
+  title: "Steering or Storing? Hijacking Latent Thoughts to Test How We Interpret Them"
+  authors: "Matan Ashuach, Stefano Recanatesi"
+  author_names: ["Matan Ashuach", "Stefano Recanatesi"]
+  first_public: "2026-12-29"
+  added_at: "2026-12-30"
+  venue: "arXiv"
+  paper_url: "https://arxiv.org/abs/2612.46372"
+  code_url: "https://github.com/MatanAshuach/steering-or-storing"
+  summary: "Does a hidden state store an intermediate result or steer the final answer? The authors edit a state to change an answer, then move its contents into a different problem to see whether the model uses the same intermediate value. Edits steer all three models. The value often transfers in GPT-2 Coconut and rarely transfers in the other two."
+  provenance: "Primary-source literature review, 2026-12-30"
+  arxiv: "2612.46372"
+  lens: ["analysis", "continuous"]
+  representation: ["continuous-state", "hidden-state"]
+  computation: ["recurrent"]
+  training: ["analysis-only"]
+  questions: ["interpretability", "controllability", "evaluation"]
+  evidence: ["mechanistic", "empirical"]
+  modality: ["language", "symbolic"]
