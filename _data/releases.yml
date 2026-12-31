@@ -1,3 +1,11 @@
+- version: "0.47.0"
+  date: "2026-12-30"
+  title: "What changes from one pass to the next?"
+  changes: ["Added 26 papers on how models use repeated layers, choose when to stop and decide which tokens to predict together.", "Updated 11 records, including the earlier release of RefractLoop, the revised experiments in The Lagrangian Brain and four code links."]
+  search_refreshed_at: "2026-12-30"
+  added_papers: ["2603.08082", "2612.41726", "2612.41789", "2612.41959", "2612.41996", "2612.42556", "2612.42768", "2612.43344", "2612.43392", "2612.43564", "2612.43807", "harikrishna2026foveated", "parihar2026fractal", "2612.44395", "2612.44397", "2612.44595", "2612.45524", "2612.45532", "2612.45554", "2612.45637", "asteggiante2026vector", "2612.45939", "2612.45988", "2612.46493", "2612.46746", "2612.46794"]
+  updated_papers: [{"id": "2605.18797", "fields": ["html_url", "code_url", "training"]}, {"id": "2608.12385", "fields": ["html_url"]}, {"id": "2610.02193", "fields": ["html_url", "code_url", "venue"]}, {"id": "2611.05150", "fields": ["html_url"]}, {"id": "2611.10737", "fields": ["html_url", "summary"]}, {"id": "2611.29843", "fields": ["html_url", "training", "summary"]}, {"id": "2612.10865", "fields": ["html_url", "code_url"]}, {"id": "2612.17080", "fields": ["html_url"]}, {"id": "2612.32213", "fields": ["html_url", "training"]}, {"id": "2612.38938", "fields": ["html_url", "code_url", "first_public", "first_public_source", "first_public_note", "citation_date", "previous_titles", "computation"]}, {"id": "ong2026handoffs", "fields": ["authors", "author_names", "citation_date", "doi", "preprint", "paper_url", "pdf_url", "first_public_note"]}]
+
 - version: "0.46.0"
   date: "2026-12-30"
   title: "What do hidden reasoning steps carry?"
