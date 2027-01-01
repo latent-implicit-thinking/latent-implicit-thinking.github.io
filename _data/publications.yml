@@ -2617,3 +2617,251 @@
   url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b0d4b9d3dc41b36cad1d36ddd27858ab-Abstract-Conference.html"
   source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b0d4b9d3dc41b36cad1d36ddd27858ab-Abstract-Conference.html"
   verified_at: "2026-12-30"
+
+"2505.21024":
+  title: "Pause Tokens Strictly Increase the Expressivity of Constant-Depth Transformers"
+  author_names: ["Charles London", "Varun Kanade"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Advances in Neural Information Processing Systems"
+  publisher: "Curran Associates, Inc."
+  volume: "38"
+  pages: "89765-89795"
+  url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/817c0ed5303e396e803d6a972f83c475-Abstract-Conference.html"
+  source_url: "https://proceedings.neurips.cc/paper_files/paper/2025/hash/817c0ed5303e396e803d6a972f83c475-Abstract-Conference.html"
+  verified_at: "2027-01-01"
+  doi: "10.52202/085713-3001"
+
+"2506.18582":
+  title: "Parallel Continuous Chain-of-Thought with Jacobi Iteration"
+  author_names: ["Haoyi Wu", "Zhihao Teng", "Kewei Tu"]
+  year: 2025
+  type: "paper-conference"
+  container_title: "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+  publisher: "Association for Computational Linguistics"
+  pages: "914-926"
+  url: "https://aclanthology.org/2025.emnlp-main.47/"
+  source_url: "https://aclanthology.org/2025.emnlp-main.47.pdf"
+  verified_at: "2027-01-01"
+  doi: "10.18653/v1/2025.emnlp-main.47"
+
+"2509.20317":
+  title: "SIM-CoT: Supervised Implicit Chain-of-Thought"
+  author_names: ["Xilin Wei", "Xiaoran Liu", "Yuhang Zang", "Xiaoyi Dong", "Yuhang Cao", "Jiaqi Wang", "Xipeng Qiu", "Dahua Lin"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "56721-56742"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5d087955ee13fe9a7402eedec879b9c3-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5d087955ee13fe9a7402eedec879b9c3-Abstract-Conference.html"
+  verified_at: "2027-01-01"
+
+"2510.00219":
+  title: "Thoughtbubbles: an Unsupervised Method for Parallel Thinking in Latent Space"
+  author_names: ["Houjun Liu", "Shikhar Murty", "Christopher D. Manning", "Róbert Csordás"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  volume: "306"
+  publisher: "PMLR"
+  pages: "77851-77866"
+  url: "https://proceedings.mlr.press/v306/liu26cx.html"
+  source_url: "https://proceedings.mlr.press/v306/liu26cx.html"
+  verified_at: "2027-01-01"
+
+"2510.04573":
+  title: "LaDiR: Latent Diffusion Enhances LLMs for Text Reasoning"
+  author_names: ["Haoqiang Kang", "Yizhe Zhang", "Nikki Lijing Kuang", "Nicklas Majamaki", "Navdeep Jaitly", "Yi-An Ma", "Lianhui Qin"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "International Conference on Learning Representations"
+  pages: "81705-81733"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/843e1d8ab4819c8c8a4221fce2c8d455-Abstract-Conference.html"
+  source_url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/843e1d8ab4819c8c8a4221fce2c8d455-Abstract-Conference.html"
+  verified_at: "2027-01-01"
+
+"2510.12167":
+  title: "Towards Inference-time Scaling for Continuous Space Reasoning"
+  author_names: ["Minghan Wang", "Thuy-Trang Vu", "Ehsan Shareghi", "Gholamreza Haffari"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  publisher: "Association for Computational Linguistics"
+  pages: "26842-26856"
+  url: "https://aclanthology.org/2026.findings-acl.1338/"
+  source_url: "https://aclanthology.org/2026.findings-acl.1338.pdf"
+  verified_at: "2027-01-01"
+  doi: "10.18653/v1/2026.findings-acl.1338"
+
+"2511.08983":
+  title: "SpiralThinker: Latent Reasoning through an Iterative Process with Text–Latent Interleaving"
+  author_names: ["Shengmin Piao", "Sanghyun Park"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Findings of the Association for Computational Linguistics: ACL 2026"
+  publisher: "Association for Computational Linguistics"
+  pages: "32072-32088"
+  url: "https://aclanthology.org/2026.findings-acl.1605/"
+  source_url: "https://aclanthology.org/2026.findings-acl.1605.pdf"
+  verified_at: "2027-01-01"
+  doi: "10.18653/v1/2026.findings-acl.1605"
+
+"2511.21103":
+  title: "From Bits to Rounds: Parallel Decoding with Exploration for Diffusion Language Models"
+  author_names: ["Hengyu Fu", "Baihe Huang", "Virginia Adams", "Charles Wang", "Junkeun Yi", "Mohammad Mahdi Kamani", "Venkat Krishna Srinivasan", "Jiantao Jiao"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 43rd International Conference on Machine Learning"
+  volume: "306"
+  publisher: "PMLR"
+  pages: "31877-31896"
+  url: "https://proceedings.mlr.press/v306/fu26h.html"
+  source_url: "https://proceedings.mlr.press/v306/fu26h.html"
+  verified_at: "2027-01-01"
+
+"2602.01849":
+  title: "Self-Rewarding Sequential Monte Carlo for Masked Diffusion Language Models"
+  author_names: ["Ziwei Luo", "Ziqi Jin", "Lei Wang", "Lidong Bing", "Thomas B. Schön"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  url: "https://openreview.net/forum?id=gFBldFk335"
+  source_url: "https://openreview.net/forum?id=gFBldFk335"
+  verified_at: "2027-01-01"
+
+"2604.04902":
+  title: "Are Latent Reasoning Models Easily Interpretable?"
+  author_names: ["Connor Dilgren", "Sarah Wiegreffe"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Conference On Language Modeling"
+  volume: "3"
+  publisher: "Curran"
+  pages: "23117-23151"
+  url: "https://proceedings.colm.cc/paper_files/paper/2026/hash/e885e5bc6e13b9dd8f80bc5482b1fa2f-Abstract-Conference.html"
+  source_url: "https://proceedings.colm.cc/paper_files/paper/2026/hash/e885e5bc6e13b9dd8f80bc5482b1fa2f-Abstract-Conference.html"
+  verified_at: "2027-01-01"
+  doi: "10.52202/087202-0777"
+
+"2604.08299":
+  title: "SeLaR: Selective Latent Reasoning in Large Language Models"
+  author_names: ["Renyu Fu", "Guibo Luo"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+  publisher: "Association for Computational Linguistics"
+  pages: "7073-7087"
+  url: "https://aclanthology.org/2026.acl-long.320/"
+  source_url: "https://aclanthology.org/2026.acl-long.320.pdf"
+  verified_at: "2027-01-01"
+  doi: "10.18653/v1/2026.acl-long.320"
+
+"2604.12946":
+  title: "Parcae: Scaling Laws For Stable Looped Language Models"
+  author_names: ["Hayden Prairie", "Zachary Novack", "Taylor Berg-Kirkpatrick", "Daniel Y. Fu"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Conference On Language Modeling"
+  volume: "3"
+  publisher: "Curran"
+  pages: "13933-13975"
+  url: "https://proceedings.colm.cc/paper_files/paper/2026/hash/881259965dacb9f42967aae84a157283-Abstract-Conference.html"
+  source_url: "https://proceedings.colm.cc/paper_files/paper/2026/hash/881259965dacb9f42967aae84a157283-Abstract-Conference.html"
+  verified_at: "2027-01-01"
+  doi: "10.52202/087202-0462"
+
+"2605.07721":
+  title: "Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models"
+  author_names: ["Victor Conchello Vendrell", "Arnau Padrés Masdemont", "Niccolò Grillo", "Jordi Ros-Giralt", "Arash Behboodi", "Fabio Valerio Massoli"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "ICML 2026 Workshop on Foundations of Deep Generative Models: Understanding Memorization, Generalization, and Reasoning"
+  url: "https://openreview.net/forum?id=YTnbmK4xku"
+  source_url: "https://openreview.net/forum?id=YTnbmK4xku"
+  verified_at: "2027-01-01"
+
+"2605.12466":
+  title: "Solve the Loop: Attractor Models for Language and Reasoning"
+  author_names: ["Jacob Fein-Ashley", "Paria Rashidinejad"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "ICML 2026 Workshop on Foundations of Deep Generative Models: Understanding Memorization, Generalization, and Reasoning"
+  url: "https://openreview.net/forum?id=AlZtpLVXKf"
+  source_url: "https://openreview.net/forum?id=AlZtpLVXKf"
+  verified_at: "2027-01-01"
+
+"2605.26099":
+  title: "Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference"
+  author_names: ["Sangyun Lee", "Sean McLeish", "Tom Goldstein", "Giulia Fanti"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  url: "https://neurips.cc/virtual/2026/poster/154950"
+  source_url: "https://neurips.cc/virtual/2026/poster/154950"
+  verified_at: "2027-01-01"
+
+"2605.28600":
+  title: "Transformers Provably Learn to Internalize Chain-of-Thought"
+  author_names: ["Yixiao Huang", "Hanlin Zhu", "Zixuan Wang", "Jiantao Jiao", "Stuart Russell", "Somayeh Sojoudi", "Song Mei"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Latent & Implicit Thinking Workshop at ICLR 2026"
+  url: "https://openreview.net/forum?id=gFdDXKfGbn"
+  source_url: "https://openreview.net/forum?id=gFdDXKfGbn"
+  verified_at: "2027-01-01"
+
+"2606.18022":
+  title: "Recursive Scaling in Masked Diffusion Models"
+  author_names: ["Alba Carballo-Castro", "Julianna Piskorz", "Paulius Rauba", "Mihaela van der Schaar", "Pascal Frossard"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "ICML 2026 Workshop on Foundations of Deep Generative Models: Understanding Memorization, Generalization, and Reasoning"
+  url: "https://openreview.net/forum?id=QZwBhjogcY"
+  source_url: "https://openreview.net/forum?id=QZwBhjogcY"
+  verified_at: "2027-01-01"
+
+"2607.15178":
+  title: "T2MLR: Transformer with Temporal Middle-Layer Recurrence"
+  author_names: ["Ziyang Cai", "Xingyu Zhu", "Yihe Dong", "Yinghui He", "Sanjeev Arora"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Latent & Implicit Thinking Workshop at ICLR 2026"
+  url: "https://openreview.net/forum?id=fQbk1EQWBO"
+  source_url: "https://openreview.net/forum?id=fQbk1EQWBO"
+  verified_at: "2027-01-01"
+
+"farid2026lit":
+  title: "Latent Imagination Thinking: Beyond Recursive Models for Reasoning"
+  author_names: ["Karim Farid", "Jelena Bratulić", "Sudhanshu Mittal", "Cordelia Schmid", "Thomas Brox"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Second Workshop on World Models at ICLR 2026"
+  url: "https://openreview.net/forum?id=SYVmt9mFEm"
+  source_url: "https://openreview.net/forum?id=SYVmt9mFEm"
+  verified_at: "2027-01-01"
+
+"huang2026preceding":
+  title: "Challenging the Explanation Based on Preceding Tokens: Discovering Transferable Non-Literal Biasing"
+  author_names: ["Yuchen Huang", "Junpeng Zhang", "Quanshi Zhang"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)"
+  doi: "10.18653/v1/2026.acl-short.52"
+  pages: "637-645"
+  publisher: "Association for Computational Linguistics"
+  url: "https://aclanthology.org/2026.acl-short.52/"
+  source_url: "https://aclanthology.org/2026.acl-short.52.pdf"
+  verified_at: "2027-01-01"
+
+"lyu2026latentrerank":
+  title: "LatentRerank: Budget-Controlled Listwise Reranking via Visual-to-Latent Distillation"
+  author_names: ["Bo Lyu", "Yasheng Sun", "Junjie Wang", "Haoxiang Shi"]
+  year: 2026
+  type: "paper-conference"
+  container_title: "Proceedings of the 2026 Annual International ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region"
+  pages: "81-88"
+  publisher: "ACM"
+  doi: "10.1145/3848000.3850184"
+  url: "https://dl.acm.org/doi/10.1145/3848000.3850184"
+  source_url: "https://dl.acm.org/doi/10.1145/3848000.3850184"
+  verified_at: "2027-01-01"
